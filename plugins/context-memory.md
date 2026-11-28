@@ -46,6 +46,8 @@
 - [dsh-session-manager](https://github.com/SunshineR04/dsh-session-manager) — 已归档会话管理：设置页列出/恢复/彻底删除（直接物理删除，无备份层），会话菜单红色删除项；已打开的会话也能立即删除（墓碑隐藏，重启后自动清理） ⭐2 · `dsh plugin add github:SunshineR04/dsh-session-manager`
 - [context-razor](https://github.com/weibaohui/context-razor) — 上下文剃刀：把当前会话上下文逐条列出（角色/预览/≈token 估算），超阈值标红，勾选后不经 LLM 精确裁剪，删了什么一目了然 ⭐3 · `dsh plugin add @weibaohui/context-razor`
 
+- [dsh-session-fork-pr](https://github.com/LiuzhongjiKevin/dsh-session-fork-pr) — 会话分支树、交互式分支地图与可溯源逐条审阅式对话 PR 工作流：支持多层嵌套分叉、跨级紫色虚线合入视图、划选原文引用、逐条修订/替换已有决定与下一轮投递回执 · `dsh plugin add github:LiuzhongjiKevin/dsh-session-fork-pr`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🤖 Agent 编排 / 多 Agent](agent-orchestration.md) · [返回目录](../README.md) · [下一类: 👁️ 多模态 / 视觉](multimodal.md) →
