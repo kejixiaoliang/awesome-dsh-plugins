@@ -14,6 +14,8 @@
 
 ## 健康检查 / 诊断 / 审计
 
+- [dsh-plugin-kit](https://github.com/cndoin/dsh-plugin-kit) — 生成与校验 CLI：按模板生成合规 bundle，并用从运行中 DSH 抓取的 109 个 Host Service 目录，校验 `inject` 声明的 Service 与 `ctx.<service>.<method>()` 调用是否真实存在；附带 `--fix` 修正声明类问题，零依赖
+
 - [dsh-plugin-check](https://github.com/omdsh-dev/dsh-plugin-check) — 插件健康检查：扫描清单协议/patch 格式/构建陷阱/hub 状态 ⭐25 · `dsh plugin add @deepseek-ai/dsh-plugin-check`
 - [dsh-plugin-doctor](https://github.com/lin-cheng-lab/dsh-plugin-doctor) — 插件体检：安装前检查 peer 版本兼容性 · `dsh plugin add dsh-plugin-doctor`
 - [dsh-doctor](https://github.com/asdf17128/dsh-doctor) — profile 健康检查：找 patch 静默破坏的配置/死 patch/工具名冲突 ⭐1
