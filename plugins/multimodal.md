@@ -25,4 +25,4 @@
 ---
 ← [上一类: 🧠 上下文 / 记忆](context-memory.md) · [返回目录](../README.md) · [下一类: 🔁 工作流 / 自动化](workflow-automation.md) →
 <!-- nav:end -->
-- [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) — 在 DeepSeek Harness 对话中一句话制作多种风格动态视频（117+ 免费风格、16:9/9:16/3:4 本机 Chrome+ffmpeg 渲染、离线配音配乐、参考视频风格蒸馏与 MP4/剪映导出） · `dsh plugin add dsh-lovideo`
+- [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) — 在 DeepSeek Harness 对话中一句话制作多种风格动态视频（117+ 免费风格来自 [lovideo.ai](https://lovideo.ai)、16:9/9:16/3:4 本机 Chrome+ffmpeg 渲染、离线配音配乐、参考视频风格蒸馏与 MP4/剪映导出） · `dsh plugin add dsh-lovideo`
