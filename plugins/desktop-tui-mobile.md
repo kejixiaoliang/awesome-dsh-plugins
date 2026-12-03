@@ -39,6 +39,7 @@
 
 - [dsh-companion](https://github.com/william-jin-cmu/dsh-companion) — 常驻桌面助手：全局唤起、定时自动化、快捷回复、插件市场 ⭐4
 - [dsh-mobile](https://github.com/lehhair/dsh-mobile) — 移动端客户端（⚠️ dsh-external，公开性待核实） ⭐26
+- [DSH-Mobile-Agent-Remote](https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote) — 手机控制台：在 iPhone、iPad 或 Android 上派任务、看进度、收通知、审批操作；局域网与 P2P 直连免费，可选中继为付费服务 · `dsh plugin --profile web add @dsh-mobile/mobile-remote`
 - [deepseek-harness-tui](https://github.com/openma-ai/deepseek-harness-tui) — Rust/ratatui 编写的 DSH 终端 TUI ⭐85 · `dsh plugin add github:openma-ai/deepseek-harness-tui`
 
 - [dsh-ssh-tui](https://github.com/cyjyyd/dsh-ssh-tui) — 跳板机/高延迟 SSH 上的 DSH 终端：纯 ANSI、增量重绘；SSH 掉线后会话不丢，`--resume` 接回 · `dsh plugin --profile tui add dsh-ssh-tui` ⭐3
