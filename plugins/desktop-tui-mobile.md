@@ -39,6 +39,7 @@
 
 - [dsh-companion](https://github.com/william-jin-cmu/dsh-companion) — 常驻桌面助手：全局唤起、定时自动化、快捷回复、插件市场 ⭐4
 - [dsh-mobile](https://github.com/lehhair/dsh-mobile) — 移动端客户端（⚠️ dsh-external，公开性待核实） ⭐26
+- [Rowel](https://github.com/0x5446/rowel) — 原生 iPhone 客户端：dsh 请求权限时锁屏推送，手机上看命令一键批准，还能看流式回复、发起新任务；手机与 Mac 端到端加密（Noise），中继只见密文。App Store 免费，Mac 端装 Bridle：`curl -fsSL https://rowel.novabox.ai/install | sh` ⭐6
 - [deepseek-harness-tui](https://github.com/openma-ai/deepseek-harness-tui) — Rust/ratatui 编写的 DSH 终端 TUI ⭐85 · `dsh plugin add github:openma-ai/deepseek-harness-tui`
 
 - [dsh-ssh-tui](https://github.com/cyjyyd/dsh-ssh-tui) — 跳板机/高延迟 SSH 上的 DSH 终端：纯 ANSI、增量重绘；SSH 掉线后会话不丢，`--resume` 接回 · `dsh plugin --profile tui add dsh-ssh-tui` ⭐3
