@@ -22,6 +22,7 @@
 
 - [dsh-bell-notify](https://github.com/Laplace-bit/dsh-bell-notify) — 生命周期事件铃声 + 右下角呼吸状态点（Web Audio 合成，零音频文件，可上传自定义音） ⭐5 · `dsh plugin add github:Laplace-bit/dsh-bell-notify`
 - [task-chime](https://github.com/Abel-86/task-chime) — 审批/权限请求与任务完成提示音，GUI 设置中可自定义声音、音量与冷却 · `dsh plugin add task-chime`
+- [dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary) — 原生任务收件箱、实时 SSE 通知、时区静默时段与纯元数据离席 Webhook，支持飞书、钉钉、企业微信、Bark、ntfy 与通用 JSON · `dsh plugin add dsh-deepcanary`
 
 ## 远程 / 集成 / 分享
 
