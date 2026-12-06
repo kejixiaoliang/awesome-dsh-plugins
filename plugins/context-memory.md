@@ -23,6 +23,7 @@
 - [distill](https://github.com/LoserFox/distill) — 自动对话蒸馏：后台 subagent 反省 + 技能 create/update ⭐27 · `dsh plugin add @loserfox/distill`
 - [dsh-auto-compact](https://github.com/wangxiang0605qvq/dsh-auto-compact) — compact_now 工具，回合结束自动压缩上下文
 - [dsh-context](https://github.com/bowenliang123/dsh-context) — 上下文洞察面板：展示模型上下文窗口的构成与演化 ⭐5666 · `dsh plugin add dsh-context`
+- [dsh-auto-context](https://github.com/ASD-2233996/dsh-auto-context) — 完全自动、交给 AI 的上下文精简：自动评估并按重要度精简、旧轮次归档为结构化信息库，无界面零操作 · `dsh plugin --profile web add @asd2233996/dsh-auto-context`
 
 ## 会话控制 / 回退
 
