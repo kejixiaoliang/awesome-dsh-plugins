@@ -15,7 +15,7 @@
 
 - [dsh-mcp-skills-board](https://github.com/JasperPengC/dsh-mcp-skills-board) — 集中管理 DSH 的 MCP 与技能。 ⭐3 · `dsh plugin --profile desktop add dsh-mcp-skills-board`
 - [callai-seo-mcp](https://github.com/hanshengcc/callai-seo-mcp) — SEO 相关 MCP 工具。 ⭐1 · `dsh plugin --profile web add @callaiapi/seo`
-- [dsh-mcp-station](https://github.com/WilShi/dsh-mcp-station) — 聚合 MCP 市场与管理入口。 第三方插件安装前请审查来源。 ⭐0
+- [dsh-mcp-station](https://github.com/WilShi/dsh-mcp-station) — 聚合 MCP 市场与管理入口。 第三方插件安装前请审查来源。
 
 <!-- nav:start -->
 ---
