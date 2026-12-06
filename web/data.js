@@ -1,12 +1,12 @@
 // 由 scripts/gen-web-data.mjs 自动生成，请勿手改。
 window.__DSH_DATA__ = {
-  "generatedAt": "2026-12-06T04:33:42.081Z",
+  "generatedAt": "2026-12-06T13:21:21.855Z",
   "source": "scripts/gen-web-data.mjs",
   "stats": {
-    "plugins": 353,
+    "plugins": 342,
     "categories": 14,
-    "withInstall": 276,
-    "withStars": 328
+    "withInstall": 264,
+    "withStars": 320
   },
   "categories": [
     {
@@ -244,16 +244,6 @@ window.__DSH_DATA__ = {
       "category": "tools"
     },
     {
-      "name": "dsh-test-runner",
-      "url": "https://github.com/suimi8/dsh-test-runner",
-      "owner": "suimi8",
-      "repo": "dsh-test-runner",
-      "description": "结构化 test_run：自动探测 vitest/jest/pytest/node:test 并解析失败摘要",
-      "stars": 3,
-      "install": "dsh plugin add dsh-test-runner",
-      "category": "tools"
-    },
-    {
       "name": "dsh-security-scan",
       "url": "https://github.com/ben7am1n/dsh-security-scan",
       "owner": "ben7am1n",
@@ -318,7 +308,7 @@ window.__DSH_DATA__ = {
       "url": "https://github.com/Qintsg/dsh-safe-delete",
       "owner": "Qintsg",
       "repo": "dsh-safe-delete",
-      "description": "安全删除：移入回收站/暂存区而非永久删除，支持恢复",
+      "description": "安全删除：移入回收站/暂存区而非永久删除，支持恢复（已归档，仅供参考）",
       "stars": 1,
       "install": null,
       "category": "tools"
@@ -351,16 +341,6 @@ window.__DSH_DATA__ = {
       "description": "让 AI 帮你连数据库、写 SQL",
       "stars": 160,
       "install": "dsh plugin add @deepseek-ai/dsh-data-agent",
-      "category": "tools"
-    },
-    {
-      "name": "dsh-openapi",
-      "url": "https://github.com/Degurechaff57/dsh-openapi",
-      "owner": "Degurechaff57",
-      "repo": "dsh-openapi",
-      "description": "Safe OpenAPI 3.x 发现与 API 调用工具",
-      "stars": 3,
-      "install": "dsh plugin add dsh-openapi",
       "category": "tools"
     },
     {
@@ -874,16 +854,6 @@ window.__DSH_DATA__ = {
       "category": "ui-themes"
     },
     {
-      "name": "dsh-focus-chat",
-      "url": "https://github.com/dingyi222666/dsh-focus-chat",
-      "owner": "dingyi222666",
-      "repo": "dsh-focus-chat",
-      "description": "「聚焦会话」精简视图，只关注最终产出结果",
-      "stars": 20,
-      "install": "dsh plugin add @dingyi222666/dsh-focus-chat",
-      "category": "ui-themes"
-    },
-    {
       "name": "ui-status-label",
       "url": "https://github.com/alingalingling/ui-status-label",
       "owner": "alingalingling",
@@ -891,26 +861,6 @@ window.__DSH_DATA__ = {
       "description": "把鲸鱼娘思考时的 \"deep diving\" 状态文案自定义",
       "stars": 52,
       "install": "dsh plugin add dsh-ui-status-label",
-      "category": "ui-themes"
-    },
-    {
-      "name": "dsh-navbar",
-      "url": "https://github.com/vlln/dsh-navbar",
-      "owner": "vlln",
-      "repo": "dsh-navbar",
-      "description": "对话节点导航条，右缘节点串快速跳转 user 消息",
-      "stars": 46,
-      "install": "dsh plugin add @dsh-external/dsh-navbar",
-      "category": "ui-themes"
-    },
-    {
-      "name": "dsh-task-status",
-      "url": "https://github.com/vlln/dsh-task-status",
-      "owner": "vlln",
-      "repo": "dsh-task-status",
-      "description": "后台任务状态条：对话页任务进度 + 实时输出 tail",
-      "stars": 8,
-      "install": "dsh plugin add @dsh-external/dsh-task-status",
       "category": "ui-themes"
     },
     {
@@ -1078,9 +1028,9 @@ window.__DSH_DATA__ = {
       "url": "https://github.com/LiangYin233/dsh-provider-model-configurator",
       "owner": "LiangYin233",
       "repo": "dsh-provider-model-configurator",
-      "description": "高级模型配置器：把 pi-ai 预设一键应用到自定义提供商",
+      "description": "高级模型配置器：把 pi-ai 预设一键应用到自定义提供商（已归档，保留观察）",
       "stars": 18,
-      "install": "dsh plugin add dsh-model-config-sync",
+      "install": null,
       "category": "ui-themes"
     },
     {
@@ -1358,19 +1308,9 @@ window.__DSH_DATA__ = {
       "url": "https://github.com/Void0312Aurora/dsh-desktop-electron",
       "owner": "Void0312Aurora",
       "repo": "dsh-desktop-electron",
-      "description": "跨平台 Electron 桌面壳（托盘驻留、无内置 Node）",
+      "description": "跨平台 Electron 桌面壳（托盘驻留、无内置 Node）（已归档，仅供参考）",
       "stars": 3,
       "install": null,
-      "category": "desktop-tui-mobile"
-    },
-    {
-      "name": "dsh-desktop-window",
-      "url": "https://github.com/fengzhiyushui/dsh-desktop-window",
-      "owner": "fengzhiyushui",
-      "repo": "dsh-desktop-window",
-      "description": "以独立应用窗口打开 Web UI（自动开窗 + 设置开关）",
-      "stars": null,
-      "install": "dsh plugin add dsh-desktop-window",
       "category": "desktop-tui-mobile"
     },
     {
@@ -1394,16 +1334,6 @@ window.__DSH_DATA__ = {
       "category": "desktop-tui-mobile"
     },
     {
-      "name": "dsh-launcher",
-      "url": "https://github.com/Ruler4396/dsh-launcher",
-      "owner": "Ruler4396",
-      "repo": "dsh-launcher",
-      "description": "Windows 轻量启动器：开机自启 + 独立小窗口",
-      "stars": 197,
-      "install": null,
-      "category": "desktop-tui-mobile"
-    },
-    {
       "name": "dsh-tray-launcher",
       "url": "https://github.com/fancr-code/dsh-tray-launcher",
       "owner": "fancr-code",
@@ -1424,12 +1354,12 @@ window.__DSH_DATA__ = {
       "category": "desktop-tui-mobile"
     },
     {
-      "name": "dsh-companion",
-      "url": "https://github.com/william-jin-cmu/dsh-companion",
+      "name": "Cetus",
+      "url": "https://github.com/william-jin-cmu/cetus",
       "owner": "william-jin-cmu",
-      "repo": "dsh-companion",
-      "description": "常驻桌面助手：全局唤起、定时自动化、快捷回复、插件市场",
-      "stars": 4,
+      "repo": "cetus",
+      "description": "统一桌面 Agent 客户端，支持 DeepSeek Harness、Claude Code、Codex 等多种运行时",
+      "stars": 153,
       "install": null,
       "category": "desktop-tui-mobile"
     },
@@ -1751,16 +1681,6 @@ window.__DSH_DATA__ = {
       "description": "自动对话蒸馏：后台 subagent 反省 + 技能 create/update",
       "stars": 27,
       "install": "dsh plugin add @loserfox/distill",
-      "category": "context-memory"
-    },
-    {
-      "name": "dsh-auto-compact",
-      "url": "https://github.com/wangxiang0605qvq/dsh-auto-compact",
-      "owner": "wangxiang0605qvq",
-      "repo": "dsh-auto-compact",
-      "description": "compact_now 工具，回合结束自动压缩上下文",
-      "stars": null,
-      "install": null,
       "category": "context-memory"
     },
     {
@@ -2284,16 +2204,6 @@ window.__DSH_DATA__ = {
       "category": "workflow-automation"
     },
     {
-      "name": "dsh-ramify",
-      "url": "https://github.com/yanglongyun/dsh-ramify",
-      "owner": "yanglongyun",
-      "repo": "dsh-ramify",
-      "description": "创意分支画布：树状工作区生成、对比、迭代多个方案",
-      "stars": 21,
-      "install": "dsh plugin add @ramify/dsh-ramify",
-      "category": "workflow-automation"
-    },
-    {
       "name": "dsh-tool-approval",
       "url": "https://github.com/ilharp/dsh-tool-approval",
       "owner": "ilharp",
@@ -2688,7 +2598,7 @@ window.__DSH_DATA__ = {
       "url": "https://github.com/zhu1090093659/deepseek-pp",
       "owner": "zhu1090093659",
       "repo": "deepseek-pp",
-      "description": "浏览器扩展 AI Agent 工作区，内置 MCP 与记忆",
+      "description": "浏览器扩展 AI Agent 工作区，内置 MCP 与记忆（已归档，保留观察）",
       "stars": 1830,
       "install": null,
       "category": "browser-search"
@@ -2731,16 +2641,6 @@ window.__DSH_DATA__ = {
       "description": "增强持久搜索（多引擎 + SQLite/LRU 缓存 + Playwright 渲染）",
       "stars": 92,
       "install": "dsh plugin add dsh-web-search-pro",
-      "category": "browser-search"
-    },
-    {
-      "name": "dsh-all-search",
-      "url": "https://github.com/RealAlexandreAI/dsh-all-search",
-      "owner": "RealAlexandreAI",
-      "repo": "dsh-all-search",
-      "description": "AnySearch 网页搜索提供方（ctx.web）",
-      "stars": null,
-      "install": "dsh plugin add dsh-all-search",
       "category": "browser-search"
     },
     {
@@ -3068,9 +2968,9 @@ window.__DSH_DATA__ = {
       "url": "https://github.com/morlay/session-persistence-rdb",
       "owner": "morlay",
       "repo": "session-persistence-rdb",
-      "description": "session 关系型数据库持久化",
+      "description": "session 关系型数据库持久化（已归档，仅供参考）",
       "stars": 3,
-      "install": "dsh plugin add @morlay/session-persistence-rdb",
+      "install": null,
       "category": "infrastructure-dev"
     },
     {
@@ -3268,9 +3168,9 @@ window.__DSH_DATA__ = {
       "url": "https://github.com/keleus/deepseek-pet",
       "owner": "keleus",
       "repo": "deepseek-pet",
-      "description": "在 DSH 上养一只大蓝鲸",
+      "description": "在 DSH 上养一只大蓝鲸（已归档，保留观察）",
       "stars": 62,
-      "install": "dsh plugin add deepseek-pet",
+      "install": null,
       "category": "fun-other"
     },
     {
@@ -3331,16 +3231,6 @@ window.__DSH_DATA__ = {
       "description": "每次消息后注入感谢语，做个有礼貌的人",
       "stars": 14,
       "install": "dsh plugin add deepseek-manners",
-      "category": "fun-other"
-    },
-    {
-      "name": "dsh-sound-effects-plugin",
-      "url": "https://github.com/JasonJin2006/dsh-sound-effects-plugin",
-      "owner": "JasonJin2006",
-      "repo": "dsh-sound-effects-plugin",
-      "description": "Reasonix 风格音效（生成式五声音阶环境音 + 提示音）",
-      "stars": 2,
-      "install": "dsh plugin add dsh-sound-effects-plugin",
       "category": "fun-other"
     },
     {
