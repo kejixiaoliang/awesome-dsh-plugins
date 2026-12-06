@@ -25,7 +25,7 @@ jobs:
         continue-on-error: true
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --accept 200,201,204,301,302,304,307,308 --timeout 20 --max-redirects 3 --exclude 'img\\.shields\\.io' 'README.md' 'README.zh.md' 'INDEX.md' 'plugins/*.md' 'CONTRIBUTING.md' 'docs/taxonomy.md'
+          args: --no-progress --accept 200,201,204,301,302,304,307,308 --timeout 20 --max-redirects 3 --exclude 'img\.shields\.io' 'README.md' 'README.zh.md' 'INDEX.md' 'plugins/*.md' 'CONTRIBUTING.md' 'docs/taxonomy.md'
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
