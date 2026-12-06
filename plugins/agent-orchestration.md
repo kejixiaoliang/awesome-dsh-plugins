@@ -20,6 +20,16 @@
 
 - [experts-management](https://github.com/weibaohui/experts-management) — 专家管理：管理 ntd 格式的专家与专家团队（plugin.json + Agent MD + 技能集），内置 50+ 专家市场，`/expert-名称` 以专家身份执行任务，不占模型目录 token ⭐4 · `dsh plugin add @weibaohui/experts-management`
 
+## 社区投稿 / Community additions (2026-12)
+
+- [dsh-agent-mailbox](https://github.com/polaris-smart/dsh-agent-mailbox) — 项目范围内的跨 Agent 信箱与任务板，桥接 agent-mailbox。 ⭐1
+- [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) — 持久 Agent 团队：跨会话保留成员身份、记忆和技能，通过频道及任务线程协作。 ⭐126 · `dsh plugin --profile web add @contexera/dsh-agent-team@0.2.9`
+- [dsh-orquestrator](https://github.com/frederico-kluser/dsh-orquestrator) — 为 DSH 子 Agent 配置模型、推理力度与输出 Token 上限。 ⭐1 · `dsh plugin --profile web add github:frederico-kluser/dsh-orquestrator`
+- [dsh-subagent-watchdog](https://github.com/Lequait/dsh-subagent-watchdog) — 子 Agent 因上游失败异常退出时通知主 Agent。 ⭐0
+- [LMTAgent](https://github.com/ECCVIK/LMTAgent) — 多 Agent 编排与协作。 ⭐2 · `dsh plugin add github:ECCVIK/LMTAgent`
+- [dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) — 主会话向独立后台子会话派发任务，报告自动回流。 ⭐4
+- [dsh-science-plugin](https://github.com/SPYfighting/dsh-science-plugin) — DSH 科研工作台。 ⭐0 · `dsh plugin --profile web add dsh-science-plugin@latest`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🖥️ 桌面端 / TUI / 移动端](desktop-tui-mobile.md) · [返回目录](../README.md) · [下一类: 🧠 上下文 / 记忆](context-memory.md) →

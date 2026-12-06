@@ -55,6 +55,13 @@
 
 - [dsh-whale-musume](https://github.com/Sutera-Diffusus/dsh-whale-musume) — 元气鲸鱼娘桌宠：摸头养成 / 工作姿态联动 / 90+ 立绘 / 39 成就 / 自带设置面板，桌面端（DSH 0.2.0-rc.2）与旧版 Web 双端支持 ⭐234 · `dsh plugin add github:Sutera-Diffusus/dsh-whale-musume`
 
+## 社区投稿 / Community additions (2026-12)
+
+- [dsh-ambient](https://github.com/weibaohui/dsh-ambient) — 白噪音播放器，支持多场景环境音、播放模式及定时关闭。 ⭐0 · `dsh plugin --profile web add @weibaohui/dsh-ambient`
+- [蓝毛小女仆 (cute-fat-fish-pet)](https://github.com/12we21/cute-fat-fish-pet) — 蓝毛小女仆桌宠：动画、陪聊及可选的屏幕互动。 可选屏幕互动涉及隐私，请核查权限。 ⭐43
+- [ui-muyu](https://github.com/TongY1n/ui-muyu) — 可拖拽、点击敲击并累计功德的赛博木鱼。 ⭐2 · `dsh plugin --profile web add github:TongY1n/ui-muyu`
+- [dsh-game-market](https://github.com/heswy/dsh-game-market) — DSH 游戏市场与娱乐扩展。 ⭐1 · `dsh plugin add dsh-game-market`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🏗️ 基础设施 / 插件管理 / 开发工具](infrastructure-dev.md) · [返回目录](../README.md) · [下一类: 🏛️ 官方核心与元项目](official-meta.md) →

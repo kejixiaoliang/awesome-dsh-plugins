@@ -22,6 +22,13 @@
 - [dsh-amphoreus](https://github.com/xi-kari/dsh-amphoreus) — 把 δ-me13（翁法罗斯）13 张角色技能卡变成席位工作区：逐席主题与壁纸、首轮注入技能卡、对话表情、每席记忆与预设、Alt+数字切席、派发与移交总览画布；技能套件从本地目录读取，不随插件打包 ⭐6 · `dsh plugin add dsh-amphoreus`
 - [skills-management](https://github.com/weibaohui/skills-management) — 技能市场：一个页面管理本机所有 coding agent 的技能，一键收编进 DSH 用户库；内置 6600+ 技能市场，支持注入开销（≈token）统计与模型可见性治理 ⭐46 · `dsh plugin add @weibaohui/skills-management`
 
+## 社区投稿 / Community additions (2026-12)
+
+- [omni-learning-anything](https://github.com/ShawnRen57/omni-learning-anything) — 生成个性化学习计划与图文每日课程的 Agent Skill，支持 DSH 原生技能目录。 ⭐3
+- [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) — DSH 技能管理工具。 ⭐1 · `dsh plugin add dsh-skills-tools`
+- [dsh-skill-starter](https://github.com/ymck-x/dsh-skill-starter) — 基础技能与中文工程流程技能管理。 ⭐2 · `dsh plugin --profile desktop add dsh-skill-starter`
+- [dsh-mole (Mole)](https://github.com/tw93/Mole) — Mole 官方 DSH 磁盘清理技能，支持占用分析、清理预览及健康状态（星数为整个 Mole 仓库）。 涉及磁盘清理，仅在确认预览后执行。 ⭐77344
+
 <!-- nav:start -->
 ---
 ← [上一类: 🛠️ 工具类 Tools](tools.md) · [返回目录](../README.md) · [下一类: 🔌 MCP 接入](mcp.md) →

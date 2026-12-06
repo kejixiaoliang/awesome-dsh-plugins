@@ -58,6 +58,26 @@
 - [user-management](https://github.com/weibaohui/user-management) — 用户管理：给 dsh web 加登录门禁，未登录访问弹登录/注册页，首个注册者自动成为管理员；管理员可管理用户/角色，带登录与访问审计 ⭐1 · `dsh plugin add @weibaohui/user-management`
 - [dsh-privacy-guard](https://github.com/amwangfan/dsh-privacy-guard) — 隐私保护：本地网关凭据脱敏与流式还原、豁免白名单、加密密钥管理、凭据保护模型入口，内置 Qwen2.5-0.5B 本地模型探针与泄密探测沙箱及部署控制 · `dsh plugin add github:amwangfan/dsh-privacy-guard`
 
+## 社区投稿 / Community additions (2026-12)
+
+- [dsh-maze](https://github.com/lamost423/dsh-maze) — 执行迷宫：可视化 Agent 执行轨迹、工具与 Token 数据，支持多会话对比。 ⭐99 · `dsh plugin --profile web add dsh-maze`
+- [dsh-version-guard](https://github.com/skyjjgw/dsh-version-guard) — 记录插件版本与 profile 快照，启动失败时可通过独立恢复页回退。 ⭐2 · `dsh plugin --profile web add github:skyjjgw/dsh-version-guard`
+- [dsh-remote-bridge](https://github.com/westanke/dsh-remote-bridge) — DSH 远程连接桥接与部署运维。 远程访问涉及文件、设备与鉴权，部署前审查。 ⭐6
+- [dsh-plugin-example](https://github.com/WJDdidi-1/dsh-plugin-example) — DSH 插件开发示例。 ⭐0 · `dsh plugin add dsh-plugin-example`
+- [dsh-plugin-toolkit](https://github.com/WJDdidi-1/dsh-plugin-toolkit) — DSH 插件开发工具包。 ⭐6 · `dsh plugin add dsh-plugin-toolkit`
+- [dsh-plugin-upgrader](https://github.com/zuwenyin/dsh-plugin-upgrader) — 插件升级管理。 升级前备份并核查变更。 ⭐3
+- [dsh-server-resources](https://github.com/brungcm/dsh-server-resources) — 只读查看 CPU、内存、磁盘及进程资源。 ⭐0
+- [dsh-code-report](https://github.com/f-e-n-g-0531/dsh-code-report) — 生成多仓库 Git/SVN 发布报告。 ⭐0 · `dsh plugin --profile desktop add @feng0531/dsh-code-report@1.10.3`
+- [dsh-ruleset](https://github.com/cengcengcai-creator/dsh-ruleset) — 验证 Agent 是否遵循 AGENTS.md 等项目规则。 ⭐0 · `dsh plugin --profile web add dsh-ruleset`
+- [dsh-restart-wake](https://github.com/zgq0106/dsh-restart-wake) — DSH 重启唤醒与核心故障恢复。 重启会影响会话，先保存工作。 ⭐0
+- [dsh-service-check](https://github.com/cndoin/dsh-service-check) — 检查 DSH Host Service 注入与方法调用，并生成插件脚手架、巡检仓库链接。 ⭐0
+- [dsh-plugin-index](https://github.com/ymck-x/dsh-plugin-index) — DSH 插件索引与安装入口。 ⭐4
+- [dsh-workspace](https://github.com/gabrielbav/dsh-workspace) — DSH 插件合集：会话删除、MCP 连接器、插件扫描、代码沙箱及 AWS MCP。 各子包安装及安全边界不同，按独立文档核查。 ⭐0
+- [undohaven](https://github.com/Antipas/undohaven) — DSH 家目录加密快照与恢复。 备份和恢复前核查密钥与恢复流程。 ⭐0
+- [dsh-oauth](https://github.com/DSHJJJ/dsh-oauth) — DSH Web 第三方 OAuth/OIDC 登录与账号白名单。 涉及登录认证，生产部署前需独立安全审查。 ⭐0
+- [beforewrite](https://github.com/caishengshuo/beforewrite) — 写盘前保存文件版本，支持差异查看和回滚。 ⭐1
+- [dsh-plugins-hub](https://github.com/maryasov/dsh-plugins-hub) — 插件市场侧栏与 Agent 搜索、详情、安装工具。 package.json 声明 MIT，独立许可证文件待补；第三方安装来源需核查。 ⭐0
+
 <!-- nav:start -->
 ---
 ← [上一类: 🌐 浏览器 / 搜索](browser-search.md) · [返回目录](../README.md) · [下一类: 🎮 娱乐 / 其他](fun-other.md) →
