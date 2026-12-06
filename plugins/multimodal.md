@@ -21,6 +21,11 @@
 - [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) — 纯文本模型的视觉路由：免费视觉链 + 像素级视觉工具（问答/定位/裁剪/OCR） ⭐1317 · `dsh plugin add dsh-vision-router`
 - [dsh-labnana](https://github.com/exoticknight/dsh-labnana) — Labnana 图片生成插件：文生图/图生图/精准编辑，支持 NanoBanana Pro、GPT-Image-2、Wan2.7、Seedream，对话内图片卡片 + 积分预估 ⭐2 · `dsh plugin add github:exoticknight/dsh-labnana`
 
+## 社区投稿 / Community additions (2026-12)
+
+- [dsh-agnes-image](https://github.com/SZTMBABY/dsh-agnes-image) — 图像和视频生成插件。 ⭐9
+- [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) — 视频生成与处理插件。 ⭐11 · `dsh plugin --profile web add dsh-lovideo`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🧠 上下文 / 记忆](context-memory.md) · [返回目录](../README.md) · [下一类: 🔁 工作流 / 自动化](workflow-automation.md) →

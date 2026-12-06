@@ -23,6 +23,15 @@
 - [modsearch](https://github.com/liustack/modsearch) — CLI 搜索工具：把搜索查询转结构化 web 证据 JSON ⭐1078 · `dsh plugin add @liustack/modsearch`
 - [argo](https://github.com/taxueseek/argo) — 为 agent 打造的多语言搜索工具（中文/英文/学术/代码/购物/金融/新闻/百科） ⭐291 · `dsh plugin add github:taxueseek/argo`
 
+## 社区投稿 / Community additions (2026-12)
+
+- [dsh-web-search-anysearch](https://github.com/sheen945/dsh-web-search-anysearch) — AnySearch 搜索提供方与设置切换卡片。 ⭐0
+- [dsh-bug-gps](https://github.com/lijiaqi-AI-Product-Manager/dsh-bug-gps) — 录制浏览器问题、固定预期并复核修复。 ⭐1 · `dsh plugin --profile web add dsh-bug-gps@1.0.0`
+- [better-ego-browser](https://github.com/cyrus-xc/better-ego-browser) — DSH 的 ego lite 浏览器集成。 浏览器控制涉及已登录页面，请核查权限。 ⭐3
+- [dsh-qwen-websearch](https://github.com/Archerkattri/dsh-qwen-websearch) — 接入千问网页搜索。 ⭐0
+- [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) — Agent 使用 Google Trends 趋势查询。 ⭐311 · `dsh plugin --profile web add google-trends-for-agent`
+- [deepseek-harness-connector](https://github.com/CorsenAI/deepseek-harness-connector) — 浏览器扩展与本地 companion，连接 DSH 到经用户授权的标签页。 浏览器操作涉及已登录标签页，请核查权限。 ⭐0
+
 <!-- nav:start -->
 ---
 ← [上一类: 📡 通知 / 渠道 / 远程](notifications-channels.md) · [返回目录](../README.md) · [下一类: 🏗️ 基础设施 / 插件管理 / 开发工具](infrastructure-dev.md) →

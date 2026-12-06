@@ -45,6 +45,24 @@
 - [dsh-session-manager](https://github.com/SunshineR04/dsh-session-manager) — 已归档会话管理：设置页列出/恢复/彻底删除（直接物理删除，无备份层），会话菜单红色删除项；已打开的会话也能立即删除（墓碑隐藏，重启后自动清理） ⭐2 · `dsh plugin add github:SunshineR04/dsh-session-manager`
 - [context-razor](https://github.com/weibaohui/context-razor) — 上下文剃刀：把当前会话上下文逐条列出（角色/预览/≈token 估算），超阈值标红，勾选后不经 LLM 精确裁剪，删了什么一目了然 ⭐3 · `dsh plugin add @weibaohui/context-razor`
 
+## 社区投稿 / Community additions (2026-12)
+
+- [dsh-tool-user-memory](https://github.com/IAMLieutenant/dsh-tool-user-memory) — 本地 Markdown 用户与项目记忆，支持历史记录、归档及迁移回滚。 ⭐4
+- [dsh-ctx-budget](https://github.com/LUgABeEEE/dsh-ctx-budget) — 上下文预算审计和压缩辅助。 ⭐1
+- [dsh-context-rescue](https://github.com/Lequait/dsh-context-rescue) — 上下文超窗后的急救和无额外模型折叠。 ⭐1
+- [dsh-study-mode](https://github.com/waspqj/dsh-study-mode) — 学习模式：Agent 预设与知识库侧栏。 ⭐1 · `dsh plugin --profile web add dsh-study-mode`
+- [solopup-memory](https://github.com/OakcoderX/solopup-memory) — 面向 DSH 的长期记忆工具。 ⭐2 · `dsh plugin --profile desktop add solopup-memory`
+- [ai-context-doctor](https://github.com/WJDdidi-1/ai-context-doctor) — 检查代码代理读取上下文时可能涉及的敏感或不必要文件。 ⭐1
+- [task-passport](https://github.com/dongsheng123132/task-passport) — 任务上下文与交接信息管理。 ⭐10 · `dsh plugin --profile web add task-passport@0.3.2`
+- [dsh-docsmint](https://github.com/HiAi-gg/dsh-docsmint) — 文档与知识工作区。 ⭐1 · `dsh plugin --profile web add @hiai-gg/dsh-docsmint`
+- [dsh-sidecar](https://github.com/jam2h/dsh-sidecar) — 基于压缩主会话目录的侧边问答。 ⭐2 · `dsh plugin --profile desktop add @jam2h/dsh-sidecar`
+- [dsh-evolution](https://github.com/veritaswiki/dsh-evolution) — 会话后技能复盘、审查门与版本回滚。 ⭐1 · `dsh plugin --profile web add github:veritaswiki/dsh-evolution`
+- [dsh-auto-context](https://github.com/ASD-2233996/dsh-auto-context) — 自动管理和优化 AI 上下文。 ⭐0 · `dsh plugin --profile web add @asd2233996/dsh-auto-context`
+- [dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) — 按领域保存由 AI 草拟、人工审批的记忆卡片，保留来源及审核记录。 ⭐1 · `dsh plugin --profile desktop add dsh-memory-domains`
+- [dsh-session-continuity](https://github.com/ymck-x/dsh-session-continuity) — 向新会话注入上一会话的简短接续指针。 ⭐4
+- [dsh-sieve](https://github.com/Sev7eEn7/dsh-sieve) — 过滤工具输出、裁剪陈旧上下文并按需披露技能。 ⭐114 · `dsh plugin --profile web add dsh-sieve@0.4.1`
+- [qing-self](https://github.com/malabananclauss-rgb/qing-self) — 跨模型延续的分层记忆、判断卡与会话交接包。 ⭐0
+
 <!-- nav:start -->
 ---
 ← [上一类: 🤖 Agent 编排 / 多 Agent](agent-orchestration.md) · [返回目录](../README.md) · [下一类: 👁️ 多模态 / 视觉](multimodal.md) →

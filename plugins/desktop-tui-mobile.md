@@ -41,6 +41,12 @@
 
 - [dsh-ssh-tui](https://github.com/cyjyyd/dsh-ssh-tui) — 跳板机/高延迟 SSH 上的 DSH 终端：纯 ANSI、增量重绘；SSH 掉线后会话不丢，`--resume` 接回 · `dsh plugin --profile tui add dsh-ssh-tui` ⭐3
 
+## 社区投稿 / Community additions (2026-12)
+
+- [dsh-adapt-packs](https://github.com/LUgABeEEE/dsh-adapt-packs) — 移动端适配包与兼容列表。 ⭐2 · `dsh plugin add dsh-adapt-packs`
+- [Rowel](https://github.com/0x5446/rowel) — DSH 原生 iPhone 客户端。 远程客户端，核查设备配对与授权。 ⭐6
+- [DSH-Mobile-Agent-Remote](https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote) — 手机端远程连接 DSH Agent。 远程任务与审批，部署前核查鉴权。 ⭐1
+
 <!-- nav:start -->
 ---
 ← [上一类: 🎨 Web UI / 皮肤 / 主题](ui-themes.md) · [返回目录](../README.md) · [下一类: 🤖 Agent 编排 / 多 Agent](agent-orchestration.md) →

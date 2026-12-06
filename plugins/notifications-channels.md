@@ -33,6 +33,13 @@
 
 - [dsh-remote-dsh](https://github.com/hutao562/dsh-remote-dsh) — 在侧边栏顶部加一行，点击后整页切换成另一台 DSH 主机的 Web GUI（通过回环端口访问），并在该行显示那台主机的会话状态（运行中、有新活动、正等你回答） · `dsh plugin --profile web add dsh-remote-dsh` ⭐2
 
+## 社区投稿 / Community additions (2026-12)
+
+- [dsh-my-phone](https://github.com/ssy-in/dsh-my-phone) — 手机端与 DSH 会话的远程交互。 远程访问，部署前核查鉴权及网络暴露。 ⭐0
+- [dsh-mishu](https://github.com/AIcivilization/dsh-mishu) — 小秘书：GitHub 通知分诊与到期事项提醒。 自动处理 GitHub 通知与事项，需核查凭据和关闭权限。 ⭐2
+- [dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary) — DSH 监测和通知插件。 ⭐182 · `dsh plugin --profile web add dsh-deepcanary@0.2.0-rc.3`
+- [dsh-phone](https://github.com/opentandem/dsh-phone) — 通过手机向 DSH 发送任务。 远程连接与后台 Runner 涉及权限。 ⭐1
+
 <!-- nav:start -->
 ---
 ← [上一类: 🔁 工作流 / 自动化](workflow-automation.md) · [返回目录](../README.md) · [下一类: 🌐 浏览器 / 搜索](browser-search.md) →

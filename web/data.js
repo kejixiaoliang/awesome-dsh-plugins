@@ -1,12 +1,12 @@
 // 由 scripts/gen-web-data.mjs 自动生成，请勿手改。
 window.__DSH_DATA__ = {
-  "generatedAt": "2026-12-06T13:21:21.855Z",
+  "generatedAt": "2026-12-06T13:48:18.092Z",
   "source": "scripts/gen-web-data.mjs",
   "stats": {
-    "plugins": 342,
+    "plugins": 443,
     "categories": 14,
-    "withInstall": 264,
-    "withStars": 320
+    "withInstall": 318,
+    "withStars": 421
   },
   "categories": [
     {
@@ -454,6 +454,76 @@ window.__DSH_DATA__ = {
       "category": "tools"
     },
     {
+      "name": "dsh-favorites",
+      "url": "https://github.com/weibaohui/dsh-favorites",
+      "owner": "weibaohui",
+      "repo": "dsh-favorites",
+      "description": "会话收藏夹：文件夹、备注、继续会话及分支关系管理。",
+      "stars": 2,
+      "install": "dsh plugin --profile web add @weibaohui/dsh-favorites",
+      "category": "tools"
+    },
+    {
+      "name": "dsh-model-priority",
+      "url": "https://github.com/mengge237/dsh-model-priority",
+      "owner": "mengge237",
+      "repo": "dsh-model-priority",
+      "description": "调整模型列表的显示优先级和顺序。",
+      "stars": 1,
+      "install": "dsh plugin --profile web add github:mengge237/dsh-model-priority",
+      "category": "tools"
+    },
+    {
+      "name": "dsh-atlas",
+      "url": "https://github.com/jameswatt139240-crypto/dsh-ATLAS",
+      "owner": "jameswatt139240-crypto",
+      "repo": "dsh-ATLAS",
+      "description": "输入框 @ 引用文件行范围、技能、插件和仓库，预估引用 Token。",
+      "stars": 0,
+      "install": "dsh plugin --profile web add github:jameswatt139240-crypto/dsh-ATLAS",
+      "category": "tools"
+    },
+    {
+      "name": "artifact-space",
+      "url": "https://github.com/majestyjun/artifact-space",
+      "owner": "majestyjun",
+      "repo": "artifact-space",
+      "description": "Agent 产物的集中查看与管理。",
+      "stars": 0,
+      "install": "dsh plugin add @xxjxx/artifact-space",
+      "category": "tools"
+    },
+    {
+      "name": "dsh-cbm-autorefresh",
+      "url": "https://github.com/xingbei437/dsh-cbm-autorefresh",
+      "owner": "xingbei437",
+      "repo": "dsh-cbm-autorefresh",
+      "description": "CBM 自动刷新工具。",
+      "stars": 0,
+      "install": null,
+      "category": "tools"
+    },
+    {
+      "name": "gis-workbench",
+      "url": "https://github.com/yinchuanqi/gis-workbench",
+      "owner": "yinchuanqi",
+      "repo": "gis-workbench",
+      "description": "基于 MapLibre GL JS 的 GIS 工作台。",
+      "stars": 3,
+      "install": "dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14",
+      "category": "tools"
+    },
+    {
+      "name": "dsh-session-delete",
+      "url": "https://github.com/GTilor/dsh-session-delete",
+      "owner": "GTilor",
+      "repo": "dsh-session-delete",
+      "description": "DSH 会话删除管理。 涉及永久删除会话，操作前备份。",
+      "stars": 2,
+      "install": null,
+      "category": "tools"
+    },
+    {
       "name": "dsh-review-skills",
       "url": "https://github.com/ben7am1n/dsh-review-skills",
       "owner": "ben7am1n",
@@ -634,6 +704,46 @@ window.__DSH_DATA__ = {
       "category": "skills"
     },
     {
+      "name": "omni-learning-anything",
+      "url": "https://github.com/ShawnRen57/omni-learning-anything",
+      "owner": "ShawnRen57",
+      "repo": "omni-learning-anything",
+      "description": "生成个性化学习计划与图文每日课程的 Agent Skill，支持 DSH 原生技能目录。",
+      "stars": 3,
+      "install": null,
+      "category": "skills"
+    },
+    {
+      "name": "dsh-skills-tools",
+      "url": "https://github.com/hxlog/dsh-skills-tools",
+      "owner": "hxlog",
+      "repo": "dsh-skills-tools",
+      "description": "DSH 技能管理工具。",
+      "stars": 1,
+      "install": "dsh plugin add dsh-skills-tools",
+      "category": "skills"
+    },
+    {
+      "name": "dsh-skill-starter",
+      "url": "https://github.com/ymck-x/dsh-skill-starter",
+      "owner": "ymck-x",
+      "repo": "dsh-skill-starter",
+      "description": "基础技能与中文工程流程技能管理。",
+      "stars": 2,
+      "install": "dsh plugin --profile desktop add dsh-skill-starter",
+      "category": "skills"
+    },
+    {
+      "name": "dsh-mole (Mole)",
+      "url": "https://github.com/tw93/Mole",
+      "owner": "tw93",
+      "repo": "Mole",
+      "description": "Mole 官方 DSH 磁盘清理技能，支持占用分析、清理预览及健康状态（星数为整个 Mole 仓库）。 涉及磁盘清理，仅在确认预览后执行。",
+      "stars": 77344,
+      "install": null,
+      "category": "skills"
+    },
+    {
       "name": "dsh-mcp-proxy",
       "url": "https://github.com/ben7am1n/dsh-mcp-proxy",
       "owner": "ben7am1n",
@@ -711,6 +821,36 @@ window.__DSH_DATA__ = {
       "description": "BitFun 与 DSH 的 ACP 交互对接",
       "stars": 10,
       "install": "dsh plugin add dsh-acp-for-bitfun",
+      "category": "mcp"
+    },
+    {
+      "name": "dsh-mcp-skills-board",
+      "url": "https://github.com/JasperPengC/dsh-mcp-skills-board",
+      "owner": "JasperPengC",
+      "repo": "dsh-mcp-skills-board",
+      "description": "集中管理 DSH 的 MCP 与技能。",
+      "stars": 3,
+      "install": "dsh plugin --profile desktop add dsh-mcp-skills-board",
+      "category": "mcp"
+    },
+    {
+      "name": "callai-seo-mcp",
+      "url": "https://github.com/hanshengcc/callai-seo-mcp",
+      "owner": "hanshengcc",
+      "repo": "callai-seo-mcp",
+      "description": "SEO 相关 MCP 工具。",
+      "stars": 1,
+      "install": "dsh plugin --profile web add @callaiapi/seo",
+      "category": "mcp"
+    },
+    {
+      "name": "dsh-mcp-station",
+      "url": "https://github.com/WilShi/dsh-mcp-station",
+      "owner": "WilShi",
+      "repo": "dsh-mcp-station",
+      "description": "聚合 MCP 市场与管理入口。 第三方插件安装前请审查来源。",
+      "stars": 0,
+      "install": null,
       "category": "mcp"
     },
     {
@@ -1184,6 +1324,206 @@ window.__DSH_DATA__ = {
       "category": "ui-themes"
     },
     {
+      "name": "dsh-tool-indent",
+      "url": "https://github.com/Asheep233/dsh-tool-indent",
+      "owner": "Asheep233",
+      "repo": "dsh-tool-indent",
+      "description": "工具调用统一缩进，可调摘要灰度与行间距。",
+      "stars": 1,
+      "install": "dsh plugin --profile web add github:Asheep233/dsh-tool-indent",
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-aide",
+      "url": "https://github.com/PrismScopes/dsh-aide",
+      "owner": "PrismScopes",
+      "repo": "dsh-aide",
+      "description": "AI 与 IDE 集成工作台。",
+      "stars": 2,
+      "install": "dsh plugin --profile web add dsh-aide",
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-boot-sequence-NICE",
+      "url": "https://github.com/gxz19940730-blip/dsh-boot-sequence-NICE",
+      "owner": "gxz19940730-blip",
+      "repo": "dsh-boot-sequence-NICE",
+      "description": "可配置 DSH 启动画面，播放自定义视频及图片序列。",
+      "stars": 1,
+      "install": "dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE",
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-composer-ease",
+      "url": "https://github.com/mengge237/dsh-composer-ease",
+      "owner": "mengge237",
+      "repo": "dsh-composer-ease",
+      "description": "输入框括号引号配对、选中环绕和词语/文件补全。",
+      "stars": 1,
+      "install": null,
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-sidebar-tidy",
+      "url": "https://github.com/weibaohui/dsh-sidebar-tidy",
+      "owner": "weibaohui",
+      "repo": "dsh-sidebar-tidy",
+      "description": "侧栏收纳和整理。",
+      "stars": 1,
+      "install": "dsh plugin --profile web add @weibaohui/dsh-sidebar-tidy",
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-usage-chart",
+      "url": "https://github.com/Max-Samson/dsh-usage-chart",
+      "owner": "Max-Samson",
+      "repo": "dsh-usage-chart",
+      "description": "模型使用量与消耗统计图表。",
+      "stars": 9,
+      "install": "dsh plugin --profile web add dsh-usage-chart",
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-sidebar-density",
+      "url": "https://github.com/LUgABeEEE/dsh-sidebar-density",
+      "owner": "LUgABeEEE",
+      "repo": "dsh-sidebar-density",
+      "description": "调整 DSH 侧栏列表密度和布局。",
+      "stars": 1,
+      "install": null,
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-model-tidy",
+      "url": "https://github.com/star-Cosmo/dsh-model-tidy",
+      "owner": "star-Cosmo",
+      "repo": "dsh-model-tidy",
+      "description": "隐藏、重命名及排序模型与提供方。",
+      "stars": 7,
+      "install": null,
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-theme-un",
+      "url": "https://github.com/muzapar00/united_nation_skin_deepseek_harness",
+      "owner": "muzapar00",
+      "repo": "united_nation_skin_deepseek_harness",
+      "description": "联合国风格皮肤与语言选择器。",
+      "stars": 1,
+      "install": "dsh plugin --profile web add github:muzapar00/united_nation_skin_deepseek_harness",
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-quote-context",
+      "url": "https://github.com/Yhx888/dsh-quote-context",
+      "owner": "Yhx888",
+      "repo": "dsh-quote-context",
+      "description": "会话划词引用、批注及原文跳转。",
+      "stars": 0,
+      "install": "dsh plugin --profile web add github:Yhx888/dsh-quote-context",
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-mindmap-live",
+      "url": "https://github.com/SSShooter/dsh-mindmap-live",
+      "owner": "SSShooter",
+      "repo": "dsh-mindmap-live",
+      "description": "会话中的实时思维导图。",
+      "stars": 4,
+      "install": null,
+      "category": "ui-themes"
+    },
+    {
+      "name": "DeepSeek-Usage",
+      "url": "https://github.com/sdiwenchen-lang/DeepSeek-Usage",
+      "owner": "sdiwenchen-lang",
+      "repo": "DeepSeek-Usage",
+      "description": "官方账户余额、账单与本地会话 Token 用量分析。 涉及已登录账号会话与用量数据。",
+      "stars": 3,
+      "install": null,
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-whale-trail",
+      "url": "https://github.com/ShawnRen57/dsh-whale-trail",
+      "owner": "ShawnRen57",
+      "repo": "dsh-whale-trail",
+      "description": "鲸迹：DSH 本地成就、海洋收藏和像素水族箱。",
+      "stars": 4,
+      "install": null,
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-quote-reply",
+      "url": "https://github.com/gf691271/dsh-quote-reply",
+      "owner": "gf691271",
+      "repo": "dsh-quote-reply",
+      "description": "会话内容引用回复。",
+      "stars": 1,
+      "install": "dsh plugin add dsh-quote-reply",
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-artifacts",
+      "url": "https://github.com/modusensus/dsh-artifacts",
+      "owner": "modusensus",
+      "repo": "dsh-artifacts",
+      "description": "产物展示面板。",
+      "stars": 0,
+      "install": null,
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-prompt-optimizer",
+      "url": "https://github.com/ViewWay/dsh-prompt-optimizer",
+      "owner": "ViewWay",
+      "repo": "dsh-prompt-optimizer",
+      "description": "多轮提示词改写，支持角色、技能感知及逐轮预览。",
+      "stars": 3,
+      "install": "dsh plugin --profile web add @yimiliya/dsh-prompt-optimizer-bundle",
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-zhuoer-theme",
+      "url": "https://github.com/zuoyunlai/dsh-zhuoer-theme",
+      "owner": "zuoyunlai",
+      "repo": "dsh-zhuoer-theme",
+      "description": "主题配色预设与自定义编辑器，支持 AI 生成配色。",
+      "stars": 15,
+      "install": null,
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-fluent-korean",
+      "url": "https://github.com/mubaid/dsh-fluent-korean",
+      "owner": "mubaid",
+      "repo": "dsh-fluent-korean",
+      "description": "可切换的韩语输出风格。",
+      "stars": 0,
+      "install": null,
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-prompt-hub",
+      "url": "https://github.com/encoyang/dsh-prompt-hub",
+      "owner": "encoyang",
+      "repo": "dsh-prompt-hub",
+      "description": "提示词模板库：分类、收藏、搜索及变量填充。",
+      "stars": 1,
+      "install": "dsh plugin --profile web add dsh-prompt-hub",
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-research-graph",
+      "url": "https://github.com/benz-ai-x/dsh-research-graph",
+      "owner": "benz-ai-x",
+      "repo": "dsh-research-graph",
+      "description": "研究会话图谱，支持分支、会话汇合与知识卡片。",
+      "stars": 9,
+      "install": "dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5",
+      "category": "ui-themes"
+    },
+    {
       "name": "dsh-TUI",
       "url": "https://github.com/ccch1mneyyy/dsh-TUI",
       "owner": "ccch1mneyyy",
@@ -1394,6 +1734,36 @@ window.__DSH_DATA__ = {
       "category": "desktop-tui-mobile"
     },
     {
+      "name": "dsh-adapt-packs",
+      "url": "https://github.com/LUgABeEEE/dsh-adapt-packs",
+      "owner": "LUgABeEEE",
+      "repo": "dsh-adapt-packs",
+      "description": "移动端适配包与兼容列表。",
+      "stars": 2,
+      "install": "dsh plugin add dsh-adapt-packs",
+      "category": "desktop-tui-mobile"
+    },
+    {
+      "name": "Rowel",
+      "url": "https://github.com/0x5446/rowel",
+      "owner": "0x5446",
+      "repo": "rowel",
+      "description": "DSH 原生 iPhone 客户端。 远程客户端，核查设备配对与授权。",
+      "stars": 6,
+      "install": null,
+      "category": "desktop-tui-mobile"
+    },
+    {
+      "name": "DSH-Mobile-Agent-Remote",
+      "url": "https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote",
+      "owner": "GamePlayer-1001",
+      "repo": "DSH-Mobile-Agent-Remote",
+      "description": "手机端远程连接 DSH Agent。 远程任务与审批，部署前核查鉴权。",
+      "stars": 1,
+      "install": null,
+      "category": "desktop-tui-mobile"
+    },
+    {
       "name": "dsh-agent-teams",
       "url": "https://github.com/NanmiCoder/dsh-agent-teams",
       "owner": "NanmiCoder",
@@ -1541,6 +1911,76 @@ window.__DSH_DATA__ = {
       "description": "专家管理：管理 ntd 格式的专家与专家团队（plugin.json + Agent MD + 技能集），内置 50+ 专家市场，`/expert-名称` 以专家身份执行任务，不占模型目录 token",
       "stars": 4,
       "install": "dsh plugin add @weibaohui/experts-management",
+      "category": "agent-orchestration"
+    },
+    {
+      "name": "dsh-agent-mailbox",
+      "url": "https://github.com/polaris-smart/dsh-agent-mailbox",
+      "owner": "polaris-smart",
+      "repo": "dsh-agent-mailbox",
+      "description": "项目范围内的跨 Agent 信箱与任务板，桥接 agent-mailbox。",
+      "stars": 1,
+      "install": null,
+      "category": "agent-orchestration"
+    },
+    {
+      "name": "dsh-agent-team",
+      "url": "https://github.com/Contexera/dsh-agent-team",
+      "owner": "Contexera",
+      "repo": "dsh-agent-team",
+      "description": "持久 Agent 团队：跨会话保留成员身份、记忆和技能，通过频道及任务线程协作。",
+      "stars": 126,
+      "install": "dsh plugin --profile web add @contexera/dsh-agent-team@0.2.9",
+      "category": "agent-orchestration"
+    },
+    {
+      "name": "dsh-orquestrator",
+      "url": "https://github.com/frederico-kluser/dsh-orquestrator",
+      "owner": "frederico-kluser",
+      "repo": "dsh-orquestrator",
+      "description": "为 DSH 子 Agent 配置模型、推理力度与输出 Token 上限。",
+      "stars": 1,
+      "install": "dsh plugin --profile web add github:frederico-kluser/dsh-orquestrator",
+      "category": "agent-orchestration"
+    },
+    {
+      "name": "dsh-subagent-watchdog",
+      "url": "https://github.com/Lequait/dsh-subagent-watchdog",
+      "owner": "Lequait",
+      "repo": "dsh-subagent-watchdog",
+      "description": "子 Agent 因上游失败异常退出时通知主 Agent。",
+      "stars": 0,
+      "install": null,
+      "category": "agent-orchestration"
+    },
+    {
+      "name": "LMTAgent",
+      "url": "https://github.com/ECCVIK/LMTAgent",
+      "owner": "ECCVIK",
+      "repo": "LMTAgent",
+      "description": "多 Agent 编排与协作。",
+      "stars": 2,
+      "install": "dsh plugin add github:ECCVIK/LMTAgent",
+      "category": "agent-orchestration"
+    },
+    {
+      "name": "dsh-mini-superagent",
+      "url": "https://github.com/wychmod/dsh-mini-superagent",
+      "owner": "wychmod",
+      "repo": "dsh-mini-superagent",
+      "description": "主会话向独立后台子会话派发任务，报告自动回流。",
+      "stars": 4,
+      "install": null,
+      "category": "agent-orchestration"
+    },
+    {
+      "name": "dsh-science-plugin",
+      "url": "https://github.com/SPYfighting/dsh-science-plugin",
+      "owner": "SPYfighting",
+      "repo": "dsh-science-plugin",
+      "description": "DSH 科研工作台。",
+      "stars": 0,
+      "install": "dsh plugin --profile web add dsh-science-plugin@latest",
       "category": "agent-orchestration"
     },
     {
@@ -1864,6 +2304,156 @@ window.__DSH_DATA__ = {
       "category": "context-memory"
     },
     {
+      "name": "dsh-tool-user-memory",
+      "url": "https://github.com/IAMLieutenant/dsh-tool-user-memory",
+      "owner": "IAMLieutenant",
+      "repo": "dsh-tool-user-memory",
+      "description": "本地 Markdown 用户与项目记忆，支持历史记录、归档及迁移回滚。",
+      "stars": 4,
+      "install": null,
+      "category": "context-memory"
+    },
+    {
+      "name": "dsh-ctx-budget",
+      "url": "https://github.com/LUgABeEEE/dsh-ctx-budget",
+      "owner": "LUgABeEEE",
+      "repo": "dsh-ctx-budget",
+      "description": "上下文预算审计和压缩辅助。",
+      "stars": 1,
+      "install": null,
+      "category": "context-memory"
+    },
+    {
+      "name": "dsh-context-rescue",
+      "url": "https://github.com/Lequait/dsh-context-rescue",
+      "owner": "Lequait",
+      "repo": "dsh-context-rescue",
+      "description": "上下文超窗后的急救和无额外模型折叠。",
+      "stars": 1,
+      "install": null,
+      "category": "context-memory"
+    },
+    {
+      "name": "dsh-study-mode",
+      "url": "https://github.com/waspqj/dsh-study-mode",
+      "owner": "waspqj",
+      "repo": "dsh-study-mode",
+      "description": "学习模式：Agent 预设与知识库侧栏。",
+      "stars": 1,
+      "install": "dsh plugin --profile web add dsh-study-mode",
+      "category": "context-memory"
+    },
+    {
+      "name": "solopup-memory",
+      "url": "https://github.com/OakcoderX/solopup-memory",
+      "owner": "OakcoderX",
+      "repo": "solopup-memory",
+      "description": "面向 DSH 的长期记忆工具。",
+      "stars": 2,
+      "install": "dsh plugin --profile desktop add solopup-memory",
+      "category": "context-memory"
+    },
+    {
+      "name": "ai-context-doctor",
+      "url": "https://github.com/WJDdidi-1/ai-context-doctor",
+      "owner": "WJDdidi-1",
+      "repo": "ai-context-doctor",
+      "description": "检查代码代理读取上下文时可能涉及的敏感或不必要文件。",
+      "stars": 1,
+      "install": null,
+      "category": "context-memory"
+    },
+    {
+      "name": "task-passport",
+      "url": "https://github.com/dongsheng123132/task-passport",
+      "owner": "dongsheng123132",
+      "repo": "task-passport",
+      "description": "任务上下文与交接信息管理。",
+      "stars": 10,
+      "install": "dsh plugin --profile web add task-passport@0.3.2",
+      "category": "context-memory"
+    },
+    {
+      "name": "dsh-docsmint",
+      "url": "https://github.com/HiAi-gg/dsh-docsmint",
+      "owner": "HiAi-gg",
+      "repo": "dsh-docsmint",
+      "description": "文档与知识工作区。",
+      "stars": 1,
+      "install": "dsh plugin --profile web add @hiai-gg/dsh-docsmint",
+      "category": "context-memory"
+    },
+    {
+      "name": "dsh-sidecar",
+      "url": "https://github.com/jam2h/dsh-sidecar",
+      "owner": "jam2h",
+      "repo": "dsh-sidecar",
+      "description": "基于压缩主会话目录的侧边问答。",
+      "stars": 2,
+      "install": "dsh plugin --profile desktop add @jam2h/dsh-sidecar",
+      "category": "context-memory"
+    },
+    {
+      "name": "dsh-evolution",
+      "url": "https://github.com/veritaswiki/dsh-evolution",
+      "owner": "veritaswiki",
+      "repo": "dsh-evolution",
+      "description": "会话后技能复盘、审查门与版本回滚。",
+      "stars": 1,
+      "install": "dsh plugin --profile web add github:veritaswiki/dsh-evolution",
+      "category": "context-memory"
+    },
+    {
+      "name": "dsh-auto-context",
+      "url": "https://github.com/ASD-2233996/dsh-auto-context",
+      "owner": "ASD-2233996",
+      "repo": "dsh-auto-context",
+      "description": "自动管理和优化 AI 上下文。",
+      "stars": 0,
+      "install": "dsh plugin --profile web add @asd2233996/dsh-auto-context",
+      "category": "context-memory"
+    },
+    {
+      "name": "dsh-memory-domains",
+      "url": "https://github.com/lmx494/dsh-memory-domains",
+      "owner": "lmx494",
+      "repo": "dsh-memory-domains",
+      "description": "按领域保存由 AI 草拟、人工审批的记忆卡片，保留来源及审核记录。",
+      "stars": 1,
+      "install": "dsh plugin --profile desktop add dsh-memory-domains",
+      "category": "context-memory"
+    },
+    {
+      "name": "dsh-session-continuity",
+      "url": "https://github.com/ymck-x/dsh-session-continuity",
+      "owner": "ymck-x",
+      "repo": "dsh-session-continuity",
+      "description": "向新会话注入上一会话的简短接续指针。",
+      "stars": 4,
+      "install": null,
+      "category": "context-memory"
+    },
+    {
+      "name": "dsh-sieve",
+      "url": "https://github.com/Sev7eEn7/dsh-sieve",
+      "owner": "Sev7eEn7",
+      "repo": "dsh-sieve",
+      "description": "过滤工具输出、裁剪陈旧上下文并按需披露技能。",
+      "stars": 114,
+      "install": "dsh plugin --profile web add dsh-sieve@0.4.1",
+      "category": "context-memory"
+    },
+    {
+      "name": "qing-self",
+      "url": "https://github.com/malabananclauss-rgb/qing-self",
+      "owner": "malabananclauss-rgb",
+      "repo": "qing-self",
+      "description": "跨模型延续的分层记忆、判断卡与会话交接包。",
+      "stars": 0,
+      "install": null,
+      "category": "context-memory"
+    },
+    {
       "name": "modlens",
       "url": "https://github.com/liustack/modlens",
       "owner": "liustack",
@@ -2041,6 +2631,26 @@ window.__DSH_DATA__ = {
       "description": "Labnana 图片生成插件：文生图/图生图/精准编辑，支持 NanoBanana Pro、GPT-Image-2、Wan2.7、Seedream，对话内图片卡片 + 积分预估",
       "stars": 2,
       "install": "dsh plugin add github:exoticknight/dsh-labnana",
+      "category": "multimodal"
+    },
+    {
+      "name": "dsh-agnes-image",
+      "url": "https://github.com/SZTMBABY/dsh-agnes-image",
+      "owner": "SZTMBABY",
+      "repo": "dsh-agnes-image",
+      "description": "图像和视频生成插件。",
+      "stars": 9,
+      "install": null,
+      "category": "multimodal"
+    },
+    {
+      "name": "dsh-lovideo",
+      "url": "https://github.com/oceanz0312/dsh-lovideo",
+      "owner": "oceanz0312",
+      "repo": "dsh-lovideo",
+      "description": "视频生成与处理插件。",
+      "stars": 11,
+      "install": "dsh plugin --profile web add dsh-lovideo",
       "category": "multimodal"
     },
     {
@@ -2314,6 +2924,96 @@ window.__DSH_DATA__ = {
       "category": "workflow-automation"
     },
     {
+      "name": "dsh-thinktank",
+      "url": "https://github.com/weibaohui/dsh-thinktank",
+      "owner": "weibaohui",
+      "repo": "dsh-thinktank",
+      "description": "智囊团：多种经典思维模型并行分析问题，综合形成共识、分歧、盲区和行动清单。",
+      "stars": 3,
+      "install": "dsh plugin add @weibaohui/dsh-thinktank",
+      "category": "workflow-automation"
+    },
+    {
+      "name": "dsh-advisor",
+      "url": "https://github.com/wweir/dsh-advisor",
+      "owner": "wweir",
+      "repo": "dsh-advisor",
+      "description": "以受限的只读子会话复核执行结果并给出分级建议。",
+      "stars": 1,
+      "install": null,
+      "category": "workflow-automation"
+    },
+    {
+      "name": "dsh-global-todo",
+      "url": "https://github.com/LUgABeEEE/dsh-global-todo",
+      "owner": "LUgABeEEE",
+      "repo": "dsh-global-todo",
+      "description": "跨会话全局待办清单。",
+      "stars": 12,
+      "install": "dsh plugin add dsh-global-todo",
+      "category": "workflow-automation"
+    },
+    {
+      "name": "dsh-agent-compare",
+      "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare",
+      "owner": "lijiaqi-AI-Product-Manager",
+      "repo": "dsh-agent-compare",
+      "description": "同步上下文对比 2–4 版回答、文件或网页，记录选择理由。",
+      "stars": 575,
+      "install": "dsh plugin --profile web add dsh-agent-compare",
+      "category": "workflow-automation"
+    },
+    {
+      "name": "dsh-execution-bus",
+      "url": "https://github.com/f-e-n-g-0531/dsh-execution-bus",
+      "owner": "f-e-n-g-0531",
+      "repo": "dsh-execution-bus",
+      "description": "萧何：声明式多步骤工具任务依赖调度、检查点与恢复记录。",
+      "stars": 1,
+      "install": null,
+      "category": "workflow-automation"
+    },
+    {
+      "name": "dsh-plugin-routerai",
+      "url": "https://github.com/router-ai/dsh-plugin-routerai",
+      "owner": "router-ai",
+      "repo": "dsh-plugin-routerai",
+      "description": "RouterAI 模型提供方。",
+      "stars": 1,
+      "install": "dsh plugin --profile desktop add @router-ai/dsh-plugin-routerai",
+      "category": "workflow-automation"
+    },
+    {
+      "name": "dsh-science-review",
+      "url": "https://github.com/SPYfighting/dsh-science-review",
+      "owner": "SPYfighting",
+      "repo": "dsh-science-review",
+      "description": "独立科研回答审查。",
+      "stars": 0,
+      "install": "dsh plugin --profile web add dsh-science-review@latest",
+      "category": "workflow-automation"
+    },
+    {
+      "name": "dsh-expert-panel",
+      "url": "https://github.com/veritaswiki/dsh-expert-panel",
+      "owner": "veritaswiki",
+      "repo": "dsh-expert-panel",
+      "description": "多专家 Agent 分析面板。",
+      "stars": 0,
+      "install": "dsh plugin --profile web add dsh-expert-panel",
+      "category": "workflow-automation"
+    },
+    {
+      "name": "dsh-ai-review",
+      "url": "https://github.com/lmx494/dsh-ai-review",
+      "owner": "lmx494",
+      "repo": "dsh-ai-review",
+      "description": "用异源模型审查代码、文档和方案，输出带证据的结构化结论。",
+      "stars": 0,
+      "install": "dsh plugin --profile web add dsh-ai-review",
+      "category": "workflow-automation"
+    },
+    {
       "name": "telegram",
       "url": "https://github.com/LoserFox/telegram",
       "owner": "LoserFox",
@@ -2514,6 +3214,46 @@ window.__DSH_DATA__ = {
       "category": "notifications-channels"
     },
     {
+      "name": "dsh-my-phone",
+      "url": "https://github.com/ssy-in/dsh-my-phone",
+      "owner": "ssy-in",
+      "repo": "dsh-my-phone",
+      "description": "手机端与 DSH 会话的远程交互。 远程访问，部署前核查鉴权及网络暴露。",
+      "stars": 0,
+      "install": null,
+      "category": "notifications-channels"
+    },
+    {
+      "name": "dsh-mishu",
+      "url": "https://github.com/AIcivilization/dsh-mishu",
+      "owner": "AIcivilization",
+      "repo": "dsh-mishu",
+      "description": "小秘书：GitHub 通知分诊与到期事项提醒。 自动处理 GitHub 通知与事项，需核查凭据和关闭权限。",
+      "stars": 2,
+      "install": null,
+      "category": "notifications-channels"
+    },
+    {
+      "name": "dsh-deepcanary",
+      "url": "https://github.com/Oscar-Williams/dsh-deepcanary",
+      "owner": "Oscar-Williams",
+      "repo": "dsh-deepcanary",
+      "description": "DSH 监测和通知插件。",
+      "stars": 182,
+      "install": "dsh plugin --profile web add dsh-deepcanary@0.2.0-rc.3",
+      "category": "notifications-channels"
+    },
+    {
+      "name": "dsh-phone",
+      "url": "https://github.com/opentandem/dsh-phone",
+      "owner": "opentandem",
+      "repo": "dsh-phone",
+      "description": "通过手机向 DSH 发送任务。 远程连接与后台 Runner 涉及权限。",
+      "stars": 1,
+      "install": null,
+      "category": "notifications-channels"
+    },
+    {
       "name": "dsh-browser",
       "url": "https://github.com/Lum1104/dsh-browser",
       "owner": "Lum1104",
@@ -2661,6 +3401,66 @@ window.__DSH_DATA__ = {
       "description": "为 agent 打造的多语言搜索工具（中文/英文/学术/代码/购物/金融/新闻/百科）",
       "stars": 291,
       "install": "dsh plugin add github:taxueseek/argo",
+      "category": "browser-search"
+    },
+    {
+      "name": "dsh-web-search-anysearch",
+      "url": "https://github.com/sheen945/dsh-web-search-anysearch",
+      "owner": "sheen945",
+      "repo": "dsh-web-search-anysearch",
+      "description": "AnySearch 搜索提供方与设置切换卡片。",
+      "stars": 0,
+      "install": null,
+      "category": "browser-search"
+    },
+    {
+      "name": "dsh-bug-gps",
+      "url": "https://github.com/lijiaqi-AI-Product-Manager/dsh-bug-gps",
+      "owner": "lijiaqi-AI-Product-Manager",
+      "repo": "dsh-bug-gps",
+      "description": "录制浏览器问题、固定预期并复核修复。",
+      "stars": 1,
+      "install": "dsh plugin --profile web add dsh-bug-gps@1.0.0",
+      "category": "browser-search"
+    },
+    {
+      "name": "better-ego-browser",
+      "url": "https://github.com/cyrus-xc/better-ego-browser",
+      "owner": "cyrus-xc",
+      "repo": "better-ego-browser",
+      "description": "DSH 的 ego lite 浏览器集成。 浏览器控制涉及已登录页面，请核查权限。",
+      "stars": 3,
+      "install": null,
+      "category": "browser-search"
+    },
+    {
+      "name": "dsh-qwen-websearch",
+      "url": "https://github.com/Archerkattri/dsh-qwen-websearch",
+      "owner": "Archerkattri",
+      "repo": "dsh-qwen-websearch",
+      "description": "接入千问网页搜索。",
+      "stars": 0,
+      "install": null,
+      "category": "browser-search"
+    },
+    {
+      "name": "google-trends-for-agent",
+      "url": "https://github.com/meka-im/google-trends-for-agent",
+      "owner": "meka-im",
+      "repo": "google-trends-for-agent",
+      "description": "Agent 使用 Google Trends 趋势查询。",
+      "stars": 311,
+      "install": "dsh plugin --profile web add google-trends-for-agent",
+      "category": "browser-search"
+    },
+    {
+      "name": "deepseek-harness-connector",
+      "url": "https://github.com/CorsenAI/deepseek-harness-connector",
+      "owner": "CorsenAI",
+      "repo": "deepseek-harness-connector",
+      "description": "浏览器扩展与本地 companion，连接 DSH 到经用户授权的标签页。 浏览器操作涉及已登录标签页，请核查权限。",
+      "stars": 0,
+      "install": null,
       "category": "browser-search"
     },
     {
@@ -3084,6 +3884,176 @@ window.__DSH_DATA__ = {
       "category": "infrastructure-dev"
     },
     {
+      "name": "dsh-maze",
+      "url": "https://github.com/lamost423/dsh-maze",
+      "owner": "lamost423",
+      "repo": "dsh-maze",
+      "description": "执行迷宫：可视化 Agent 执行轨迹、工具与 Token 数据，支持多会话对比。",
+      "stars": 99,
+      "install": "dsh plugin --profile web add dsh-maze",
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-version-guard",
+      "url": "https://github.com/skyjjgw/dsh-version-guard",
+      "owner": "skyjjgw",
+      "repo": "dsh-version-guard",
+      "description": "记录插件版本与 profile 快照，启动失败时可通过独立恢复页回退。",
+      "stars": 2,
+      "install": "dsh plugin --profile web add github:skyjjgw/dsh-version-guard",
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-remote-bridge",
+      "url": "https://github.com/westanke/dsh-remote-bridge",
+      "owner": "westanke",
+      "repo": "dsh-remote-bridge",
+      "description": "DSH 远程连接桥接与部署运维。 远程访问涉及文件、设备与鉴权，部署前审查。",
+      "stars": 6,
+      "install": null,
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-plugin-example",
+      "url": "https://github.com/WJDdidi-1/dsh-plugin-example",
+      "owner": "WJDdidi-1",
+      "repo": "dsh-plugin-example",
+      "description": "DSH 插件开发示例。",
+      "stars": 0,
+      "install": "dsh plugin add dsh-plugin-example",
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-plugin-toolkit",
+      "url": "https://github.com/WJDdidi-1/dsh-plugin-toolkit",
+      "owner": "WJDdidi-1",
+      "repo": "dsh-plugin-toolkit",
+      "description": "DSH 插件开发工具包。",
+      "stars": 6,
+      "install": "dsh plugin add dsh-plugin-toolkit",
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-plugin-upgrader",
+      "url": "https://github.com/zuwenyin/dsh-plugin-upgrader",
+      "owner": "zuwenyin",
+      "repo": "dsh-plugin-upgrader",
+      "description": "插件升级管理。 升级前备份并核查变更。",
+      "stars": 3,
+      "install": null,
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-server-resources",
+      "url": "https://github.com/brungcm/dsh-server-resources",
+      "owner": "brungcm",
+      "repo": "dsh-server-resources",
+      "description": "只读查看 CPU、内存、磁盘及进程资源。",
+      "stars": 0,
+      "install": null,
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-code-report",
+      "url": "https://github.com/f-e-n-g-0531/dsh-code-report",
+      "owner": "f-e-n-g-0531",
+      "repo": "dsh-code-report",
+      "description": "生成多仓库 Git/SVN 发布报告。",
+      "stars": 0,
+      "install": "dsh plugin --profile desktop add @feng0531/dsh-code-report@1.10.3",
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-ruleset",
+      "url": "https://github.com/cengcengcai-creator/dsh-ruleset",
+      "owner": "cengcengcai-creator",
+      "repo": "dsh-ruleset",
+      "description": "验证 Agent 是否遵循 AGENTS.md 等项目规则。",
+      "stars": 0,
+      "install": "dsh plugin --profile web add dsh-ruleset",
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-restart-wake",
+      "url": "https://github.com/zgq0106/dsh-restart-wake",
+      "owner": "zgq0106",
+      "repo": "dsh-restart-wake",
+      "description": "DSH 重启唤醒与核心故障恢复。 重启会影响会话，先保存工作。",
+      "stars": 0,
+      "install": null,
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-service-check",
+      "url": "https://github.com/cndoin/dsh-service-check",
+      "owner": "cndoin",
+      "repo": "dsh-service-check",
+      "description": "检查 DSH Host Service 注入与方法调用，并生成插件脚手架、巡检仓库链接。",
+      "stars": 0,
+      "install": null,
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-plugin-index",
+      "url": "https://github.com/ymck-x/dsh-plugin-index",
+      "owner": "ymck-x",
+      "repo": "dsh-plugin-index",
+      "description": "DSH 插件索引与安装入口。",
+      "stars": 4,
+      "install": null,
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-workspace",
+      "url": "https://github.com/gabrielbav/dsh-workspace",
+      "owner": "gabrielbav",
+      "repo": "dsh-workspace",
+      "description": "DSH 插件合集：会话删除、MCP 连接器、插件扫描、代码沙箱及 AWS MCP。 各子包安装及安全边界不同，按独立文档核查。",
+      "stars": 0,
+      "install": null,
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "undohaven",
+      "url": "https://github.com/Antipas/undohaven",
+      "owner": "Antipas",
+      "repo": "undohaven",
+      "description": "DSH 家目录加密快照与恢复。 备份和恢复前核查密钥与恢复流程。",
+      "stars": 0,
+      "install": null,
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-oauth",
+      "url": "https://github.com/DSHJJJ/dsh-oauth",
+      "owner": "DSHJJJ",
+      "repo": "dsh-oauth",
+      "description": "DSH Web 第三方 OAuth/OIDC 登录与账号白名单。 涉及登录认证，生产部署前需独立安全审查。",
+      "stars": 0,
+      "install": null,
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "beforewrite",
+      "url": "https://github.com/caishengshuo/beforewrite",
+      "owner": "caishengshuo",
+      "repo": "beforewrite",
+      "description": "写盘前保存文件版本，支持差异查看和回滚。",
+      "stars": 1,
+      "install": null,
+      "category": "infrastructure-dev"
+    },
+    {
+      "name": "dsh-plugins-hub",
+      "url": "https://github.com/maryasov/dsh-plugins-hub",
+      "owner": "maryasov",
+      "repo": "dsh-plugins-hub",
+      "description": "插件市场侧栏与 Agent 搜索、详情、安装工具。 package.json 声明 MIT，独立许可证文件待补；第三方安装来源需核查。",
+      "stars": 0,
+      "install": null,
+      "category": "infrastructure-dev"
+    },
+    {
       "name": "dsh-gomoku",
       "url": "https://github.com/omdsh-dev/dsh-gomoku",
       "owner": "omdsh-dev",
@@ -3441,6 +4411,46 @@ window.__DSH_DATA__ = {
       "description": "元气鲸鱼娘桌宠：摸头养成 / 工作姿态联动 / 90+ 立绘 / 39 成就 / 自带设置面板，桌面端（DSH 0.2.0-rc.2）与旧版 Web 双端支持",
       "stars": 234,
       "install": "dsh plugin add github:Sutera-Diffusus/dsh-whale-musume",
+      "category": "fun-other"
+    },
+    {
+      "name": "dsh-ambient",
+      "url": "https://github.com/weibaohui/dsh-ambient",
+      "owner": "weibaohui",
+      "repo": "dsh-ambient",
+      "description": "白噪音播放器，支持多场景环境音、播放模式及定时关闭。",
+      "stars": 0,
+      "install": "dsh plugin --profile web add @weibaohui/dsh-ambient",
+      "category": "fun-other"
+    },
+    {
+      "name": "蓝毛小女仆 (cute-fat-fish-pet)",
+      "url": "https://github.com/12we21/cute-fat-fish-pet",
+      "owner": "12we21",
+      "repo": "cute-fat-fish-pet",
+      "description": "蓝毛小女仆桌宠：动画、陪聊及可选的屏幕互动。 可选屏幕互动涉及隐私，请核查权限。",
+      "stars": 43,
+      "install": null,
+      "category": "fun-other"
+    },
+    {
+      "name": "ui-muyu",
+      "url": "https://github.com/TongY1n/ui-muyu",
+      "owner": "TongY1n",
+      "repo": "ui-muyu",
+      "description": "可拖拽、点击敲击并累计功德的赛博木鱼。",
+      "stars": 2,
+      "install": "dsh plugin --profile web add github:TongY1n/ui-muyu",
+      "category": "fun-other"
+    },
+    {
+      "name": "dsh-game-market",
+      "url": "https://github.com/heswy/dsh-game-market",
+      "owner": "heswy",
+      "repo": "dsh-game-market",
+      "description": "DSH 游戏市场与娱乐扩展。",
+      "stars": 1,
+      "install": "dsh plugin add dsh-game-market",
       "category": "fun-other"
     },
     {

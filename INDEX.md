@@ -1,6 +1,6 @@
 # 插件总索引
 
-> 全部插件单文件扁平清单（按分类分组），方便在仓库里 `Ctrl+F` 全局搜索。共 **342** 条。
+> 全部插件单文件扁平清单（按分类分组），方便在仓库里 `Ctrl+F` 全局搜索。共 **443** 条。
 >
 > 返回：[README](README.md) · [中文](README.zh.md)
 
@@ -41,6 +41,13 @@
 | [dsh-webdav-server](https://github.com/weibaohui/dsh-webdav-server) | WebDAV 服务器：把一个共享目录变成 Windows/macOS/Linux 都能挂载成本地磁盘的 WebDAV 服务，令牌认证、可选只读、目录/端口/令牌全可配，设置页自带三平台挂载指南 | 1 | `dsh plugin add @weibaohui/dsh-webdav-server` |
 | [dsh-file-share](https://github.com/weibaohui/dsh-file-share) | 会话工作区文件管理：在对话区加「文件」tab，浏览当前会话工作区的目录树并就地管理（上传/下载/新建文件夹/改名/删除/搜索），文件可 @ 进对话框给 agent 处理 | 1 | `dsh plugin add @weibaohui/dsh-file-share` |
 | [dsh-dashboard](https://github.com/weibaohui/dsh-dashboard) | 使用量仪表盘：离线扫描会话日志，统计每日/每周/每月 token、估算费用、模型/工具/技能/命令榜、输出速度、工作时段与质量指标；gridstack+ECharts 卡片可拖拽编排，支持自定义公式与 AI 编排（提示词往返导入） | 3 | `dsh plugin add @weibaohui/dsh-dashboard` |
+| [dsh-favorites](https://github.com/weibaohui/dsh-favorites) | 会话收藏夹：文件夹、备注、继续会话及分支关系管理。 | 2 | `dsh plugin --profile web add @weibaohui/dsh-favorites` |
+| [dsh-model-priority](https://github.com/mengge237/dsh-model-priority) | 调整模型列表的显示优先级和顺序。 | 1 | `dsh plugin --profile web add github:mengge237/dsh-model-priority` |
+| [dsh-atlas](https://github.com/jameswatt139240-crypto/dsh-ATLAS) | 输入框 @ 引用文件行范围、技能、插件和仓库，预估引用 Token。 |  | `dsh plugin --profile web add github:jameswatt139240-crypto/dsh-ATLAS` |
+| [artifact-space](https://github.com/majestyjun/artifact-space) | Agent 产物的集中查看与管理。 |  | `dsh plugin add @xxjxx/artifact-space` |
+| [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) | CBM 自动刷新工具。 |  |  |
+| [gis-workbench](https://github.com/yinchuanqi/gis-workbench) | 基于 MapLibre GL JS 的 GIS 工作台。 | 3 | `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14` |
+| [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) | DSH 会话删除管理。 涉及永久删除会话，操作前备份。 | 2 |  |
 
 [↩ 回到 🛠️ 工具类 Tools 分类页](plugins/tools.md)
 
@@ -66,6 +73,10 @@
 | [forkprobe](https://github.com/Jayden-X-L/forkprobe) | 同一任务对比多个 skill 并选出最优 | 75 | `dsh plugin add github:Jayden-X-L/forkprobe` |
 | [dsh-amphoreus](https://github.com/xi-kari/dsh-amphoreus) | 把 δ-me13（翁法罗斯）13 张角色技能卡变成席位工作区：逐席主题与壁纸、首轮注入技能卡、对话表情、每席记忆与预设、Alt+数字切席、派发与移交总览画布；技能套件从本地目录读取，不随插件打包 | 6 | `dsh plugin add dsh-amphoreus` |
 | [skills-management](https://github.com/weibaohui/skills-management) | 技能市场：一个页面管理本机所有 coding agent 的技能，一键收编进 DSH 用户库；内置 6600+ 技能市场，支持注入开销（≈token）统计与模型可见性治理 | 46 | `dsh plugin add @weibaohui/skills-management` |
+| [omni-learning-anything](https://github.com/ShawnRen57/omni-learning-anything) | 生成个性化学习计划与图文每日课程的 Agent Skill，支持 DSH 原生技能目录。 | 3 |  |
+| [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) | DSH 技能管理工具。 | 1 | `dsh plugin add dsh-skills-tools` |
+| [dsh-skill-starter](https://github.com/ymck-x/dsh-skill-starter) | 基础技能与中文工程流程技能管理。 | 2 | `dsh plugin --profile desktop add dsh-skill-starter` |
+| [dsh-mole (Mole)](https://github.com/tw93/Mole) | Mole 官方 DSH 磁盘清理技能，支持占用分析、清理预览及健康状态（星数为整个 Mole 仓库）。 涉及磁盘清理，仅在确认预览后执行。 | 77344 |  |
 
 [↩ 回到 🧩 技能类 Skills 分类页](plugins/skills.md)
 
@@ -81,6 +92,9 @@
 | [shadow-vision](https://github.com/WardLu/shadow-vision) | 开源 MCP 视觉 server，给纯文本 LLM 图片理解/OCR/UI 检查 | 1 |  |
 | [mcp-bridge](https://github.com/WongJingGitt/mcp-bridge) | MCP 浏览器桥接，让网页端 AI 调用 MCP 工具 | 46 |  |
 | [dsh-acp-for-bitfun](https://github.com/bobleer/dsh-acp-for-bitfun) | BitFun 与 DSH 的 ACP 交互对接 | 10 | `dsh plugin add dsh-acp-for-bitfun` |
+| [dsh-mcp-skills-board](https://github.com/JasperPengC/dsh-mcp-skills-board) | 集中管理 DSH 的 MCP 与技能。 | 3 | `dsh plugin --profile desktop add dsh-mcp-skills-board` |
+| [callai-seo-mcp](https://github.com/hanshengcc/callai-seo-mcp) | SEO 相关 MCP 工具。 | 1 | `dsh plugin --profile web add @callaiapi/seo` |
+| [dsh-mcp-station](https://github.com/WilShi/dsh-mcp-station) | 聚合 MCP 市场与管理入口。 第三方插件安装前请审查来源。 |  |  |
 
 [↩ 回到 🔌 MCP 接入 分类页](plugins/mcp.md)
 
@@ -135,6 +149,26 @@
 | [dsh-worktree](https://github.com/alpacachen/dsh-worktree) | 极简 Git worktree 管理：一个按钮和一个对话框创建任务分支 worktree，并直接打开为 DSH Workspace · `dsh plugin --profile web add @alpacachen/dsh-simple-worktree` | 2 |  |
 | [dsh-settings-ui](https://github.com/weibaohui/dsh-settings-ui) | 设置界面自定义：调整原生设置窗口大小（全屏/预置/自定义宽高）、背景透明度与背景（主题/颜色/图片），悬浮球即开即调 | 6 | `dsh plugin add @weibaohui/dsh-settings-ui` |
 | [dsh-park-notes](https://github.com/kevin-zx/dsh-park-notes) | 等待 AI 输出时随手记录想聊的话题：输入框上方常驻「稍后说」便签条，零打断、随会话保存，稍后一键带入草稿 |  | `dsh plugin --profile web add github:kevin-zx/dsh-park-notes` |
+| [dsh-tool-indent](https://github.com/Asheep233/dsh-tool-indent) | 工具调用统一缩进，可调摘要灰度与行间距。 | 1 | `dsh plugin --profile web add github:Asheep233/dsh-tool-indent` |
+| [dsh-aide](https://github.com/PrismScopes/dsh-aide) | AI 与 IDE 集成工作台。 | 2 | `dsh plugin --profile web add dsh-aide` |
+| [dsh-boot-sequence-NICE](https://github.com/gxz19940730-blip/dsh-boot-sequence-NICE) | 可配置 DSH 启动画面，播放自定义视频及图片序列。 | 1 | `dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE` |
+| [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) | 输入框括号引号配对、选中环绕和词语/文件补全。 | 1 |  |
+| [dsh-sidebar-tidy](https://github.com/weibaohui/dsh-sidebar-tidy) | 侧栏收纳和整理。 | 1 | `dsh plugin --profile web add @weibaohui/dsh-sidebar-tidy` |
+| [dsh-usage-chart](https://github.com/Max-Samson/dsh-usage-chart) | 模型使用量与消耗统计图表。 | 9 | `dsh plugin --profile web add dsh-usage-chart` |
+| [dsh-sidebar-density](https://github.com/LUgABeEEE/dsh-sidebar-density) | 调整 DSH 侧栏列表密度和布局。 | 1 |  |
+| [dsh-model-tidy](https://github.com/star-Cosmo/dsh-model-tidy) | 隐藏、重命名及排序模型与提供方。 | 7 |  |
+| [dsh-theme-un](https://github.com/muzapar00/united_nation_skin_deepseek_harness) | 联合国风格皮肤与语言选择器。 | 1 | `dsh plugin --profile web add github:muzapar00/united_nation_skin_deepseek_harness` |
+| [dsh-quote-context](https://github.com/Yhx888/dsh-quote-context) | 会话划词引用、批注及原文跳转。 |  | `dsh plugin --profile web add github:Yhx888/dsh-quote-context` |
+| [dsh-mindmap-live](https://github.com/SSShooter/dsh-mindmap-live) | 会话中的实时思维导图。 | 4 |  |
+| [DeepSeek-Usage](https://github.com/sdiwenchen-lang/DeepSeek-Usage) | 官方账户余额、账单与本地会话 Token 用量分析。 涉及已登录账号会话与用量数据。 | 3 |  |
+| [dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) | 鲸迹：DSH 本地成就、海洋收藏和像素水族箱。 | 4 |  |
+| [dsh-quote-reply](https://github.com/gf691271/dsh-quote-reply) | 会话内容引用回复。 | 1 | `dsh plugin add dsh-quote-reply` |
+| [dsh-artifacts](https://github.com/modusensus/dsh-artifacts) | 产物展示面板。 |  |  |
+| [dsh-prompt-optimizer](https://github.com/ViewWay/dsh-prompt-optimizer) | 多轮提示词改写，支持角色、技能感知及逐轮预览。 | 3 | `dsh plugin --profile web add @yimiliya/dsh-prompt-optimizer-bundle` |
+| [dsh-zhuoer-theme](https://github.com/zuoyunlai/dsh-zhuoer-theme) | 主题配色预设与自定义编辑器，支持 AI 生成配色。 | 15 |  |
+| [dsh-fluent-korean](https://github.com/mubaid/dsh-fluent-korean) | 可切换的韩语输出风格。 |  |  |
+| [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) | 提示词模板库：分类、收藏、搜索及变量填充。 | 1 | `dsh plugin --profile web add dsh-prompt-hub` |
+| [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) | 研究会话图谱，支持分支、会话汇合与知识卡片。 | 9 | `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5` |
 
 [↩ 回到 🎨 Web UI / 皮肤 / 主题 分类页](plugins/ui-themes.md)
 
@@ -163,6 +197,9 @@
 | [dsh-mobile](https://github.com/lehhair/dsh-mobile) | 移动端客户端（⚠️ dsh-external，公开性待核实） | 26 |  |
 | [deepseek-harness-tui](https://github.com/openma-ai/deepseek-harness-tui) | Rust/ratatui 编写的 DSH 终端 TUI | 87 | `dsh plugin add github:openma-ai/deepseek-harness-tui` |
 | [dsh-ssh-tui](https://github.com/cyjyyd/dsh-ssh-tui) | 跳板机/高延迟 SSH 上的 DSH 终端：纯 ANSI、增量重绘；SSH 掉线后会话不丢，`--resume` 接回 · `dsh plugin --profile tui add dsh-ssh-tui` | 3 |  |
+| [dsh-adapt-packs](https://github.com/LUgABeEEE/dsh-adapt-packs) | 移动端适配包与兼容列表。 | 2 | `dsh plugin add dsh-adapt-packs` |
+| [Rowel](https://github.com/0x5446/rowel) | DSH 原生 iPhone 客户端。 远程客户端，核查设备配对与授权。 | 6 |  |
+| [DSH-Mobile-Agent-Remote](https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote) | 手机端远程连接 DSH Agent。 远程任务与审批，部署前核查鉴权。 | 1 |  |
 
 [↩ 回到 🖥️ 桌面端 / TUI / 移动端 分类页](plugins/desktop-tui-mobile.md)
 
@@ -185,6 +222,13 @@
 | [dsh-product-subagent-console](https://github.com/Jokasa7/dsh-product-subagent-console) | DSH 对话级多 Agent 工作台：可编辑任务方案、观察真实子会话树、对照计划与实际运行，并生成基于证据的恢复预览 · [v0.9.0 安装说明](https://github.com/Jokasa7/dsh-product-subagent-console#install) | 2 |  |
 | [dsh-smart-title](https://github.com/weibaohui/dsh-smart-title) | 会话智能标题：每轮对话结束后用一次独立的辅助 LLM 调用对「用户消息+助手回答」完整转写做总结，标题跟随会话真实主题而不是复述第一句话；首条消息即时生成标题、内置标题失败在后续轮次自动重试、用户手动改名绝不被覆盖、自动跳过子代理与 fork 会话 | 10 | `dsh plugin add @weibaohui/dsh-smart-title` |
 | [experts-management](https://github.com/weibaohui/experts-management) | 专家管理：管理 ntd 格式的专家与专家团队（plugin.json + Agent MD + 技能集），内置 50+ 专家市场，`/expert-名称` 以专家身份执行任务，不占模型目录 token | 4 | `dsh plugin add @weibaohui/experts-management` |
+| [dsh-agent-mailbox](https://github.com/polaris-smart/dsh-agent-mailbox) | 项目范围内的跨 Agent 信箱与任务板，桥接 agent-mailbox。 | 1 |  |
+| [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) | 持久 Agent 团队：跨会话保留成员身份、记忆和技能，通过频道及任务线程协作。 | 126 | `dsh plugin --profile web add @contexera/dsh-agent-team@0.2.9` |
+| [dsh-orquestrator](https://github.com/frederico-kluser/dsh-orquestrator) | 为 DSH 子 Agent 配置模型、推理力度与输出 Token 上限。 | 1 | `dsh plugin --profile web add github:frederico-kluser/dsh-orquestrator` |
+| [dsh-subagent-watchdog](https://github.com/Lequait/dsh-subagent-watchdog) | 子 Agent 因上游失败异常退出时通知主 Agent。 |  |  |
+| [LMTAgent](https://github.com/ECCVIK/LMTAgent) | 多 Agent 编排与协作。 | 2 | `dsh plugin add github:ECCVIK/LMTAgent` |
+| [dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) | 主会话向独立后台子会话派发任务，报告自动回流。 | 4 |  |
+| [dsh-science-plugin](https://github.com/SPYfighting/dsh-science-plugin) | DSH 科研工作台。 |  | `dsh plugin --profile web add dsh-science-plugin@latest` |
 
 [↩ 回到 🤖 Agent 编排 / 多 Agent 分类页](plugins/agent-orchestration.md)
 
@@ -224,6 +268,21 @@
 | [hermes-loop](https://github.com/weibaohui/hermes-loop) | 自动复盘：对话收尾后自动把有价值的经验蒸馏成可复用技能存入技能库，支持审批模式与技能库治理（归档/恢复，永不直接删除） | 16 | `dsh plugin add @weibaohui/hermes-loop` |
 | [dsh-session-manager](https://github.com/SunshineR04/dsh-session-manager) | 已归档会话管理：设置页列出/恢复/彻底删除（直接物理删除，无备份层），会话菜单红色删除项；已打开的会话也能立即删除（墓碑隐藏，重启后自动清理） | 2 | `dsh plugin add github:SunshineR04/dsh-session-manager` |
 | [context-razor](https://github.com/weibaohui/context-razor) | 上下文剃刀：把当前会话上下文逐条列出（角色/预览/≈token 估算），超阈值标红，勾选后不经 LLM 精确裁剪，删了什么一目了然 | 3 | `dsh plugin add @weibaohui/context-razor` |
+| [dsh-tool-user-memory](https://github.com/IAMLieutenant/dsh-tool-user-memory) | 本地 Markdown 用户与项目记忆，支持历史记录、归档及迁移回滚。 | 4 |  |
+| [dsh-ctx-budget](https://github.com/LUgABeEEE/dsh-ctx-budget) | 上下文预算审计和压缩辅助。 | 1 |  |
+| [dsh-context-rescue](https://github.com/Lequait/dsh-context-rescue) | 上下文超窗后的急救和无额外模型折叠。 | 1 |  |
+| [dsh-study-mode](https://github.com/waspqj/dsh-study-mode) | 学习模式：Agent 预设与知识库侧栏。 | 1 | `dsh plugin --profile web add dsh-study-mode` |
+| [solopup-memory](https://github.com/OakcoderX/solopup-memory) | 面向 DSH 的长期记忆工具。 | 2 | `dsh plugin --profile desktop add solopup-memory` |
+| [ai-context-doctor](https://github.com/WJDdidi-1/ai-context-doctor) | 检查代码代理读取上下文时可能涉及的敏感或不必要文件。 | 1 |  |
+| [task-passport](https://github.com/dongsheng123132/task-passport) | 任务上下文与交接信息管理。 | 10 | `dsh plugin --profile web add task-passport@0.3.2` |
+| [dsh-docsmint](https://github.com/HiAi-gg/dsh-docsmint) | 文档与知识工作区。 | 1 | `dsh plugin --profile web add @hiai-gg/dsh-docsmint` |
+| [dsh-sidecar](https://github.com/jam2h/dsh-sidecar) | 基于压缩主会话目录的侧边问答。 | 2 | `dsh plugin --profile desktop add @jam2h/dsh-sidecar` |
+| [dsh-evolution](https://github.com/veritaswiki/dsh-evolution) | 会话后技能复盘、审查门与版本回滚。 | 1 | `dsh plugin --profile web add github:veritaswiki/dsh-evolution` |
+| [dsh-auto-context](https://github.com/ASD-2233996/dsh-auto-context) | 自动管理和优化 AI 上下文。 |  | `dsh plugin --profile web add @asd2233996/dsh-auto-context` |
+| [dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) | 按领域保存由 AI 草拟、人工审批的记忆卡片，保留来源及审核记录。 | 1 | `dsh plugin --profile desktop add dsh-memory-domains` |
+| [dsh-session-continuity](https://github.com/ymck-x/dsh-session-continuity) | 向新会话注入上一会话的简短接续指针。 | 4 |  |
+| [dsh-sieve](https://github.com/Sev7eEn7/dsh-sieve) | 过滤工具输出、裁剪陈旧上下文并按需披露技能。 | 114 | `dsh plugin --profile web add dsh-sieve@0.4.1` |
+| [qing-self](https://github.com/malabananclauss-rgb/qing-self) | 跨模型延续的分层记忆、判断卡与会话交接包。 |  |  |
 
 [↩ 回到 🧠 上下文 / 记忆 分类页](plugins/context-memory.md)
 
@@ -249,6 +308,8 @@
 | [dsh-plugin-aigc-canvas](https://github.com/HuanLinOTO/dsh-plugin-aigc-canvas) | provider 无关的 AIGC HTTP 桥 + 自由画布 + ffmpeg 后处理 | 19 | `dsh plugin add @huanlin/dsh-plugin-aigc-canvas` |
 | [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 纯文本模型的视觉路由：免费视觉链 + 像素级视觉工具（问答/定位/裁剪/OCR） | 1317 | `dsh plugin add dsh-vision-router` |
 | [dsh-labnana](https://github.com/exoticknight/dsh-labnana) | Labnana 图片生成插件：文生图/图生图/精准编辑，支持 NanoBanana Pro、GPT-Image-2、Wan2.7、Seedream，对话内图片卡片 + 积分预估 | 2 | `dsh plugin add github:exoticknight/dsh-labnana` |
+| [dsh-agnes-image](https://github.com/SZTMBABY/dsh-agnes-image) | 图像和视频生成插件。 | 9 |  |
+| [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) | 视频生成与处理插件。 | 11 | `dsh plugin --profile web add dsh-lovideo` |
 
 [↩ 回到 👁️ 多模态 / 视觉 分类页](plugins/multimodal.md)
 
@@ -283,6 +344,15 @@
 | [dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) | 审批链上的第二模型自动审查：只读审查子代理给出带理由的 allow/deny 裁决，默认失败即拒绝、全程可审计 | 256 | `dsh plugin add dsh-auto-review` |
 | [dsh-continue](https://github.com/weibaohui/dsh-continue) | 自动续跑：agent 会话中断后自动续上，按失败类型（限流/额度/鉴权/上下文超限/崩溃孤儿）路由到退避重试、换模型、压缩上下文后继续或止损通知，规则可视化编辑 | 8 | `dsh plugin add @weibaohui/dsh-continue` |
 | [dsh-tasks](https://github.com/weibaohui/dsh-tasks) | 定时任务：用 cron 表达式定时执行提示词，到点自动开一个新 agent 会话替你干活，支持绑定工作区、手动立即执行与会话自动命名 | 11 | `dsh plugin add @weibaohui/dsh-tasks` |
+| [dsh-thinktank](https://github.com/weibaohui/dsh-thinktank) | 智囊团：多种经典思维模型并行分析问题，综合形成共识、分歧、盲区和行动清单。 | 3 | `dsh plugin add @weibaohui/dsh-thinktank` |
+| [dsh-advisor](https://github.com/wweir/dsh-advisor) | 以受限的只读子会话复核执行结果并给出分级建议。 | 1 |  |
+| [dsh-global-todo](https://github.com/LUgABeEEE/dsh-global-todo) | 跨会话全局待办清单。 | 12 | `dsh plugin add dsh-global-todo` |
+| [dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) | 同步上下文对比 2–4 版回答、文件或网页，记录选择理由。 | 575 | `dsh plugin --profile web add dsh-agent-compare` |
+| [dsh-execution-bus](https://github.com/f-e-n-g-0531/dsh-execution-bus) | 萧何：声明式多步骤工具任务依赖调度、检查点与恢复记录。 | 1 |  |
+| [dsh-plugin-routerai](https://github.com/router-ai/dsh-plugin-routerai) | RouterAI 模型提供方。 | 1 | `dsh plugin --profile desktop add @router-ai/dsh-plugin-routerai` |
+| [dsh-science-review](https://github.com/SPYfighting/dsh-science-review) | 独立科研回答审查。 |  | `dsh plugin --profile web add dsh-science-review@latest` |
+| [dsh-expert-panel](https://github.com/veritaswiki/dsh-expert-panel) | 多专家 Agent 分析面板。 |  | `dsh plugin --profile web add dsh-expert-panel` |
+| [dsh-ai-review](https://github.com/lmx494/dsh-ai-review) | 用异源模型审查代码、文档和方案，输出带证据的结构化结论。 |  | `dsh plugin --profile web add dsh-ai-review` |
 
 [↩ 回到 🔁 工作流 / 自动化 分类页](plugins/workflow-automation.md)
 
@@ -310,6 +380,10 @@
 | [dsh-share](https://github.com/hellodigua/dsh-share) | 一键分享你的对话 | 44 | `dsh plugin add @dsh-external/dsh-share` |
 | [dsh-conversation-share](https://github.com/bill9109/dsh-conversation-share) | 分享任意段落的对话 | 3 | `dsh plugin add @bill9109/dsh-conversation-share` |
 | [dsh-remote-dsh](https://github.com/hutao562/dsh-remote-dsh) | 在侧边栏顶部加一行，点击后整页切换成另一台 DSH 主机的 Web GUI（通过回环端口访问），并在该行显示那台主机的会话状态（运行中、有新活动、正等你回答） · `dsh plugin --profile web add dsh-remote-dsh` | 2 |  |
+| [dsh-my-phone](https://github.com/ssy-in/dsh-my-phone) | 手机端与 DSH 会话的远程交互。 远程访问，部署前核查鉴权及网络暴露。 |  |  |
+| [dsh-mishu](https://github.com/AIcivilization/dsh-mishu) | 小秘书：GitHub 通知分诊与到期事项提醒。 自动处理 GitHub 通知与事项，需核查凭据和关闭权限。 | 2 |  |
+| [dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary) | DSH 监测和通知插件。 | 182 | `dsh plugin --profile web add dsh-deepcanary@0.2.0-rc.3` |
+| [dsh-phone](https://github.com/opentandem/dsh-phone) | 通过手机向 DSH 发送任务。 远程连接与后台 Runner 涉及权限。 | 1 |  |
 
 [↩ 回到 📡 通知 / 渠道 / 远程 分类页](plugins/notifications-channels.md)
 
@@ -332,6 +406,12 @@
 | [dsh-web-search-pro](https://github.com/anweat/dsh-web-search-pro) | 增强持久搜索（多引擎 + SQLite/LRU 缓存 + Playwright 渲染） | 92 | `dsh plugin add dsh-web-search-pro` |
 | [modsearch](https://github.com/liustack/modsearch) | CLI 搜索工具：把搜索查询转结构化 web 证据 JSON | 1078 | `dsh plugin add @liustack/modsearch` |
 | [argo](https://github.com/taxueseek/argo) | 为 agent 打造的多语言搜索工具（中文/英文/学术/代码/购物/金融/新闻/百科） | 291 | `dsh plugin add github:taxueseek/argo` |
+| [dsh-web-search-anysearch](https://github.com/sheen945/dsh-web-search-anysearch) | AnySearch 搜索提供方与设置切换卡片。 |  |  |
+| [dsh-bug-gps](https://github.com/lijiaqi-AI-Product-Manager/dsh-bug-gps) | 录制浏览器问题、固定预期并复核修复。 | 1 | `dsh plugin --profile web add dsh-bug-gps@1.0.0` |
+| [better-ego-browser](https://github.com/cyrus-xc/better-ego-browser) | DSH 的 ego lite 浏览器集成。 浏览器控制涉及已登录页面，请核查权限。 | 3 |  |
+| [dsh-qwen-websearch](https://github.com/Archerkattri/dsh-qwen-websearch) | 接入千问网页搜索。 |  |  |
+| [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | Agent 使用 Google Trends 趋势查询。 | 311 | `dsh plugin --profile web add google-trends-for-agent` |
+| [deepseek-harness-connector](https://github.com/CorsenAI/deepseek-harness-connector) | 浏览器扩展与本地 companion，连接 DSH 到经用户授权的标签页。 浏览器操作涉及已登录标签页，请核查权限。 |  |  |
 
 [↩ 回到 🌐 浏览器 / 搜索 分类页](plugins/browser-search.md)
 
@@ -381,6 +461,23 @@
 | [dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) | Claude Code 风格声明式权限规则：按序 allow/deny/ask YAML 规则在 tools/pre-execute 瀑布匹配工具名/参数/工作区路径/agent 身份，会话日志审计 + 干跑 + 热重载 | 144 | `dsh plugin add dsh-permission-rules` |
 | [user-management](https://github.com/weibaohui/user-management) | 用户管理：给 dsh web 加登录门禁，未登录访问弹登录/注册页，首个注册者自动成为管理员；管理员可管理用户/角色，带登录与访问审计 | 1 | `dsh plugin add @weibaohui/user-management` |
 | [dsh-privacy-guard](https://github.com/amwangfan/dsh-privacy-guard) | 隐私保护：本地网关凭据脱敏与流式还原、豁免白名单、加密密钥管理、凭据保护模型入口，内置 Qwen2.5-0.5B 本地模型探针与泄密探测沙箱及部署控制 |  | `dsh plugin add github:amwangfan/dsh-privacy-guard` |
+| [dsh-maze](https://github.com/lamost423/dsh-maze) | 执行迷宫：可视化 Agent 执行轨迹、工具与 Token 数据，支持多会话对比。 | 99 | `dsh plugin --profile web add dsh-maze` |
+| [dsh-version-guard](https://github.com/skyjjgw/dsh-version-guard) | 记录插件版本与 profile 快照，启动失败时可通过独立恢复页回退。 | 2 | `dsh plugin --profile web add github:skyjjgw/dsh-version-guard` |
+| [dsh-remote-bridge](https://github.com/westanke/dsh-remote-bridge) | DSH 远程连接桥接与部署运维。 远程访问涉及文件、设备与鉴权，部署前审查。 | 6 |  |
+| [dsh-plugin-example](https://github.com/WJDdidi-1/dsh-plugin-example) | DSH 插件开发示例。 |  | `dsh plugin add dsh-plugin-example` |
+| [dsh-plugin-toolkit](https://github.com/WJDdidi-1/dsh-plugin-toolkit) | DSH 插件开发工具包。 | 6 | `dsh plugin add dsh-plugin-toolkit` |
+| [dsh-plugin-upgrader](https://github.com/zuwenyin/dsh-plugin-upgrader) | 插件升级管理。 升级前备份并核查变更。 | 3 |  |
+| [dsh-server-resources](https://github.com/brungcm/dsh-server-resources) | 只读查看 CPU、内存、磁盘及进程资源。 |  |  |
+| [dsh-code-report](https://github.com/f-e-n-g-0531/dsh-code-report) | 生成多仓库 Git/SVN 发布报告。 |  | `dsh plugin --profile desktop add @feng0531/dsh-code-report@1.10.3` |
+| [dsh-ruleset](https://github.com/cengcengcai-creator/dsh-ruleset) | 验证 Agent 是否遵循 AGENTS.md 等项目规则。 |  | `dsh plugin --profile web add dsh-ruleset` |
+| [dsh-restart-wake](https://github.com/zgq0106/dsh-restart-wake) | DSH 重启唤醒与核心故障恢复。 重启会影响会话，先保存工作。 |  |  |
+| [dsh-service-check](https://github.com/cndoin/dsh-service-check) | 检查 DSH Host Service 注入与方法调用，并生成插件脚手架、巡检仓库链接。 |  |  |
+| [dsh-plugin-index](https://github.com/ymck-x/dsh-plugin-index) | DSH 插件索引与安装入口。 | 4 |  |
+| [dsh-workspace](https://github.com/gabrielbav/dsh-workspace) | DSH 插件合集：会话删除、MCP 连接器、插件扫描、代码沙箱及 AWS MCP。 各子包安装及安全边界不同，按独立文档核查。 |  |  |
+| [undohaven](https://github.com/Antipas/undohaven) | DSH 家目录加密快照与恢复。 备份和恢复前核查密钥与恢复流程。 |  |  |
+| [dsh-oauth](https://github.com/DSHJJJ/dsh-oauth) | DSH Web 第三方 OAuth/OIDC 登录与账号白名单。 涉及登录认证，生产部署前需独立安全审查。 |  |  |
+| [beforewrite](https://github.com/caishengshuo/beforewrite) | 写盘前保存文件版本，支持差异查看和回滚。 | 1 |  |
+| [dsh-plugins-hub](https://github.com/maryasov/dsh-plugins-hub) | 插件市场侧栏与 Agent 搜索、详情、安装工具。 package.json 声明 MIT，独立许可证文件待补；第三方安装来源需核查。 |  |  |
 
 [↩ 回到 🏗️ 基础设施 / 插件管理 / 开发工具 分类页](plugins/infrastructure-dev.md)
 
@@ -424,6 +521,10 @@
 | [dsh-matrix](https://github.com/weibaohui/dsh-matrix) | 黑客帝国数字雨：对话窗口铺上经典的绿色字符雨背景——雨柱倾泻而下、白炽雨头绿身拖尾，agent 正在生成的 token 原文实时掺进雨里；透明度/速度/密度/字号/配色全部可调，雨势跟随 agent 活跃度起伏 |  | `dsh plugin add @weibaohui/dsh-matrix` |
 | [dsh-kite](https://github.com/weibaohui/dsh-kite) | 放风筝引擎：agent 编程时屏幕上放一只动画风筝——token 越多事件越密风筝飞得越高，随风漂移摆动，一根线牵在窗口底边；潍坊系框架卡组（沙燕/金鱼/蝴蝶/八卦/龙头等，硬翅软翅板式立体），形状×图案×配色全是可替换数据配置，支持把用户图片糊上风筝面、贴图随风筝姿态实时仿射变换 |  | `dsh plugin add @weibaohui/dsh-kite` |
 | [dsh-whale-musume](https://github.com/Sutera-Diffusus/dsh-whale-musume) | 元气鲸鱼娘桌宠：摸头养成 / 工作姿态联动 / 90+ 立绘 / 39 成就 / 自带设置面板，桌面端（DSH 0.2.0-rc.2）与旧版 Web 双端支持 | 234 | `dsh plugin add github:Sutera-Diffusus/dsh-whale-musume` |
+| [dsh-ambient](https://github.com/weibaohui/dsh-ambient) | 白噪音播放器，支持多场景环境音、播放模式及定时关闭。 |  | `dsh plugin --profile web add @weibaohui/dsh-ambient` |
+| [蓝毛小女仆 (cute-fat-fish-pet)](https://github.com/12we21/cute-fat-fish-pet) | 蓝毛小女仆桌宠：动画、陪聊及可选的屏幕互动。 可选屏幕互动涉及隐私，请核查权限。 | 43 |  |
+| [ui-muyu](https://github.com/TongY1n/ui-muyu) | 可拖拽、点击敲击并累计功德的赛博木鱼。 | 2 | `dsh plugin --profile web add github:TongY1n/ui-muyu` |
+| [dsh-game-market](https://github.com/heswy/dsh-game-market) | DSH 游戏市场与娱乐扩展。 | 1 | `dsh plugin add dsh-game-market` |
 
 [↩ 回到 🎮 娱乐 / 其他 分类页](plugins/fun-other.md)
 

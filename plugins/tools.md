@@ -37,6 +37,16 @@
 - [dsh-file-share](https://github.com/weibaohui/dsh-file-share) — 会话工作区文件管理：在对话区加「文件」tab，浏览当前会话工作区的目录树并就地管理（上传/下载/新建文件夹/改名/删除/搜索），文件可 @ 进对话框给 agent 处理 ⭐1 · `dsh plugin add @weibaohui/dsh-file-share`
 - [dsh-dashboard](https://github.com/weibaohui/dsh-dashboard) — 使用量仪表盘：离线扫描会话日志，统计每日/每周/每月 token、估算费用、模型/工具/技能/命令榜、输出速度、工作时段与质量指标；gridstack+ECharts 卡片可拖拽编排，支持自定义公式与 AI 编排（提示词往返导入） ⭐3 · `dsh plugin add @weibaohui/dsh-dashboard`
 
+## 社区投稿 / Community additions (2026-12)
+
+- [dsh-favorites](https://github.com/weibaohui/dsh-favorites) — 会话收藏夹：文件夹、备注、继续会话及分支关系管理。 ⭐2 · `dsh plugin --profile web add @weibaohui/dsh-favorites`
+- [dsh-model-priority](https://github.com/mengge237/dsh-model-priority) — 调整模型列表的显示优先级和顺序。 ⭐1 · `dsh plugin --profile web add github:mengge237/dsh-model-priority`
+- [dsh-atlas](https://github.com/jameswatt139240-crypto/dsh-ATLAS) — 输入框 @ 引用文件行范围、技能、插件和仓库，预估引用 Token。 ⭐0 · `dsh plugin --profile web add github:jameswatt139240-crypto/dsh-ATLAS`
+- [artifact-space](https://github.com/majestyjun/artifact-space) — Agent 产物的集中查看与管理。 ⭐0 · `dsh plugin add @xxjxx/artifact-space`
+- [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) — CBM 自动刷新工具。 ⭐0
+- [gis-workbench](https://github.com/yinchuanqi/gis-workbench) — 基于 MapLibre GL JS 的 GIS 工作台。 ⭐3 · `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14`
+- [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) — DSH 会话删除管理。 涉及永久删除会话，操作前备份。 ⭐2
+
 <!-- nav:start -->
 ---
 ← [上一类: 🏛️ 官方核心与元项目](official-meta.md) · [返回目录](../README.md) · [下一类: 🧩 技能类 Skills](skills.md) →
