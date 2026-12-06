@@ -3226,7 +3226,18 @@
         "test"
       ],
       "desc": "DeepSeek Harness 科研与日常任务回答审查插件，逐项核对主张、工具记录与交付证据。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-science-review@latest"
+      ],
+      "readmeEvidence": [
+        "# DSH Science Review · 回答审查",
+        "在 DeepSeek Harness 的回答下方显示独立审查报告。审查员把回答中的主张与用户任务、工具执行记录和交付证据逐项对照。发现会同时列出回答原文、证据原文、来源、理由和修正建议。适用于 DSH Web，已适配 `0.2.2-rc.5`、`0.2.3-alpha.2` 和 `0.2.3-alpha.3`。",
+        "### 从 DSH 插件页安装（推荐）",
+        "1. 在 DSH Desktop 或 Web 打开侧栏 **插件 → 添加插件**。"
+      ]
     },
     {
       "pr": 238,
@@ -3252,7 +3263,18 @@
         "package.json"
       ],
       "desc": "影之刃零 (Phantom Blade Zero) theme bundle for the DeepSeek Harness Web GUI.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add github:reygreen1/dsh-theme-phantom-blade-zero"
+      ],
+      "readmeEvidence": [
+        "# dsh-theme-phantom-blade-zero",
+        "影之刃零 (Phantom Blade Zero) theme bundle for the DeepSeek Harness Web GUI —",
+        "dsh plugin add github:reygreen1/dsh-theme-phantom-blade-zero",
+        "dsh plugin add /path/to/dsh-theme-phantom-blade-zero"
+      ]
     },
     {
       "pr": 240,
@@ -3296,7 +3318,19 @@
         "vitest.config.ts"
       ],
       "desc": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add google-trends-for-agent",
+        "dsh plugin --profile web add github:meka-im/google-trends-for-agent"
+      ],
+      "readmeEvidence": [
+        "| **Surfaces** | CLI (`gtfa`), MCP (`gtfa-mcp`), DeepSeek Harness (`dsh`) plugin, Apify Actor | Python script only | Web UI / paid API |",
+        "- [DeepSeek Harness (dsh)](docs/clients/dsh.md) · [GrokBot](docs/clients/grokbot.md) · [Muse](docs/clients/muse.md) · [Dots & Web Agents](docs/clients/dots.md)",
+        "| Local | This machine | Default **`$0` unlimited** direct access (also honors custom `HTTPS_PROXY` / `HTTP_PROXY`) via CLI, stdio MCP, or native dsh tools |",
+        "Fork the repository and build it with Link Git repository in Apify Console, or run `apify push`. Keep Server / Standby disabled. In dsh, select My own Actor, sign in with Apify, and select the built Actor."
+      ]
     },
     {
       "pr": 243,
@@ -3324,7 +3358,19 @@
         "web-agents.js"
       ],
       "desc": "Minimal DSH plugin: delete sessions from the sidebar. 极简 DeepSeek Harness 侧栏会话删除插件。npm: dsh-session-delete-lite",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile desktop add dsh-session-delete-lite",
+        "dsh plugin --profile desktop add github:GTilor/dsh-session-delete#v1.0.2"
+      ],
+      "readmeEvidence": [
+        "# dsh-session-delete-lite",
+        "[![npm version](https://img.shields.io/npm/v/dsh-session-delete-lite.svg)](https://www.npmjs.com/package/dsh-session-delete-lite)",
+        "[![npm downloads](https://img.shields.io/npm/dm/dsh-session-delete-lite.svg)](https://www.npmjs.com/package/dsh-session-delete-lite)",
+        "[![license](https://img.shields.io/npm/l/dsh-session-delete-lite.svg)](LICENSE)"
+      ]
     },
     {
       "pr": 245,
@@ -3350,7 +3396,19 @@
         "package.json"
       ],
       "desc": "Side-chat for DeepSeek Harness — an independent side conversation grounded in a compressed catalog of the main thread. | DSH 侧聊：用主对话的压缩目录，为侧边独立会话提供上下文。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile desktop add @jam2h/dsh-sidecar",
+        "dsh plugin --profile desktop add @jam2h/dsh-sidecar@0.1.2"
+      ],
+      "readmeEvidence": [
+        "# dsh-sidecar",
+        "A second conversation in DeepSeek Harness's right sidebar. The main chat stays light while",
+        "> **Name collision — this is not the only `dsh-sidecar`.** Two unrelated plugins share the",
+        "> same name on GitHub (and the npm package name `dsh-sidecar` belongs to another author)."
+      ]
     },
     {
       "pr": 246,
@@ -3391,7 +3449,18 @@
         "vitest.config.ts"
       ],
       "desc": "Know when your DeepSeek Harness tasks need you. Native task inbox, real-time local alerts, and away-from-desk webhook escalation.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-deepcanary@0.2.0-rc.3"
+      ],
+      "readmeEvidence": [
+        "**Native task inbox, real-time local notifications, and away-from-desk webhook alerts for DeepSeek Harness.**",
+        "  <a href=\"https://www.npmjs.com/package/dsh-deepcanary\"><img src=\"https://img.shields.io/npm/v/dsh-deepcanary/latest?label=npm&amp;style=flat&amp;color=2563eb\" alt=\"npm version\"></a>",
+        "  <a href=\"docs/compatibility.md\"><img src=\"https://img.shields.io/badge/DSH-%3E%3D0.2.2--rc.5-2563eb?style=flat\" alt=\"DSH compatibility\"></a>",
+        "  <a href=\"https://github.com/Oscar-Williams/dsh-deepcanary/releases\">Releases</a> ·"
+      ]
     },
     {
       "pr": 247,
@@ -3425,7 +3494,16 @@
         "test"
       ],
       "desc": "Check that a DeepSeek Harness plugin injects real Host Services and calls real methods — against a catalog captured from a running Harness. Also scaffolds a compliant bundle.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-service-check",
+        "Scaffold and validate [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) plugins,",
+        "DSH has no official plugin marketplace, and community plugin sources disagree on metadata. That",
+        "patch may contain, what makes Plugin Manager show a title instead of a package name. `dsh-service-check`"
+      ]
     },
     {
       "pr": 250,
@@ -3466,7 +3544,18 @@
         "tsconfig.base.json"
       ],
       "desc": "Native iOS client for DeepSeek Harness (dsh). Answer your agent from your phone — the relay only ever sees ciphertext.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add @rowel/bridle-plugin"
+      ],
+      "readmeEvidence": [
+        "**The iPhone app for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness).",
+        "When `dsh` stops to ask permission, your phone buzzes, you see the command",
+        "- **All of it is open source, for audit.** The iOS app, Bridle and its dsh",
+        "  <img src=\"site/public/_/shots/approval.webp\" width=\"220\" alt=\"A permission request: the tool, the reason dsh gives, and Don't / Allow.\">"
+      ]
     },
     {
       "pr": 251,
@@ -3505,7 +3594,19 @@
         "test"
       ],
       "desc": "DSH 专家团 (DSH Expert Panel) · DeepSeek Harness 插件：三阶段对抗式评审，硬性收口，所有模型只从 DSH 模型选择目录中选。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-expert-panel",
+        "dsh plugin --profile web add github:veritaswiki/dsh-expert-panel#v0.3.0"
+      ],
+      "readmeEvidence": [
+        "# DSH Expert Panel",
+        "[![npm](https://img.shields.io/npm/v/dsh-expert-panel.svg)](https://www.npmjs.com/package/dsh-expert-panel)",
+        "[![DSH](https://img.shields.io/badge/DeepSeek%20Harness-0.2.2%2B-5b6cff.svg)](https://github.com/deepseek-ai/deepseek-harness)",
+        "DSH Expert Panel is a [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH) plugin. It is not \"ask a few more models.\" It is a fixed three-stage pipeline: several experts gather evidence in parallel, a reviewer challenges every cl"
+      ]
     },
     {
       "pr": 252,
@@ -3542,7 +3643,18 @@
         "vendor"
       ],
       "desc": "DSH 进化 (dsh-evolution) — closed-loop skill self-evolution for DeepSeek Harness: post-turn review, 4-gate safety, SHA-256 ledger rollback, Tidy review, desktop + mobile PWA. 中英文文档 / bilingual docs.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add github:veritaswiki/dsh-evolution"
+      ],
+      "readmeEvidence": [
+        "# 🧬 DSH 进化 · `dsh-evolution`",
+        "**让 DSH 的技能库从每次对话里长出经验：自动复盘、四道闸门、全程记账、随时回滚，最后由你点头。**",
+        "[![Release](https://img.shields.io/github/v/release/veritaswiki/dsh-evolution?label=release&color=8b7cf6)](https://github.com/veritaswiki/dsh-evolution/releases)",
+        "[![DSH](https://img.shields.io/badge/DSH-%3E%3D0.2.2--rc.1%20%3C0.3.0-0ea5e9.svg)](#语言平台与运行环境)"
+      ]
     },
     {
       "pr": 253,
@@ -3577,7 +3689,18 @@
         "vendor"
       ],
       "desc": "lovideo 视频插件：在 DeepSeek Harness 里一句话做出任意风格的视频（导演用你选的模型，画面在你自己的电脑上渲染）",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-lovideo"
+      ],
+      "readmeEvidence": [
+        "# dsh-lovideo",
+        "English | [中文](https://github.com/oceanz0312/dsh-lovideo/blob/main/README.zh.md)",
+        "The lovideo plugin for DeepSeek Harness: turn one sentence into an explainer video in any style, right in a DSH chat.",
+        "- **Director**: an agent preset (shown as 「lovideo 导演」, \"lovideo director\") plus a Skill. It uses whichever model you picked in DSH."
+      ]
     },
     {
       "pr": 254,
@@ -3602,7 +3725,19 @@
         "tools"
       ],
       "desc": "DSH Mobile-Agent Remote: phone console for DeepSeek Harness — send tasks, watch progress, get notifications and approve actions from your phone. Independent; not affiliated with or endorsed by DeepSeek.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add @dsh-mobile/mobile-remote",
+        "dsh plugin --profile web add github:GamePlayer-1001/DSH-Mobile-Agent-Remote"
+      ],
+      "readmeEvidence": [
+        "# DSH Mobile-Agent Remote",
+        "**DeepSeek Harness 的独立手机端工具** —— 在手机上给电脑里的 Agent 派活、看进度、收通知、审批操作。",
+        "**An independent mobile tool for DeepSeek Harness** — send work to the agent on your computer, watch progress, get notified and approve actions from your phone.",
+        "> DSH Mobile-Agent Remote 是 DeepSeek Harness 的独立手机端工具，与 DeepSeek 没有隶属或背书关系。"
+      ]
     },
     {
       "pr": 255,
@@ -3633,7 +3768,20 @@
         "test"
       ],
       "desc": "DSH 接入 Sub2API 中转站（官方 Psapi 或你自建）：邮箱密码登录即自动建密钥、同步模型，余额/用量/充值/兑换码集中在一个面板；内置 24 个模型实测上下文容量。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add dsh-sub2api",
+        "dsh plugin --profile web add dsh-sub2api",
+        "dsh plugin --profile web add github:pscly/dsh-sub2api#v0.2.0"
+      ],
+      "readmeEvidence": [
+        "# dsh-sub2api",
+        "在 DeepSeek Harness 里接入 [sub2api](https://github.com/Wei-Shaw/sub2api) 网关。装完填一次邮箱和密码就能用。",
+        "装完只需在 **设置 → dsh-sub2api** 填入一次邮箱和密码，其余全部自动完成：",
+        "- 自动在账号下创建专用密钥 `dsh`，并写入本机凭据库"
+      ]
     },
     {
       "pr": 256,
@@ -3660,7 +3808,19 @@
         "tests"
       ],
       "desc": "这是一个应用于dsh的上下文全自动管理插件，它支持用户在单个对话里面进行较长的对话和开发，并在全程保持上下文占用较低。使用MIT协议，支持npm安装。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add @asd2233996/dsh-auto-context",
+        "dsh plugin --profile web add github:ASD-2233996/dsh-auto-context"
+      ],
+      "readmeEvidence": [
+        "# dsh-auto-context（上下文管理）",
+        "[![DSH](https://img.shields.io/badge/dsh-0.2.x-8A2BE2)](https://github.com/deepseek-ai/deepseek-harness)",
+        "[![npm](https://img.shields.io/npm/v/@asd2233996%2Fdsh-auto-context?label=npm)](https://www.npmjs.com/package/@asd2233996/dsh-auto-context)",
+        "DeepSeek Harness 的正式（持久化）插件：**完全自动、交给 AI 的上下文精简，没有界面。**"
+      ]
     },
     {
       "pr": 257,
@@ -3686,7 +3846,19 @@
         "test"
       ],
       "desc": "DSH plugin · human-curated agent memory as domain-scoped knowledge cards — the AI drafts memory cards from session trajectories, a person approves each one, and every card keeps its source, reviewer and status.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile desktop add dsh-memory-domains",
+        "dsh plugin --profile desktop add github:lmx494/dsh-memory-domains"
+      ],
+      "readmeEvidence": [
+        "# dsh-memory-domains",
+        "> This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.",
+        "> 本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。",
+        "A human-curated agent memory library — a local plugin for DeepSeek Harness (DSH), organized as a **domain-centric** knowledge base."
+      ]
     },
     {
       "pr": 257,
@@ -3715,7 +3887,19 @@
         "test"
       ],
       "desc": "DSH plugin · independent code review by a different model family — the ai_review tool hands your code, docs or plan to a judge model from another family, with a rubric, line-numbered evidence, deterministic quote verification and a structured verdict.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-ai-review",
+        "dsh plugin --profile web add github:lmx494/dsh-ai-review"
+      ],
+      "readmeEvidence": [
+        "# dsh-ai-review",
+        "> This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.",
+        "> 本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。",
+        "A DSH local plugin: the `ai_review` tool — **hand your deliverables to a different model family for independent acceptance review and a second opinion**."
+      ]
     },
     {
       "pr": 121,
@@ -3743,7 +3927,19 @@
         "test"
       ],
       "desc": "Consequence analysis for DeepSeek Harness: it says what an extra-permission call costs you — the device, your delegated authority, your wider interests. State-based, not guessed.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add dsh-project-guard",
+        "dsh plugin add github:Inceptzws/dsh-project-guard"
+      ],
+      "readmeEvidence": [
+        "# dsh-project-guard",
+        "A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin that **states what an action will cost you, before and after the agent touches your machine**.",
+        "| §5.3 predicted-vs-observed records | `lib/report.js` → `.dsh-project-guard/reports.jsonl` (calibration evidence, never file contents) |",
+        "dsh plugin add dsh-project-guard"
+      ]
     },
     {
       "pr": 120,
@@ -3772,7 +3968,16 @@
         "test"
       ],
       "desc": "DeepSeek Harness plugin that makes the model write fluent, natural Korean. Port of snflkd/fluent-korean.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# fluent-korean for DeepSeek Harness",
+        "DeepSeek Harness가 한국인이 받아들일 한국어를 쓰게 하세요.",
+        "> 이 저장소는 DeepSeek Harness라는 AI 에이전트 하네스를 담고 있으며... 일회성(oneshot) 프로파일...",
+        "여기서는 같은 규칙을 DeepSeek Harness용으로 묶었습니다. 한 번 설치하고"
+      ]
     },
     {
       "pr": 120,
