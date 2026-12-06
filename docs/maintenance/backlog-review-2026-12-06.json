@@ -29,7 +29,16 @@
         "tsconfig.json"
       ],
       "status": "review",
-      "desc": "dsh (DeepSeek Harness) 跨 agent 信箱插件：mailbox_send/check/reply/list/done/broadcast + task_create/list，桥接 agent-mailbox，零依赖 Node 22"
+      "desc": "dsh (DeepSeek Harness) 跨 agent 信箱插件：mailbox_send/check/reply/list/done/broadcast + task_create/list，桥接 agent-mailbox，零依赖 Node 22",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-agent-mailbox",
+        "Project-scoped [agent-mailbox](https://github.com/polaris-smart/agent-mailbox) tools for **existing DeepSeek Harness sessions**. Join a project, share approved documents, exchange mail, and report task progress using the employee's own model and acco",
+        "2. Register your DSH employee, join a project, and export its **private session connection file**.",
+        "3. Install this plugin in your DSH environment and add a project-session overlay:"
+      ]
     },
     {
       "pr": 96,
@@ -65,7 +74,18 @@
         "test"
       ],
       "status": "review",
-      "desc": "智囊团：dsh 插件 · 144 个思维模型全方位分析一个问题，AI 跨模型综合出共识/分歧/盲区/行动清单"
+      "desc": "智囊团：dsh 插件 · 144 个思维模型全方位分析一个问题，AI 跨模型综合出共识/分歧/盲区/行动清单",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add @weibaohui/dsh-thinktank"
+      ],
+      "readmeEvidence": [
+        "# @weibaohui/dsh-thinktank",
+        "[![DSH plugin](https://img.shields.io/badge/dsh-plugin-green)](https://github.com/topics/dsh-plugin)",
+        "[![npm version](https://img.shields.io/npm/v/@weibaohui/dsh-thinktank)](https://www.npmjs.com/package/@weibaohui/dsh-thinktank)",
+        "| ![向导：输入问题 → 选择模型 → 确认提交](https://cdn.jsdelivr.net/gh/weibaohui/dsh-thinktank@main/docs/shots/step2.png) | ![综合报告：共识/分歧/盲区/行动清单](https://cdn.jsdelivr.net/gh/weibaohui/dsh-thinktank@main/docs/shots/report.png) |"
+      ]
     },
     {
       "pr": 119,
@@ -94,7 +114,19 @@
         "tsdown.config.ts"
       ],
       "status": "review",
-      "desc": "DSH Web GUI 插件：给所有 Tool 调用加缩进，并在 设置→工具调用外观 里调 Tool/思考摘要的缩进、灰度与行间距 | Indent every tool call in DeepSeek Harness's web UI, with a settings panel for indent / dim / line spacing"
+      "desc": "DSH Web GUI 插件：给所有 Tool 调用加缩进，并在 设置→工具调用外观 里调 Tool/思考摘要的缩进、灰度与行间距 | Indent every tool call in DeepSeek Harness's web UI, with a settings panel for indent / dim / line spacing",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add github:Asheep233/dsh-tool-indent",
+        "dsh plugin --profile web add github:Asheep233/dsh-tool-indent#v0.1.0"
+      ],
+      "readmeEvidence": [
+        "# dsh-tool-indent",
+        "给 DSH Web GUI 里**所有 Tool 调用**加统一左缩进的浏览器专属 UI 插件，",
+        "dsh plugin --profile web add github:Asheep233/dsh-tool-indent",
+        "| 缩进 | `--dsh-tool-indent` | `calc(22px + 字号增量)` |"
+      ]
     },
     {
       "pr": 126,
@@ -120,7 +152,18 @@
         "test"
       ],
       "status": "review",
-      "desc": "DeepSeek Harness 插件：白噪音播放器——场景纯目录驱动，AI 后台分门别类下载氛围音，四播放模式+定时关"
+      "desc": "DeepSeek Harness 插件：白噪音播放器——场景纯目录驱动，AI 后台分门别类下载氛围音，四播放模式+定时关",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add @weibaohui/dsh-ambient"
+      ],
+      "readmeEvidence": [
+        "# @weibaohui/dsh-ambient",
+        "[![DSH plugin](https://img.shields.io/badge/dsh-plugin-green)](https://github.com/topics/dsh-plugin)",
+        "[![npm version](https://img.shields.io/npm/v/@weibaohui/dsh-ambient)](https://www.npmjs.com/package/@weibaohui/dsh-ambient)",
+        "dsh plugin --profile web add @weibaohui/dsh-ambient -w"
+      ]
     },
     {
       "pr": 127,
@@ -166,7 +209,18 @@
         "vitest.config.ts"
       ],
       "status": "review",
-      "desc": "dsh-agent-team: Agent Teams for DeepSeek Harness. Hand work to a team of agents that carries it end to end while you set the direction and hold the gates. You stay on the loop, and step back in whenever you want."
+      "desc": "dsh-agent-team: Agent Teams for DeepSeek Harness. Hand work to a team of agents that carries it end to end while you set the direction and hold the gates. You stay on the loop, and step back in whenever you want.",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add @contexera/dsh-agent-team@0.2.9"
+      ],
+      "readmeEvidence": [
+        "# dsh-agent-team — Agent Teams for DeepSeek Harness",
+        "[![npm](https://img.shields.io/npm/v/@contexera/dsh-agent-team?style=flat-square)](https://www.npmjs.com/package/@contexera/dsh-agent-team)",
+        "[![Release](https://img.shields.io/github/v/release/Contexera/dsh-agent-team?include_prereleases&style=flat-square)](https://github.com/Contexera/dsh-agent-team/releases)",
+        "Agent Team is an opt-in plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). Install it only in profiles where you want Team mode. Ordinary DSH Sessions keep their existing presets."
+      ]
     },
     {
       "pr": 128,
@@ -200,7 +254,21 @@
         "tsdown.config.ts"
       ],
       "status": "review",
-      "desc": "DeepSeek Harness 的执行迷宫——看 Agent 真实怎么干活：迷宫时间轴 · 数据轨道 · 确定性执行分析 · 多会话对比 | The execution maze for DSH agents: maze timeline, per-step data tracks, deterministic execution analysis, multi-session comparison. Formerly dsh-trace-compare."
+      "desc": "DeepSeek Harness 的执行迷宫——看 Agent 真实怎么干活：迷宫时间轴 · 数据轨道 · 确定性执行分析 · 多会话对比 | The execution maze for DSH agents: maze timeline, per-step data tracks, deterministic execution analysis, multi-session comparison. Formerly dsh-trace-compare.",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-maze",
+        "dsh plugin --profile web add dsh-maze@1.1.2",
+        "dsh plugin --profile desktop add dsh-maze@2.4.0",
+        "dsh plugin --profile desktop add github:lamost423/dsh-maze"
+      ],
+      "readmeEvidence": [
+        "# dsh-maze",
+        "> 🔀 **`dsh-trace-compare` 已更名为 `dsh-maze`**（v1.0.0 起）。旧包保留可装但不再更新，[迁移只要两条命令](#从-dsh-trace-compare-迁移)。",
+        "[![npm](https://img.shields.io/npm/v/dsh-maze?color=cb3837&logo=npm)](https://www.npmjs.com/package/dsh-maze)",
+        "[![dsh.so 安全扫描：低风险](https://www.dsh.so/badge/dsh-maze.svg)](https://www.dsh.so/zh/artifact/dsh-maze)"
+      ]
     },
     {
       "pr": 129,
@@ -242,7 +310,18 @@
         "types"
       ],
       "status": "review",
-      "desc": "DeepSeek Harness plugin: pick the model your subagents run on — with a reasoning-effort ceiling and an output-token cap — enforced in code on every child DSH starts, whichever tool starts it."
+      "desc": "DeepSeek Harness plugin: pick the model your subagents run on — with a reasoning-effort ceiling and an output-token cap — enforced in code on every child DSH starts, whichever tool starts it.",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add github:frederico-kluser/dsh-orquestrator"
+      ],
+      "readmeEvidence": [
+        "# dsh-orquestrator",
+        "[![DSH: 0.1.6-alpha.2](https://img.shields.io/badge/DSH-0.1.6--alpha.2-tested-blue.svg)](https://github.com/deepseek-ai/deepseek-harness)",
+        "enforced in code on every child DSH starts, whichever tool starts it.**",
+        "dsh plugin --profile web add github:frederico-kluser/dsh-orquestrator"
+      ]
     },
     {
       "pr": 130,
@@ -277,7 +356,19 @@
       "desc": "蓝毛小女仆 (Blue-Haired Little Maid) · 住在 Windows 桌面上的 Q 版蓝发小女仆桌面宠物：106 个手绘透明动画、本地 Ollama 或在线模型陪聊、可选看屏幕吐槽、离线语音识别（安装器与便携版）。免费开源 MIT。同时是 DeepSeek Harness 桌面宠物插件（dsh-plugin）。By Mikolu.",
       "readme": "<div align=\"center\">\n\n# 蓝毛小女仆 · Blue-Haired Little Maid\n\n**A free, open-source desktop pet for Windows: a transparent little maid who lives on your desktop.**\n\nShe idles, wanders around and does little animations on her own. She can chat with you, take a look at your screen and say something about it — and when you ask her to, she can open an app, a file, a folder or a web page for you, or start a screen recording.\n\n![She has 106 hand-drawn animations](docs/images/demo.gif)\n\n[Install](#install) · [First run](#what-she-does-on-first-run) · [Data & privacy](#data--privacy) · [Build from source](#build-from-source) · [Verify your download](#verify-your-download) · [License](#license--third-party)\n\n**English** · [中文文档](README.zh-CN.md)\n\n</div>\n\n---\n\n## About this project\n\n**蓝毛小女仆 (Blue-Haired Little Maid)** is an independent desktop-pet project, developed and maintained by **Mikolu**.\n\nSpecial thanks to **PC2005-cloud**, whose **dsh-pet 0.3.0** provided the early foundation and the inspiration for this project.\n\nThe pet engine in [`src/`](src) is that codebase, carried forward and maintained in-tree: of the 243 files in the published upstream `dsh-pet@0.3.0` package, **232 are byte-identical here and 11 were changed on purpose** (each one listed with sizes and reasons in [docs/differences-from-upstream.md](docs/differences-from-upstream.md)), **no upstream file was dropped**, and three engine files (`runtime/electron-helper/obs-ctl.js`, `stt-worker.mjs`, `targets.js`) are ours. Everything else in this repository — the console, the standalone runner, the build chain, the installer, the docs — is this project's own work.\n\nThere is no patching step any more: `src/` **is** the shipped source. Building is just laying the source tree out in release shape and adding the runtimes t",
       "install": [],
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add github:12we21/cute-fat-fish-pet#path:/src",
+        "dsh plugin --profile web add github:12we21/cute-fat-fish-pet"
+      ],
+      "readmeEvidence": [
+        "Special thanks to **PC2005-cloud**, whose **dsh-pet 0.3.0** provided the early foundation and the inspiration for this project.",
+        "The pet engine in [`src/`](src) is that codebase, carried forward and maintained in-tree: of the 243 files in the published upstream `dsh-pet@0.3.0` package, **232 are byte-identical here and 11 were changed on purpose** (each one listed with sizes a",
+        "Everything the user can see has been renamed, and so has the **DSH plugin package name** (it collided with the upstream npm package). Everything else on the inside has not — on purpose:",
+        "| Pet plugin package name *(renamed 2026-10-10)* | `dsh-pet` → `cute-fat-fish-pet` | Nothing user-visible: the data root and route prefix below are hard-coded strings in `src/lib/`, not derived from the package name, so persona and memory stay put. A"
+      ]
     },
     {
       "pr": 133,
@@ -313,7 +404,16 @@
         "dsh plugin --profile web add ./dsh-tool-user-memory-0.4.2.tgz",
         "dsh plugin --profile web add \"link:/absolute/path/dsh-tool-user-memory\""
       ],
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-tool-user-memory",
+        "这是一个给 DeepSeek Harness 使用的用户记忆插件。它保存你的个人背景和回答偏好，让新对话也能继续参考这些信息。",
+        "先安装 DeepSeek Harness，再到 [0.4.2 发布页][release] 下载 `dsh-tool-user-memory-0.4.2.tgz`。在下载目录运行下面的命令，安装后重启 DSH。",
+        "dsh plugin --profile web add ./dsh-tool-user-memory-0.4.2.tgz"
+      ]
     },
     {
       "pr": 134,
@@ -342,7 +442,18 @@
       "install": [
         "dsh plugin --profile web add github:skyjjgw/dsh-version-guard"
       ],
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add github:skyjjgw/dsh-version-guard"
+      ],
+      "readmeEvidence": [
+        "# DSH 版本守卫 · dsh-version-guard",
+        "**插件冲突导致 DSH 打不开时，用它退回上一个可用版本。**",
+        "Many users break their DSH installation by installing a conflicting plugin: the",
+        "window never opens, or it opens and immediately exits. `dsh-version-guard`"
+      ]
     },
     {
       "pr": 137,
@@ -373,7 +484,18 @@
       "install": [
         "dsh plugin --profile web add @weibaohui/dsh-favorites -w"
       ],
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add @weibaohui/dsh-favorites"
+      ],
+      "readmeEvidence": [
+        "# @weibaohui/dsh-favorites",
+        "[![DSH plugin](https://img.shields.io/badge/dsh-plugin-green)](https://github.com/topics/dsh-plugin)",
+        "[![npm version](https://img.shields.io/npm/v/@weibaohui/dsh-favorites)](https://www.npmjs.com/package/@weibaohui/dsh-favorites)",
+        "| ![列表视图](https://cdn.jsdelivr.net/gh/weibaohui/dsh-favorites@main/docs/panel.png) | ![fork 关系图](https://cdn.jsdelivr.net/gh/weibaohui/dsh-favorites@main/docs/graph.png) | ![行星标](https://cdn.jsdelivr.net/gh/weibaohui/dsh-favorites@main/docs/row-star."
+      ]
     },
     {
       "pr": 138,
@@ -404,7 +526,18 @@
         "dsh plugin --profile desktop add dsh-mcp-skills-board",
         "dsh plugin --profile desktop add link:/absolute/path/to/dsh-mcp-skills-board"
       ],
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile desktop add dsh-mcp-skills-board"
+      ],
+      "readmeEvidence": [
+        "# dsh-mcp-skills-board",
+        "[![npm](https://img.shields.io/npm/v/dsh-mcp-skills-board?color=4f7cff&label=npm)](https://www.npmjs.com/package/dsh-mcp-skills-board)",
+        "[![dsh](https://img.shields.io/badge/dsh-%3E%3D0.2.0--rc.2%20%3C0.3.0-4f7cff)](#安装)",
+        "| MCP | 列出组合里所有 `@deepseek-ai/dsh-mcp-client` 行，状态灯、工具数、工具名，逐行启停；支持 stdio 与 streamable-http 的添加、编辑、删除 |"
+      ]
     },
     {
       "pr": 139,
@@ -431,7 +564,16 @@
         "screenshots"
       ],
       "desc": "Give DeepSeek Harness images and motion: 4K stills, 4-12 s 720P video on the free queue, one-click prompt optimization, and a sidebar panel (images / videos / library / settings). Two agent tools, zero runtime dependencies, and the API key lives in the panel settings - never in the code.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-agnes-image",
+        "> **DeepSeek Harness can draw — and now it can move.** 4K stills, 4–12 s 720P video, a one-click prompt optimizer, a library that hands files to your desktop. Video runs on Agnes's free queue (¥0/s today); when the queue is busy the plugin backs off ",
+        "npm install dsh-agnes-image",
+        "dsh plugin --profile <your profile> add dsh-agnes-image"
+      ]
     },
     {
       "pr": 142,
@@ -465,7 +607,16 @@
         "vitest.config.ts"
       ],
       "desc": "Second-opinion review for DeepSeek Harness sessions: a restricted child session re-reads the Executor's work with read-only tools and delivers severity-ranked advice.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# @wweir/dsh-advisor",
+        "An automatic second opinion for DeepSeek Harness sessions.",
+        "The package is a Cordis plugin (`dsh.bundle.patch` → `cordis.patch.yml`) and is",
+        "dsh plugin --profile <profile> add @wweir/dsh-advisor"
+      ]
     },
     {
       "pr": 144,
@@ -502,7 +653,18 @@
         "tools"
       ],
       "desc": "Cross-session todo list for DeepSeek Harness: one JSON file a person and an agent both write to, with step plans that ship as a numbered hand-off, session read-back, and a human confirmation before an agent says done.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add dsh-global-todo"
+      ],
+      "readmeEvidence": [
+        "**中文** · [English](https://github.com/LUgABeEEE/dsh-global-todo/blob/main/README.en.md)",
+        "[![npm](https://img.shields.io/npm/v/dsh-global-todo?label=npm&color=cb3837)](https://www.npmjs.com/package/dsh-global-todo)",
+        "[![listed on dsh.works](https://img.shields.io/badge/listed_on-dsh.works-00c2e9?labelColor=0d0d0d)](https://dsh.works/awesome-dsh-plugins/)",
+        "[![dsh-xray 能力卡片](https://img.shields.io/endpoint?url=https%3A%2F%2Funstone.github.io%2Fdsh-xray%2Fbadge%2FLUgABeEEE__dsh-global-todo.json)](https://unstone.github.io/dsh-xray/p/LUgABeEEE__dsh-global-todo.html)"
+      ]
     },
     {
       "pr": 145,
@@ -538,7 +700,19 @@
         "tsdown.config.ts"
       ],
       "desc": "AIDE (AI + IDE): VS Code-style local IDE for DeepSeek Harness — Monaco, explorer, search, Git, terminal",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-aide",
+        "dsh plugin --profile web add github:PrismScopes/dsh-aide#29f11c09835a8560f47a6c19679eca43361cd9e6"
+      ],
+      "readmeEvidence": [
+        "  <img src=\"https://raw.githubusercontent.com/PrismScopes/dsh-aide/main/assets/dsh-aide-logo.svg\" width=\"220\" alt=\"DSH AIDE Logo\">",
+        "  <a href=\"https://www.npmjs.com/package/dsh-aide\"><img src=\"https://img.shields.io/npm/v/dsh-aide?logo=npm&label=npm\" alt=\"npm 版本\"></a>",
+        "  <a href=\"https://www.npmjs.com/package/dsh-aide\"><img src=\"https://img.shields.io/npm/dm/dsh-aide?label=downloads\" alt=\"npm 月下载量\"></a>",
+        "  <a href=\"https://github.com/PrismScopes/dsh-aide/stargazers\"><img src=\"https://img.shields.io/github/stars/PrismScopes/dsh-aide?logo=github&label=Stars\" alt=\"GitHub Stars\"></a>"
+      ]
     },
     {
       "pr": 146,
@@ -570,7 +744,19 @@
         "tools"
       ],
       "desc": "A configurable boot sequence for DeepSeek Harness: play your own video/image phases before the app UI. Ships no artwork, no dependencies, no build step.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE",
+        "dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE#v0.1.0"
+      ],
+      "readmeEvidence": [
+        "# dsh-boot-sequence-nice",
+        "给 DeepSeek Harness（DSH）的**可配置启动序列**：在应用 UI 之前铺一层全屏画面，按你配置的顺序播放视频/图片，最后黑场收尾、让界面缓缓亮起。",
+        "dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE",
+        "dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE#v0.1.0"
+      ]
     },
     {
       "pr": 154,
@@ -604,7 +790,16 @@
         "tools"
       ],
       "desc": "DSH Web 输入框的补全与编辑：括号引号自动配对（中文输入法的全角括号默认换半角）、选中即环绕、跳闭符、删空对；弹层给本文词 / 语言词表 / 工作区文件 / 模型名 ｜ Completion and editing for the DSH web composer: auto-pairing (full-width brackets become half-width by default), wrap-selection, closer skipping, empty-pair delete, and a popup over draft words, language tables, workspace files and model ids",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "description: \"Composer for the DeepSeek Harness Web GUI: bracket and quote pairing, wrap-on-selection, closer skipping, empty-pair backspace, and a completion popup over draft words, language tables, workspace files and model ids. Full-width brackets",
+        "# dsh-composer-ease",
+        "`dsh-composer-ease` is a DSH bundle plugin that adds a completion popup to the DSH Web composer, with bracket and quote pairing: brackets and quotes pair up, typing an opener over a selection wraps it, a closer over an existing closer is skipped, bac",
+        "dsh plugin --profile web add https://github.com/mengge237/dsh-composer-ease"
+      ]
     },
     {
       "pr": 155,
