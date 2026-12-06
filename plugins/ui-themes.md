@@ -16,6 +16,7 @@
 - [dsh-chat-width](https://github.com/chen-001/dsh-chat-width) — 调整回复宽度（终端宽度感知） ⭐6
 - [deepseek-harness-skin](https://github.com/HeiGeAi/deepseek-harness-skin) — 换肤系统：21 套内置皮肤 + 一图生成整套配色 ⭐64
 - [dsh-homepage-skin](https://github.com/yushi-xxh/dsh-homepage-skin) — 给 dsh web 铺上 DeepSeek Harness 首页同款背景：WebGL 流体、点线网格与数字鲸鱼，深浅双主题 · `dsh plugin --profile web add dsh-homepage-skin` ⭐5
+- [dsh-obsidian-prism](https://github.com/daniei-chen/dsh-obsidian-prism) — Obsidian Prism 原生 Harness 主题适配：动画地平线、上下文水瓶与可配置的界面外观 · `dsh plugin --profile web add https://github.com/daniei-chen/dsh-obsidian-prism/releases/download/v0.0.7/dsh-obsidian-prism-0.0.7.tgz`。
 
 ## 界面增强 / 面板
 
@@ -59,6 +60,29 @@
 - [dsh-worktree](https://github.com/alpacachen/dsh-worktree) — 极简 Git worktree 管理：一个按钮和一个对话框创建任务分支 worktree，并直接打开为 DSH Workspace · `dsh plugin --profile web add @alpacachen/dsh-simple-worktree` ⭐2
 - [dsh-settings-ui](https://github.com/weibaohui/dsh-settings-ui) — 设置界面自定义：调整原生设置窗口大小（全屏/预置/自定义宽高）、背景透明度与背景（主题/颜色/图片），悬浮球即开即调 ⭐6 · `dsh plugin add @weibaohui/dsh-settings-ui`
 - [dsh-park-notes](https://github.com/kevin-zx/dsh-park-notes) — 等待 AI 输出时随手记录想聊的话题：输入框上方常驻「稍后说」便签条，零打断、随会话保存，稍后一键带入草稿 · `dsh plugin --profile web add github:kevin-zx/dsh-park-notes`
+
+## 社区投稿 / Community additions (2026-12)
+
+- [dsh-tool-indent](https://github.com/Asheep233/dsh-tool-indent) — 工具调用统一缩进，可调摘要灰度与行间距。 ⭐1 · `dsh plugin --profile web add github:Asheep233/dsh-tool-indent`
+- [dsh-aide](https://github.com/PrismScopes/dsh-aide) — AI 与 IDE 集成工作台。 ⭐2 · `dsh plugin --profile web add dsh-aide`
+- [dsh-boot-sequence-NICE](https://github.com/gxz19940730-blip/dsh-boot-sequence-NICE) — 可配置 DSH 启动画面，播放自定义视频及图片序列。 ⭐1 · `dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE`
+- [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) — 输入框括号引号配对、选中环绕和词语/文件补全。 ⭐1
+- [dsh-sidebar-tidy](https://github.com/weibaohui/dsh-sidebar-tidy) — 侧栏收纳和整理。 ⭐1 · `dsh plugin --profile web add @weibaohui/dsh-sidebar-tidy`
+- [dsh-usage-chart](https://github.com/Max-Samson/dsh-usage-chart) — 模型使用量与消耗统计图表。 ⭐9 · `dsh plugin --profile web add dsh-usage-chart`
+- [dsh-sidebar-density](https://github.com/LUgABeEEE/dsh-sidebar-density) — 调整 DSH 侧栏列表密度和布局。 ⭐1
+- [dsh-model-tidy](https://github.com/star-Cosmo/dsh-model-tidy) — 隐藏、重命名及排序模型与提供方。 ⭐7
+- [dsh-theme-un](https://github.com/muzapar00/united_nation_skin_deepseek_harness) — 联合国风格皮肤与语言选择器。 ⭐1 · `dsh plugin --profile web add github:muzapar00/united_nation_skin_deepseek_harness`
+- [dsh-quote-context](https://github.com/Yhx888/dsh-quote-context) — 会话划词引用、批注及原文跳转。 ⭐0 · `dsh plugin --profile web add github:Yhx888/dsh-quote-context`
+- [dsh-mindmap-live](https://github.com/SSShooter/dsh-mindmap-live) — 会话中的实时思维导图。 ⭐4
+- [DeepSeek-Usage](https://github.com/sdiwenchen-lang/DeepSeek-Usage) — 官方账户余额、账单与本地会话 Token 用量分析。 涉及已登录账号会话与用量数据。 ⭐3
+- [dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) — 鲸迹：DSH 本地成就、海洋收藏和像素水族箱。 ⭐4
+- [dsh-quote-reply](https://github.com/gf691271/dsh-quote-reply) — 会话内容引用回复。 ⭐1 · `dsh plugin add dsh-quote-reply`
+- [dsh-artifacts](https://github.com/modusensus/dsh-artifacts) — 产物展示面板。 ⭐0
+- [dsh-prompt-optimizer](https://github.com/ViewWay/dsh-prompt-optimizer) — 多轮提示词改写，支持角色、技能感知及逐轮预览。 ⭐3 · `dsh plugin --profile web add @yimiliya/dsh-prompt-optimizer-bundle`
+- [dsh-zhuoer-theme](https://github.com/zuoyunlai/dsh-zhuoer-theme) — 主题配色预设与自定义编辑器，支持 AI 生成配色。 ⭐15
+- [dsh-fluent-korean](https://github.com/mubaid/dsh-fluent-korean) — 可切换的韩语输出风格。 ⭐0
+- [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) — 提示词模板库：分类、收藏、搜索及变量填充。 ⭐1 · `dsh plugin --profile web add dsh-prompt-hub`
+- [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) — 研究会话图谱，支持分支、会话汇合与知识卡片。 ⭐9 · `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5`
 
 <!-- nav:start -->
 ---
