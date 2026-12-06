@@ -1,12 +1,12 @@
 // 由 scripts/gen-web-data.mjs 自动生成，请勿手改。
 window.__DSH_DATA__ = {
-  "generatedAt": "2026-12-06T13:48:18.092Z",
+  "generatedAt": "2026-12-06T14:08:27.406Z",
   "source": "scripts/gen-web-data.mjs",
   "stats": {
-    "plugins": 443,
+    "plugins": 444,
     "categories": 14,
-    "withInstall": 318,
-    "withStars": 421
+    "withInstall": 319,
+    "withStars": 422
   },
   "categories": [
     {
@@ -971,6 +971,16 @@ window.__DSH_DATA__ = {
       "description": "给 dsh web 铺上 DeepSeek Harness 首页同款背景：WebGL 流体、点线网格与数字鲸鱼，深浅双主题 · `dsh plugin --profile web add dsh-homepage-skin`",
       "stars": 5,
       "install": null,
+      "category": "ui-themes"
+    },
+    {
+      "name": "dsh-obsidian-prism",
+      "url": "https://github.com/daniei-chen/dsh-obsidian-prism",
+      "owner": "daniei-chen",
+      "repo": "dsh-obsidian-prism",
+      "description": "Obsidian Prism 原生主题：动画地平线、像素桌宠与可配置的界面外观。",
+      "stars": 2,
+      "install": "dsh plugin --profile web add https://github.com/daniei-chen/dsh-obsidian-prism/releases/download/v0.0.7/dsh-obsidian-prism-0.0.7.tgz",
       "category": "ui-themes"
     },
     {
