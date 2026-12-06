@@ -1680,7 +1680,11 @@
         "validation"
       ],
       "desc": "Omni Learning Anything: portable Agent Skill for personalized learning plans and illustrated daily lessons in files and cloud documents. 通用学习助手。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": false,
+      "commands": [],
+      "readmeEvidence": []
     },
     {
       "pr": 177,
@@ -1711,7 +1715,16 @@
         "tsconfig.json"
       ],
       "desc": "鲸迹 · Whale Trail for DeepSeek Harness — 91 achievement badges, 160 collectible marine species, and a pixel aquarium with 2027 seasonal stamps and shop decorations.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "[![DeepSeek Harness 插件](https://img.shields.io/badge/DeepSeek%20Harness-%E6%8F%92%E4%BB%B6-215C76?style=flat-square)](https://awesome-dsh-plugin.com/zh/p/ShawnRen57/dsh-whale-trail/) [![印章徽章 91 枚](https://img.shields.io/badge/%E5%8D%B0%E7%AB%A0%E5%BE",
+        "[![源码许可证 MIT](https://img.shields.io/badge/license-MIT-2563eb?style=flat-square)](LICENSING.md \"源码采用 MIT，原创美术保留权利\") [![GitHub Release 附件累计下载次数](https://img.shields.io/github/downloads/ShawnRen57/dsh-whale-trail/total?style=flat-square&label=downloads",
+        "**[下载 v3.0.0](https://github.com/ShawnRen57/dsh-whale-trail/releases/download/v3.0.0/dsh-whale-trail-3.0.0.tgz)** · [安装方法](#install) · [看看 2027 限定](#star-tide)",
+        "第一次在 DeepSeek Harness 里和 Agent 完成一轮对话，你就能把小蓝鲸和小丑鱼带到新对话页。下次打开 Harness，它们会在输入框背后游过。试着点一下水面，附近的小鱼会游过来，鲸鱼娘也会沿着玻璃前的步道跑过来。"
+      ]
     },
     {
       "pr": 178,
@@ -1743,7 +1756,13 @@
         "test"
       ],
       "desc": "Find the files your AI coding agent should not read before sending it your repo.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "- **Inside DeepSeek Harness** — install [`dsh-aiignore`](https://www.npmjs.com/package/dsh-aiignore) and the agent is told automatically when a session opens a noisy workspace, so you do not have to remember to run anything."
+      ]
     },
     {
       "pr": 178,
@@ -1772,7 +1791,18 @@
         "test"
       ],
       "desc": "A 70-line DeepSeek Harness plugin to copy from: one sidebar tab, two languages, one behaviour test.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add dsh-plugin-example"
+      ],
+      "readmeEvidence": [
+        "# dsh-plugin-example",
+        "A DeepSeek Harness plugin in ~70 lines: one sidebar tab that says hello and counts clicks. It exists to be read, copied, and installed in one command.",
+        "dsh plugin add dsh-plugin-example",
+        "[`dsh-plugin-toolkit`](https://www.npmjs.com/package/dsh-plugin-toolkit) helper"
+      ]
     },
     {
       "pr": 178,
@@ -1807,7 +1837,18 @@
         "test"
       ],
       "desc": "Preflight, release and test DeepSeek Harness plugins: check a folder or any GitHub repository, wait for npm to serve the version, keep the market index honest.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add dsh-plugin-toolkit"
+      ],
+      "readmeEvidence": [
+        "# dsh-plugin-toolkit",
+        "[![npm](https://img.shields.io/npm/v/dsh-plugin-toolkit)](https://www.npmjs.com/package/dsh-plugin-toolkit)",
+        "[![downloads](https://img.shields.io/npm/dw/dsh-plugin-toolkit)](https://www.npmjs.com/package/dsh-plugin-toolkit)",
+        "[![license](https://img.shields.io/npm/l/dsh-plugin-toolkit)](LICENSE)"
+      ]
     },
     {
       "pr": 182,
@@ -1846,7 +1887,18 @@
         "tools"
       ],
       "desc": "手机远程连DSH，手机扫码直连家里的 DeepSeek Harness。专门优化移动端 UI 界面与对话体验。零安装网页客户端、局域网 / 隧道双入口、自带多重消息提示与通知弹窗、桌面悬浮球，设备连接管理。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add dsh-my-phone"
+      ],
+      "readmeEvidence": [
+        "# DSH My Phone",
+        "[![npm](https://img.shields.io/npm/v/dsh-my-phone.svg)](https://www.npmjs.com/package/dsh-my-phone) [![license](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)",
+        "**把家里电脑上的 DSH 装进口袋。** 手机扫一次码就能接着对话 —— 不用装 App，不用注册账号。",
+        "> **English** · Scan a QR code from your phone and keep talking to the DSH session running on your desktop. No app, no account, no client to install — just a web page that is the real DSH UI, with a mobile-specific UI layer, gesture navigation, orien"
+      ]
     },
     {
       "pr": 183,
@@ -1889,7 +1941,18 @@
         "tsconfig.test.json"
       ],
       "desc": "DSH plugin for DeepSeek Harness: upgrade plugins from the Plugins page, version history, rollback, live pnpm progress",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-plugin-upgrader"
+      ],
+      "readmeEvidence": [
+        "# dsh-plugin-upgrader",
+        "[![npm](https://img.shields.io/npm/v/dsh-plugin-upgrader.svg)](https://www.npmjs.com/package/dsh-plugin-upgrader)",
+        "[![license](https://img.shields.io/npm/l/dsh-plugin-upgrader.svg)](./LICENSE)",
+        "[![dsh.so install verified](https://cdn.dsh.so/badge/install/dsh-plugin-upgrader@0.2.1-rc.5.svg)](https://www.dsh.so/artifact/dsh-plugin-upgrader/)"
+      ]
     },
     {
       "pr": 184,
@@ -1935,7 +1998,18 @@
         "videos"
       ],
       "desc": "Open task handoff protocol for DeepSeek Harness, WorkBuddy, Claude Code and Codex — verified state, not chat logs",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add task-passport@0.3.2"
+      ],
+      "readmeEvidence": [
+        "[![DeepSeek Harness plugin](https://img.shields.io/badge/DeepSeek_Harness-plugin-0969da)](https://github.com/topics/dsh-plugin)",
+        "让一个任务带着“当前世界状态”在 DeepSeek Harness、Claude Code、Codex 等 AI Harness 之间接力，不搬运聊天记录。",
+        "- 同一个包既是通用 CLI，也是 DeepSeek Harness 原生 bundle。",
+        "## 在 DeepSeek Harness 中安装"
+      ]
     },
     {
       "pr": 185,
@@ -1962,7 +2036,18 @@
         "skills"
       ],
       "desc": "Live SEO data for AI agents over MCP: Google/Bing SERP, keyword difficulty, competitor gaps, backlinks, page audits. DeepSeek Harness plugin included.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add @callaiapi/seo"
+      ],
+      "readmeEvidence": [
+        "- **DeepSeek Harness (dsh) plugin** — this npm package, `@callaiapi/seo`. Installs the tools plus a `callai-seo` skill that teaches the agent how to do keyword research, competitor analysis, GEO checks and audits.",
+        "- [2. Install in DeepSeek Harness](#2-install-in-deepseek-harness)",
+        "## 2. Install in DeepSeek Harness",
+        "Requires dsh 0.2.0 or later."
+      ]
     },
     {
       "pr": 186,
@@ -1997,7 +2082,18 @@
         "test"
       ],
       "desc": "Claude Code style quote & reply for DeepSeek Harness: select text, answer it in a popover, stack the pairs as blocks above the composer, send once. · DSH 插件，引入类似Claude Code 的引用回复功能：选中对话里的文字就地回复，问答变成输入框上方的方块，一次发出。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add dsh-quote-reply"
+      ],
+      "readmeEvidence": [
+        "# dsh-quote-reply",
+        "[![npm](https://img.shields.io/npm/v/dsh-quote-reply)](https://www.npmjs.com/package/dsh-quote-reply)",
+        "Quote & reply for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), the way Claude Code does it.",
+        "[中文](README.zh.md) · DSH 0.2.x"
+      ]
     },
     {
       "pr": 187,
@@ -2043,7 +2139,18 @@
         "vitest.config.ts"
       ],
       "desc": "让同一想法，长出更多实现方案！鲸挑细选 AgentCompare：在 DSH Desktop/Web 主对话中比较 2–4 版回答、文件与网页；中英双语，同步上下文，保留选择理由并审查采用。Compare 2–4 answers, files or live pages in DSH.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-agent-compare"
+      ],
+      "readmeEvidence": [
+        "[![鲸挑细选：同一想法的四种番茄钟设计，红色番茄版本 C 已选中。功能示意。](https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/main/assets/readme/hero-bilingual.webp)](#demo)",
+        "[![GitHub Star 数 · 572](https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/main/assets/statistics/github-stars.svg)](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/stargazers)",
+        "[![npm 累计下载请求 · 486,846](https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/main/assets/statistics/npm-total-highlight.svg)](https://www.npmjs.com/package/dsh-agent-compare)",
+        "[![DSH插件市场下载榜 · 工作流与自动化第 1 名](https://raw.githubusercontent.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/main/assets/statistics/dsh-market-workflow-download.svg)](https://dshmarket.com/zh/categories/workflow/)"
+      ]
     },
     {
       "pr": 188,
@@ -2071,7 +2178,20 @@
         "scripts"
       ],
       "desc": "DeepSeek Harness 的 Skills 管理器：从 Git 仓库导入技能，按仓库分组管理，随时启用、停用、补齐与查看内容。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add dsh-skills-tools",
+        "dsh plugin --profile web add dsh-skills-tools",
+        "dsh plugin --profile desktop add dsh-skills-tools"
+      ],
+      "readmeEvidence": [
+        "  <img src=\"https://cdn.jsdelivr.net/gh/hxlog/dsh-skills-tools@main/docs/logo.png\" width=\"72\" height=\"72\" alt=\"dsh-skills-tools\" />",
+        "  <b>DeepSeek Harness 的 Skills 管理器。</b><br />",
+        "  <a href=\"https://www.npmjs.com/package/dsh-skills-tools\"><img src=\"https://img.shields.io/npm/v/dsh-skills-tools?color=black\" alt=\"npm version\" /></a>",
+        "  <a href=\"https://www.npmjs.com/package/dsh-skills-tools\"><img src=\"https://img.shields.io/npm/dm/dsh-skills-tools?color=black\" alt=\"npm downloads\" /></a>"
+      ]
     },
     {
       "pr": 189,
@@ -2106,7 +2226,18 @@
         "test"
       ],
       "desc": "BugGPS：录制浏览器问题，固定预期，复核修复。Browser bug reproduction and fix verification for DeepSeek Harness.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-bug-gps@1.0.0"
+      ],
+      "readmeEvidence": [
+        "[安装 / Install](docs/installation.md) · [演示 / Demo](docs/media/buggps-demo.gif) · [运行依据 / Evidence](https://github.com/lijiaqi-AI-Product-Manager/dsh-bug-gps/issues/4)",
+        "# BugGPS · dsh-bug-gps",
+        "DeepSeek Harness（DSH）插件。你在浏览器里把 bug 操作一遍，标出“正确应该是什么”；BugGPS 把它锁成一个会失败的检查，修复后由 BugGPS 自己启动应用、按原条件重放，只有全部检查都通过才给出 `VERIFIED`。",
+        "> 从 npm 安装已发布的 **1.0.0**。支持 Windows 上的 DSH **0.2.1-rc.5**，`headless` / `web`。固定 Git 与 Release 安装方式见[安装文档](docs/installation.md)。"
+      ]
     },
     {
       "pr": 190,
@@ -2133,7 +2264,16 @@
         "tests"
       ],
       "desc": "DSH plugin: notify the parent agent when a subagent dies from an upstream failure instead of finishing.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-subagent-watchdog",
+        "DSH 的 `AgentStatus` 只有 `'idle' | 'running'`，没有 `failed`：",
+        "在 `~/.dsh/cordis.patch.yml` 追加：",
+        "      name: \"H:/AI/dsh-subagent-watchdog/index.js\""
+      ]
     },
     {
       "pr": 191,
@@ -2162,7 +2302,18 @@
         "test"
       ],
       "desc": "DocsMint for DeepSeek Harness: sidebar panel and four agent tools over REST or MCP, with Cloud OAuth and self-hosted API keys",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add @hiai-gg/dsh-docsmint"
+      ],
+      "readmeEvidence": [
+        "# @hiai-gg/dsh-docsmint",
+        "[![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/hiai-gg/dsh-docsmint)",
+        "DocsMint in the DeepSeek Harness: a **left-sidebar panel** for your workspace and",
+        "The bundle is a DSH plugin package (`dsh.bundle.patch` + `dsh.client`). Install it"
+      ]
     },
     {
       "pr": 192,
@@ -2201,7 +2352,18 @@
         "tests"
       ],
       "desc": "A game marketplace and runtime for DeepSeek Harness.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add dsh-game-market"
+      ],
+      "readmeEvidence": [
+        "  <a href=\"https://github.com/heswy/dsh-game-market/tree/v1.5.7\"><img src=\"https://img.shields.io/github/v/tag/heswy/dsh-game-market?style=flat-square&label=release&color=8b5cf6\" alt=\"release\"></a>",
+        "  <a href=\"https://www.npmjs.com/package/dsh-game-market\"><img src=\"https://img.shields.io/npm/v/dsh-game-market?style=flat-square&label=npm&color=cb3837\" alt=\"npm\"></a>",
+        "  <img src=\"https://img.shields.io/badge/DSH-0.2.x-3b82f6?style=flat-square\" alt=\"DSH 0.2.x\">",
+        "- Agent 跑长任务时，游戏占满 DSH 的主工作区。"
+      ]
     },
     {
       "pr": 194,
@@ -2238,7 +2400,18 @@
         "updater.js"
       ],
       "desc": "DSH 插件：产物空间 —— 按工作区与会话列出每个会话的最终有效产物，支持编辑器风格预览、搜索与收藏。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add @xxjxx/artifact-space"
+      ],
+      "readmeEvidence": [
+        "description: \"在 DSH 侧栏增加「产物空间」入口，按工作区与会话隔离列出每个会话的最终有效产物，并支持预览、搜索与收藏。\"",
+        "[![dsh-plugin](https://img.shields.io/badge/DSH--plugin-8A5CF5.svg)](https://github.com/topics/dsh-plugin)",
+        "一个为 DSH 增加**产物空间**侧栏入口的插件。它按「工作区 → 会话」两级列出每个会话最终产出的有效文件，支持直接预览内容。",
+        "- 安装不会碰 profile 的 `package.json` 与 lockfile，也不会执行 `pnpm install` —— 替换对 DSH 的完整性校验不可见，因此不会导致宿主拒绝启动。"
+      ]
     },
     {
       "pr": 197,
@@ -2260,7 +2433,16 @@
         "test"
       ],
       "desc": "DeepSeek Harness plugin: refresh each Session's codebase-memory index for its own working directory",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-cbm-autorefresh",
+        "A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin that keeps",
+        "# in your DSH profile directory, e.g. ~/.dsh/profiles/desktop",
+        "pnpm add dsh-cbm-autorefresh"
+      ]
     },
     {
       "pr": 198,
