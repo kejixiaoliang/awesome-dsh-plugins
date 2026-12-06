@@ -4,15 +4,29 @@ on:
   schedule:
     - cron: '0 */3 * * *'    # 每 3 小时
   workflow_dispatch:          # 支持手动触发
+  push:
+    branches: [main]
+    paths:
+      - 'plugins/**'
+      - 'data/descriptions-en.json'
+      - 'data/taxonomy.json'
+
+concurrency:
+  group: catalog-maintenance-api
+  cancel-in-progress: false
 
 permissions:
   contents: write
 
 jobs:
   sync:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
 
       # 直接探测目录里每个插件的实时 GitHub star（不依赖上游 star 快照）。
       - name: Probe live GitHub stars
@@ -25,6 +39,9 @@ jobs:
           node scripts/gen-index.mjs
           node scripts/gen-readme.mjs
           node scripts/gen-web-data.mjs
+
+      - name: Validate regenerated catalog
+        run: node scripts/validate.mjs
 
       - name: Commit and push
         run: |

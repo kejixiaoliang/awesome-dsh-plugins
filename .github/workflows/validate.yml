@@ -1,8 +1,12 @@
 name: validate
 
 on:
+  workflow_dispatch:
   push:
   pull_request:
+
+permissions:
+  contents: read
 
 jobs:
   validate:
@@ -15,4 +19,9 @@ jobs:
           node-version: 20
 
       - name: Validate data & directory
-        run: node scripts/validate.mjs
+        run: |
+          node scripts/validate.mjs
+          node --check scripts/catalog-health.mjs
+          node --check scripts/pr-review.cjs
+          node --check scripts/update-report.cjs
+          node --test scripts/catalog-maintenance.test.cjs
