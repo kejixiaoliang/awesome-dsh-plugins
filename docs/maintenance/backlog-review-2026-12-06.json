@@ -4002,7 +4002,18 @@
         "test"
       ],
       "desc": "DeepSeek Harness plugin that puts the conversation session id on OpenCode requests, so OpenCode's free tier works without a paid key.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add github:mubaid/dsh-opencode-freeaccess"
+      ],
+      "readmeEvidence": [
+        "# dsh-opencode-freeaccess",
+        "**Use OpenCode's free models in DeepSeek Harness. No proxy, no paid key, no sidecar, no config.**",
+        "You point a DeepSeek Harness provider at `opencode.ai`, pick one of their free",
+        "   true. The tool's *definition* is not compared — dsh's own `read` passes."
+      ]
     },
     {
       "pr": 136,
@@ -4028,7 +4039,16 @@
         "test"
       ],
       "desc": "新会话自动接续：注入约 55 token 的接续指针，没有交接文档时直接复用 DSH 已有的压缩摘要，不调模型、不额外生成。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-session-continuity",
+        "新会话开始时，注入一条很小的**接续指针**：上一个会话是谁、工作区里有没有交接文档。没有交接文档时，它直接复用 DSH 已经写好的压缩摘要，而不是让模型再写一遍。同一件事，`@` 引用上一个会话的上限在百万 token 窗口下达约 20 万 token，这里约 55 到 250 token、一次。",
+        "1. **上个会话的压缩摘要**——会话长到要换窗口时，DSH 通常已经把它压缩过（`compaction/summary`），那条检查点本身就是一份现成的交接文档：意图、进展、下一步、踩过的坑。搬过来零成本。",
+        "[background — ignore if unrelated] Your previous session in this workspace was \"给 DSH 写一个会话接续插件\" (2026-10-13, id 1f759b89). If this really continues it, read HANDOFF.md (2026-10-14) before planning."
+      ]
     },
     {
       "pr": 125,
@@ -4054,7 +4074,18 @@
         "tsconfig.base.json"
       ],
       "desc": "dsh-sieve: context engineering & token optimization plugin for DeepSeek Harness (DSH) — tool output filtering, context pruning, progressive skill disclosure. 36% smaller payload in offline replay. DSH 上下文管理与 token 优化节省插件。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-sieve@0.4.1"
+      ],
+      "readmeEvidence": [
+        "Context engineering, token efficiency and long-task supervision plugins for DeepSeek Harness (DSH)",
+        "[![DeepSeek Harness](https://img.shields.io/badge/DSH-0.2.1--rc.2%2B-4D6BFE)](packages/dsh-sieve/package.json)",
+        "[![Cordis](https://img.shields.io/badge/Cordis-4.0.5-6E56CF)](packages/dsh-sieve/package.json)",
+        "[![DSH core](https://img.shields.io/badge/DSH%20core-0%20patches-brightgreen)](#design-constraints)"
+      ]
     },
     {
       "pr": 199,
@@ -4089,7 +4120,16 @@
         "test"
       ],
       "desc": "给你的 DSH agent 一个能跨模型延续的自我：分层记忆、判断卡、交接包、压缩审查。零依赖、纯文件、可迁移。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "> A scaffold that gives a DSH agent or role **layered memory + judgment cards +",
+        "> **Renamed:** `dsh-self` → `dsh-memory-scaffold` (v0.2.0) → **`qing-self`** (v0.3.0). The CLI binary is still `dsh-self`; slash commands, agent tools, `.dsh-self/` paths and format schemas are unchanged.",
+        "dsh plugin --profile web add git+https://github.com/malabananclauss-rgb/qing-self#v0.3.0",
+        "Restart DSH when prompted, then run `/self-init` in a workspace."
+      ]
     },
     {
       "pr": 136,
@@ -4116,7 +4156,16 @@
         "site"
       ],
       "desc": "DSH 插件索引：只认 package.json 里的 dsh.bundle.patch 判定真伪，收录 1 万余个经校验的插件，可在 DSH 内一键安装。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-plugin-index",
+        "**在 DSH 里浏览第三方插件，一键安装。**",
+        "市面上已经有不少 DSH 插件目录，它们失败在同一个地方：**用热度代替证据**。我抽样验证过其中一个头部目录——被它标为「可用」的 79 条里，有 15 条根本不是插件（在默认按星数排序的顶部，这个比例高达 38.5%）。混进去的有图床客户端、Claude Code 生态的成本工具，甚至目录站自己。",
+        "这个插件反过来做：**只认 `package.json` 里的 `dsh.bundle.patch` 字段**。"
+      ]
     },
     {
       "pr": 136,
@@ -4148,7 +4197,18 @@
         "verify.mjs"
       ],
       "desc": "DSH 技能管理器：自带基础技能与中文工程流程技能包，按「你遇到的问题」分组展示，模型可在对话里直接读写；升级技能包不覆盖你改过的文件。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile desktop add dsh-skill-starter"
+      ],
+      "readmeEvidence": [
+        "# dsh-skill-starter",
+        "技能（skill）是 DSH 里最实用的东西：把一套做法写成一个文件，之后随时调用，AI 每次都按同一套流程做事。麻烦的地方在于管——文件散在几个目录、frontmatter 写法要记、装了一堆想不起用哪个、改过的还怕被升级冲掉。",
+        "dsh plugin --profile desktop add dsh-skill-starter",
+        "`desktop` 换成你自己的 profile 名（`~/.dsh/profiles/` 下面的目录名）。装完重启 `dsh`。"
+      ]
     },
     {
       "pr": 210,
@@ -4175,7 +4235,16 @@
         "scripts"
       ],
       "desc": "DeepSeek Harness plugins in one repo: Code mode (gVisor sandboxes), Airlock (install security scans), Connectors, AWS MCP servers and session delete, plus the tooling to build and run them from source",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-workspace",
+        "Plugins for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (DSH), and the tooling to build and run them against the harness from source.",
+        "| [dsh-code](Plugins/dsh-code) | [`@gabrielbav/dsh-code`](https://www.npmjs.com/package/@gabrielbav/dsh-code) | Code mode: each session gets its own Docker + gVisor workspace with a repository and branch you pick |",
+        "| [dsh-plugin-airlock](Plugins/dsh-plugin-airlock) | [`dsh-plugin-airlock`](https://www.npmjs.com/package/dsh-plugin-airlock) | Quarantines and scans plugins, skills and subagents before they install: six security scanners and an optional LLM judge |"
+      ]
     },
     {
       "pr": 216,
@@ -4206,7 +4275,20 @@
         "worker"
       ],
       "desc": "Encrypted snapshots, rollback and machine migration for dsh (unofficial, third-party)",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-undohaven",
+        "dsh plugin --profile web add dsh-log-gate",
+        "dsh plugin --profile web add github:Antipas/undohaven"
+      ],
+      "readmeEvidence": [
+        "Unofficial third-party, compatible with dsh, not affiliated with DeepSeek.",
+        "Encrypted snapshots, rollback, and machine migration for dsh.",
+        "dsh plugin --profile web add dsh-undohaven",
+        "dsh plugin --profile web add dsh-log-gate"
+      ]
     },
     {
       "pr": 241,
@@ -4247,7 +4329,19 @@
         "效果图"
       ],
       "desc": "DeepSeek Harness 侧栏提示词模板库：分类、变量、收藏，一键带入会话。 / Sidebar prompt templates with categories, variables, favorites, and one-click insert into chat.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-prompt-hub",
+        "dsh plugin --profile web add github:encoyang/dsh-prompt-hub"
+      ],
+      "readmeEvidence": [
+        "# DSH 模板中心",
+        "[DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 插件：侧栏「模板库」，包名与文件夹名为 `dsh-prompt-hub`。面向 DSH `0.2.3-alpha.2`。MIT 许可。",
+        "模板、分类和收藏通过宿主 `storageDomain` 的 global 域保存，内部存储域名为 `dsh_prompt_hub`（符合真实 JSON 后端的命名约束，包名和文件夹名仍为 `dsh-prompt-hub`），同一 DSH profile 的不同工作区共享。不同 profile 独立。",
+        "dsh plugin --profile web add dsh-prompt-hub"
+      ]
     },
     {
       "pr": 235,
@@ -4287,7 +4381,19 @@
         "vitest.harness.config.ts"
       ],
       "desc": "DSH Research Graph · 研图 — Find, branch, and merge DeepSeek Harness Sessions on one canvas; organize Workspace folders and keep source-linked Knowledge Cards.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5",
+        "dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.3-alpha.4"
+      ],
+      "readmeEvidence": [
+        "description: \"Open-source DeepSeek Harness (DSH) plugin for Web and Desktop that puts Sessions on an interactive graph so you can find a past discussion, branch from any turn to explore directions in parallel, and merge branches into one conclusion, ",
+        "# DSH Research Graph",
+        "Put your DSH Sessions on one canvas: **find the one you need, branch a discussion into parallel directions, and merge the branches back into one conclusion**. **DSH Research Graph** is an independently maintained, open-source **session graph plugin**",
+        "  G[\"DSH Research Graph\"] --> S[\"See and find\"] & B[\"Branch and merge\"] & K[\"Organize and keep\"]"
+      ]
     },
     {
       "pr": 231,
@@ -4319,7 +4425,18 @@
         "tsconfig.json"
       ],
       "desc": "OAuth / OIDC sign-in for DeepSeek Harness Web: GitHub, Google, GitLab, Gitee, Microsoft, Discord, Slack, Keycloak and Feishu/Lark, configured in Settings — no restart, per-account allowlists.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add @dshj/dsh-oauth"
+      ],
+      "readmeEvidence": [
+        "# dsh-oauth",
+        "**Sign in to DeepSeek Harness with the accounts you already have.**",
+        "[![npm](https://img.shields.io/npm/v/@dshj/dsh-oauth)](https://www.npmjs.com/package/@dshj/dsh-oauth)",
+        "[![license](https://img.shields.io/npm/l/@dshj/dsh-oauth)](LICENSE)"
+      ]
     },
     {
       "pr": 203,
@@ -4387,7 +4504,13 @@
         "tests"
       ],
       "desc": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "As a host plugin: `/plugin marketplace add tw93/Mole` then `/plugin install mole@mole` in Claude Code, `codex plugin marketplace add tw93/Mole` then `codex plugin add mole@mole` in Codex, or `dsh plugin --profile <name> add dsh-mole` in DeepSeek Harn"
+      ]
     },
     {
       "pr": 200,
@@ -4413,7 +4536,19 @@
         "screenshots.json"
       ],
       "desc": "Use DeepSeek Harness (dsh) from your phone: a dsh plugin that pairs your computer with OpenTandem through a QR code.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-phone",
+        "dsh plugin --profile web add github:opentandem/dsh-phone"
+      ],
+      "readmeEvidence": [
+        "# dsh-phone",
+        "Use [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) from your phone. Scan a QR code in `dsh web`, sign in to [OpenTandem](https://opentandem.org/?utm_source=github&utm_campaign=dsh-phone) on the phone, tap **Allow**, and s",
+        "dsh plugin --profile web add dsh-phone",
+        "dsh plugin --profile web add github:opentandem/dsh-phone"
+      ]
     },
     {
       "pr": 193,
@@ -4444,7 +4579,16 @@
         "tests"
       ],
       "desc": "Chrome extension and local companion that let an exact DeepSeek Harness session operate the tabs you choose, in your own signed-in Chrome. Local-first. Unofficial, by Corsen AI.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# DeepSeek Harness Connector",
+        "**Use DeepSeek Harness in the Chrome you already use — with your existing logins — while controlling",
+        "You pick a DeepSeek Harness session. You pick the tabs it may operate. That session can read and act",
+        "except what your own DeepSeek Harness sends to the model provider you configured."
+      ]
     },
     {
       "pr": 157,
@@ -4470,7 +4614,16 @@
         "smoke.mjs"
       ],
       "desc": "Every file, one version before it breaks. A DSH plugin: snapshots a file the instant before an agent rewrites it, with a per-session GUI timeline where any point can be restored in one click.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "一个 DSH（DeepSeek Harness）宿主插件。它坐在文件写入的那一步上，在内容被覆盖的**一瞬间之前**把旧内容取走存起来，然后给你三个动作：看历史、看差异、回滚。",
+        "DSH 插件生态里绝大多数插件都挂在 **Client UI 槽位**（侧边栏、面板、设置页）——它们只是给你多一个界面看。",
+        "前提：DSH 宿主（`dsh web`）在跑，`plugin_manager` 可用。",
+        "2. 默认存储目录 `~/.dsh/time-machine/` 被创建（里面有 `blobs/` 和 `index.jsonl`）。"
+      ]
     },
     {
       "pr": 114,
@@ -4495,7 +4648,18 @@
         "tsdown.config.ts"
       ],
       "desc": null,
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-plugins-hub"
+      ],
+      "readmeEvidence": [
+        "# dsh-plugins-hub",
+        "DeepSeek Harness plugin marketplace client: a catalog tab for",
+        "[DSH better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) + agent tools",
+        "[dsh-plugins-mp.com](https://dsh-plugins-mp.com)."
+      ]
     },
     {
       "pr": 73,
@@ -4566,7 +4730,11 @@
         "vercel.json"
       ],
       "desc": "Hermes Agent Production Knowledge Repository — 406+ repos, AI Agent Marketplace, MCP servers, autonomous AI agent patterns. Production-tested from 1,200+ hours of ops. Updated daily.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": false,
+      "commands": [],
+      "readmeEvidence": []
     }
   ]
 }
