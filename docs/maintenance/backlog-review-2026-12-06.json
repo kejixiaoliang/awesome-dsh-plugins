@@ -252,6 +252,168 @@
       ],
       "status": "review",
       "desc": "DeepSeek Harness plugin: pick the model your subagents run on — with a reasoning-effort ceiling and an output-token cap — enforced in code on every child DSH starts, whichever tool starts it."
+    },
+    {
+      "pr": 130,
+      "r": "12we21/cute-fat-fish-pet",
+      "cat": "fun-other",
+      "zh": "蓝毛小女仆桌宠：动画、陪聊及可选的屏幕互动。",
+      "en": "Animated blue-haired desktop pet with chat and optional screen interaction.",
+      "stars": 43,
+      "license": "MIT",
+      "archived": false,
+      "visibility": "public",
+      "root": [
+        ".gitattributes",
+        ".github",
+        ".gitignore",
+        "CONTRIBUTING.md",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "README.zh-CN.md",
+        "SECURITY.md",
+        "assets",
+        "build",
+        "defaults",
+        "docs",
+        "launcher",
+        "package.json",
+        "src",
+        "standalone",
+        "verify.mjs"
+      ],
+      "desc": "蓝毛小女仆 (Blue-Haired Little Maid) · 住在 Windows 桌面上的 Q 版蓝发小女仆桌面宠物：106 个手绘透明动画、本地 Ollama 或在线模型陪聊、可选看屏幕吐槽、离线语音识别（安装器与便携版）。免费开源 MIT。同时是 DeepSeek Harness 桌面宠物插件（dsh-plugin）。By Mikolu.",
+      "readme": "<div align=\"center\">\n\n# 蓝毛小女仆 · Blue-Haired Little Maid\n\n**A free, open-source desktop pet for Windows: a transparent little maid who lives on your desktop.**\n\nShe idles, wanders around and does little animations on her own. She can chat with you, take a look at your screen and say something about it — and when you ask her to, she can open an app, a file, a folder or a web page for you, or start a screen recording.\n\n![She has 106 hand-drawn animations](docs/images/demo.gif)\n\n[Install](#install) · [First run](#what-she-does-on-first-run) · [Data & privacy](#data--privacy) · [Build from source](#build-from-source) · [Verify your download](#verify-your-download) · [License](#license--third-party)\n\n**English** · [中文文档](README.zh-CN.md)\n\n</div>\n\n---\n\n## About this project\n\n**蓝毛小女仆 (Blue-Haired Little Maid)** is an independent desktop-pet project, developed and maintained by **Mikolu**.\n\nSpecial thanks to **PC2005-cloud**, whose **dsh-pet 0.3.0** provided the early foundation and the inspiration for this project.\n\nThe pet engine in [`src/`](src) is that codebase, carried forward and maintained in-tree: of the 243 files in the published upstream `dsh-pet@0.3.0` package, **232 are byte-identical here and 11 were changed on purpose** (each one listed with sizes and reasons in [docs/differences-from-upstream.md](docs/differences-from-upstream.md)), **no upstream file was dropped**, and three engine files (`runtime/electron-helper/obs-ctl.js`, `stt-worker.mjs`, `targets.js`) are ours. Everything else in this repository — the console, the standalone runner, the build chain, the installer, the docs — is this project's own work.\n\nThere is no patching step any more: `src/` **is** the shipped source. Building is just laying the source tree out in release shape and adding the runtimes t",
+      "install": [],
+      "status": "review"
+    },
+    {
+      "pr": 133,
+      "r": "IAMLieutenant/dsh-tool-user-memory",
+      "cat": "context-memory",
+      "zh": "本地 Markdown 用户与项目记忆，支持历史记录、归档及迁移回滚。",
+      "en": "Local Markdown user and project memory with history, archiving and migration rollback.",
+      "stars": 4,
+      "license": "MIT",
+      "archived": false,
+      "visibility": "public",
+      "root": [
+        ".github",
+        ".gitignore",
+        "CHANGELOG.md",
+        "LICENSE",
+        "README.en.md",
+        "README.md",
+        "ROADMAP.md",
+        "cordis.patch.yml",
+        "docs",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "scripts",
+        "src",
+        "tests",
+        "tsconfig.json"
+      ],
+      "desc": "DeepSeek Harness 用户记忆插件",
+      "readme": "# dsh-tool-user-memory\n\n[![npm][npm-badge]][npm] [![CI][ci-badge]][ci] [![MIT][license-badge]][license]\n\n这是一个给 DeepSeek Harness 使用的用户记忆插件。它保存你的个人背景和回答偏好，让新对话也能继续参考这些信息。\n\n[English][english] · [下载 0.4.2][release] · [更新日志][changelog]\n\n## 能做什么\n\n你可以像平时一样聊天，比如告诉助手“我主要做 Java 后端开发”或“我习惯用中文”。遇到明确的个人信息时，助手可以自动记录，并在回答下方显示“已记住”和“撤销”。\n\n记忆管理页可以搜索、新增、编辑和删除内容。页面右上角有启用开关，不想使用时关掉即可。\n\n需要手动核对的建议可以在“待确认”里保存或忽略。换电脑时，可以用“备份与迁移”导出数据，再到另一台电脑导入。\n\n![记忆管理界面][memory-image]\n\n## 安装\n\n先安装 DeepSeek Harness，再到 [0.4.2 发布页][release] 下载 `dsh-tool-user-memory-0.4.2.tgz`。在下载目录运行下面的命令，安装后重启 DSH。\n\n```sh\ndsh plugin --profile web add ./dsh-tool-user-memory-0.4.2.tgz\n```\n\n示例使用 `web` 配置。如果你使用其他配置，把命令中的 `web` 换成对应名称。\n\n## 使用\n\n在 DSH 中打开“插件”，找到这个插件并点击“管理记忆”。已有内容会显示在列表里，也可以点击“新增记忆”手动添加。\n\n平时不用特意说“请记住”，明确的个人背景、技能熟悉度、语言和表达偏好都可以自动记录。记错了就点击回答下方的“撤销”，也可以到管理页修改或删除。\n\n启用后，后续对话会自动带上已保存的用户记忆。助手提出的待确认内容需要你保存后才会生效，替换已有内容时会显示新旧对照。\n\n## 记什么，不记什么\n\n这个插件只记录跟你本人有关的信息。项目配置、代码约束、发布规定和临时要求不会作为自动记忆保存，判断不明确时会跳过。\n\n记忆保存在本机，使用时会发送给你配置的模型服务。关闭或删除记忆会影响后续读取，已经发出的对话内容和已有备份仍会保留。\n\n## 从源码运行\n\n克隆仓库后，安装依赖并构建。下面使用本地路径安装，替换成你自己的仓库绝对路径即可。\n\n```sh\npnpm install --frozen-lockfile\npnpm run build\ndsh plugin --profile web add \"link:/absolute/path/dsh-tool-user-memory\"\n```\n\nWindows 路径可以写成 `D:/projects/dsh-tool-user-memory`。重新构建后也需要重启 DSH。\n\n[npm-badge]: https://img.shields.io/npm/v/dsh-tool-user-memory\n[npm]: https://www.npmjs.com/package/dsh-tool-user-memory\n[ci-badge]: https://github.com/IAMLieutenant/dsh-tool-user-memory/actions/workflows/ci.yml/badge.svg\n[ci]: https://github.com/IAMLieutenant/dsh-tool-user-memory/actions/workflows/ci.yml\n[license-badge]: https://img.shields.io/badge/license-MIT-blue\n[license]: LICENSE\n[english]: README.en.md\n[release]: https://github.com/IAMLieutenant/dsh-tool-user-memory/releases/tag/v0.4.2\n[changelog]: CHANGELOG.md\n[memory-image]",
+      "install": [
+        "dsh plugin --profile web add ./dsh-tool-user-memory-0.4.2.tgz",
+        "dsh plugin --profile web add \"link:/absolute/path/dsh-tool-user-memory\""
+      ],
+      "status": "review"
+    },
+    {
+      "pr": 134,
+      "r": "skyjjgw/dsh-version-guard",
+      "cat": "infrastructure-dev",
+      "zh": "记录插件版本与 profile 快照，启动失败时可通过独立恢复页回退。",
+      "en": "Plugin version and profile snapshots with a recovery page for rollback after startup failures.",
+      "stars": 2,
+      "license": "MIT",
+      "archived": false,
+      "visibility": "public",
+      "root": [
+        ".github",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "cordis.patch.yml",
+        "dsh-version-guard.cmd",
+        "dsh-version-guard.ps1",
+        "lib",
+        "package.json",
+        "test"
+      ],
+      "desc": "DSH 版本守卫：记录插件版本与配置快照，插件冲突导致 DSH 崩坏后可脱离 DSH 进程回退到上一个可用版本 · Out-of-process rollback for DeepSeek Harness plugins",
+      "readme": "# DSH 版本守卫 · dsh-version-guard\n\n**插件冲突导致 DSH 打不开时，用它退回上一个可用版本。**\n\nMany users break their DSH installation by installing a conflicting plugin: the\nwindow never opens, or it opens and immediately exits. `dsh-version-guard`\nrecords plugin versions and configuration snapshots so a broken install can be\nrolled back — including from a page that runs **outside DSH**, so it still works\nwhen DSH itself will not start.\n\n---\n\n## 为什么需要它（问题本身）\n\nDSH 的插件装在 profile 目录里，由 `package.json` 的 `dsh.profile.bundles`\n决定启动时加载哪些。装了一个有问题的插件之后：\n\n* DSH 启动过程中抛错 → 窗口打不开，或者闪一下就退出；\n* 而这个插件是**在 DSH 里装的**，所以你现在**没有办法在 DSH 里把它卸掉** ——\n  界面本身就是坏的。这是一个死锁。\n\n`dsh-version-guard` 的做法是把这个死锁拆开：\n\n1. **在 DSH 还健康的时候**，每次成功启动后自动记录一个「回退点」，\n   里面存着插件清单、每个插件的版本、以及决定加载哪些插件的配置文件。\n2. **在 DSH 坏掉之后**，用一个**独立进程**（只需要 Node，不加载任何 DSH 代码）\n   打开恢复页，把配置退回上一个成功启动的版本。\n\n---\n\n## 组成\n\n| 部分 | 位置 | 作用 |\n| --- | --- | --- |\n| 宿主插件 | `lib/host/index.js` | 写启动记录、成功启动后自动打回退点、把恢复页的 HTTP 接口挂到 DSH 上 |\n| 设置页 | `lib/client/client.js` | 在 DSH 设置里加一页「版本守卫」，内嵌上面那个恢复页 |\n| 离线恢复页 | `lib/recovery/` + `lib/bin/version-guard.js` | **脱离 DSH 进程**运行的恢复服务，DSH 起不来时唯一的入口 |\n| 共享核心 | `lib/core/` | 快照、恢复、版本识别、插件启停、pnpm 调用；两个前端共用同一套逻辑 |\n\n> 设计上最要紧的一点：**恢复能力不放在恢复对象里面**。离线恢复页不 import 任何\n> `@deepseek-ai/*` 代码，只依赖 Node 与 profile 目录，因此插件把 DSH 搞坏时它照样能用。\n\n---\n\n## 安装\n\n### 从 GitHub 安装\n\n在 DSH 可用时，使用官方插件命令安装到实际使用的 profile（下面以 `web` 为例）：\n\n```sh\ndsh plugin --profile web add github:skyjjgw/dsh-version-guard\n```\n\n安装后重启 DSH。仓库已包含可直接运行的 `lib/`，无需额外构建，也未发布到 npm。\n请在发生故障前保存本仓库副本，方便直接运行其中的 `dsh-version-guard.cmd`\n或 `node lib/bin/version-guard.js`；离线入口的使用不依赖 DSH 成功启动。\n\n### 从本地目录安装\n\n### 1. 放到插件目录\n\n把整个 `dsh-version-guard` 目录放到 DSH 的插件目录，例如：\n\n```\nE:\\dsh\\plugins\\dsh-version-guard\n```\n\n### 2. 让 profile 加载它\n\n以 `E:\\dsh\\data\\profiles\\web-enhanced` 为例，编辑该目录下的 `package.json`：\n\n```jsonc\n{\n  \"dependen",
+      "install": [
+        "dsh plugin --profile web add github:skyjjgw/dsh-version-guard"
+      ],
+      "status": "review"
+    },
+    {
+      "pr": 137,
+      "r": "weibaohui/dsh-favorites",
+      "cat": "tools",
+      "zh": "会话收藏夹：文件夹、备注、继续会话及分支关系管理。",
+      "en": "Session bookmarks with folders, notes, session resumption and fork relationships.",
+      "stars": 2,
+      "license": "MIT",
+      "archived": false,
+      "visibility": "public",
+      "root": [
+        ".github",
+        ".gitignore",
+        "LICENSE",
+        "README.md",
+        "client",
+        "cordis.patch.yml",
+        "docs",
+        "package-lock.json",
+        "package.json",
+        "scripts",
+        "src",
+        "test"
+      ],
+      "desc": "DeepSeek Harness 插件：会话收藏夹——收藏/星标会话，文件夹分类、备注、重命名、继续与 Fork、会话统计与 fork 关系图",
+      "readme": "# @weibaohui/dsh-favorites\n\n[![DSH plugin](https://img.shields.io/badge/dsh-plugin-green)](https://github.com/topics/dsh-plugin)\n[![npm version](https://img.shields.io/npm/v/@weibaohui/dsh-favorites)](https://www.npmjs.com/package/@weibaohui/dsh-favorites)\n\n**会话收藏夹插件**：把任意会话收藏进一个浏览器收藏夹式的管理面板——文件夹分门别类、备注、自定义显示名、继续会话、Fork 新会话、基本统计，外加一张清晰展示会话之间 fork 派生关系的**关系图**。\n\n![会话收藏夹：文件夹 + 备注 + 统计 + 全套操作](https://cdn.jsdelivr.net/gh/weibaohui/dsh-favorites@main/docs/panel.png)\n\n## 效果演示\n\n| 列表视图（备注 + 统计 + 操作） | fork 关系图 | 会话行收藏入口 |\n|---|---|---|\n| ![列表视图](https://cdn.jsdelivr.net/gh/weibaohui/dsh-favorites@main/docs/panel.png) | ![fork 关系图](https://cdn.jsdelivr.net/gh/weibaohui/dsh-favorites@main/docs/graph.png) | ![行星标](https://cdn.jsdelivr.net/gh/weibaohui/dsh-favorites@main/docs/row-star.png) |\n\n## 核心功能\n\n- **两处收藏入口**：每个会话的 `⋯` 菜单新增「收藏到收藏夹 / 从收藏夹移除」，行尾悬停出现 ☆ 星标按钮一键切换；收藏状态实时同步到收藏夹面板（乐观更新 + 失败回滚 + toast 提示，绝不假成功）\n- **文件夹分门别类**：像浏览器收藏夹一样新建 / 重命名 / 删除文件夹，收藏移入移出；删除文件夹时其中的收藏自动回落「未分类」，永不丢失\n- **继续会话**：面板内一键切回该会话（走宿主 `uiWorkspace.openSession`，与侧栏点击行为一致）\n- **Fork 新会话**：从收藏的会话派生新会话并自动打开；空白会话禁用并提示原因（走宿主公开 `sessions.fork` API，子会话带自增标题）\n- **两种重命名**：「显示名称」只改收藏夹内的展示名（可选，覆盖会话标题，原标题以副行显示）；「重命名会话」走宿主 API 修改会话真实标题，全局生效\n- **备注**：每个收藏可写一段自由备注，列表内直接预览，编辑弹窗即改即存\n- **基本统计**：轮次、步数、输出 token、模型耗时、Fork 子会话数、最近活动时间——读宿主 `sessionStats` 投影，**不激活会话**\n- **fork 关系图**：以收藏的会话为根，绘制 fork 派生关系的分层流程图——实心星标节点为收藏，实线为派生边，虚线框为相关但未收藏的会话（祖先链自动上溯、派生子树自动展开），点击节点直接打开；subagent 会话不计入，避免淹没主线\n- **失效兜底**：宿主里已删除的会话标记「已失效」（用收藏时的信息展示），可一键移除，不影响其他收藏\n- **明暗主题跟随**：全部颜色走宿主 `--dsw-*` 设计 token，设置页切换 浅色/深色/跟随系统 即时跟随\n- **中英双语**：文案走宿主 locale 注册表（zh / en）\n\n## 安装\n\n```bash\ndsh plugin --profile web add @weibaohui/dsh-favorites -w\n```\n\n装完重启 `dsh web` 即生效。\n\n## 使用\n\n1. **收藏会话**：在左侧会话列表把鼠标悬停到任意会话行，点行尾 ☆ 星标；或打开会话的 `⋯` 菜单点「收藏到收藏夹」\n2. **打开收藏夹**：点侧栏「全局面板」里的 ⭐ **收藏",
+      "install": [
+        "dsh plugin --profile web add @weibaohui/dsh-favorites -w"
+      ],
+      "status": "review"
+    },
+    {
+      "pr": 138,
+      "r": "JasperPengC/dsh-mcp-skills-board",
+      "cat": "mcp",
+      "zh": "集中管理 DSH 的 MCP 与技能。",
+      "en": "Management board for DSH MCP servers and skills.",
+      "stars": 3,
+      "license": "MIT",
+      "archived": false,
+      "visibility": "public",
+      "root": [
+        ".gitignore",
+        "CHANGELOG.md",
+        "LICENSE",
+        "README.en.md",
+        "README.md",
+        "assets",
+        "cordis.patch.yml",
+        "lib",
+        "locale",
+        "package.json",
+        "test"
+      ],
+      "desc": "DeepSeek Harness 的 MCP 服务器与技能管理面板。",
+      "readme": "<div align=\"center\">\n\n<img src=\"assets/icon.svg\" width=\"76\" height=\"76\" alt=\"dsh-mcp-skills-board\">\n\n# dsh-mcp-skills-board\n\n<p><b>DeepSeek Harness 的 MCP 服务器与技能管理面板</b></p>\n\n[![npm](https://img.shields.io/npm/v/dsh-mcp-skills-board?color=4f7cff&label=npm)](https://www.npmjs.com/package/dsh-mcp-skills-board)\n[![license](https://img.shields.io/badge/license-MIT-4f7cff)](LICENSE)\n[![dsh](https://img.shields.io/badge/dsh-%3E%3D0.2.0--rc.2%20%3C0.3.0-4f7cff)](#安装)\n[English](README.en.md)\n\n</div>\n\n侧栏一个入口、插件页一个配置区。MCP 服务器的状态与启停、技能的四态切换与新建编辑，都在界面里完成。\n\n![技能管理](assets/screenshot-skills.png)\n\n## 功能\n\n| 模块 | 能力 |\n| --- | --- |\n| MCP | 列出组合里所有 `@deepseek-ai/dsh-mcp-client` 行，状态灯、工具数、工具名，逐行启停；支持 stdio 与 streamable-http 的添加、编辑、删除 |\n| 技能 | 扫描 `.dsh/skills`、`.agents/skills` 和自定义根，按来源目录分组、当前项目置顶；每个技能四态切换，并支持重命名/移动、复制、删除 |\n| 新建/编辑 | 表单填写名称、描述、何时使用、正文，选择调用方式与创建位置；内置文件夹选择器，可直接跳转、进入子目录 |\n| 导入/导出 | 读取 Codex 的 `config.toml`、Claude/Cursor 的 `mcpServers` JSON，或本插件导出的 JSON；导出可复制、可下载 |\n| 表单 / JSON | 添加或编辑服务器时可在「表单」和「JSON」之间切换；JSON 视图直接粘贴 `{ \"mcpServers\": { ... } }` 或单个服务器对象，保存前校验，切回表单自动填表 |\n| 模板 | 添加服务器时可选 filesystem、github、fetch、git、sqlite、brave-search，自动填好命令与参数 |\n| 密钥 | env / headers 支持 `@env:变量名`，生成 `!!js process.env.变量名`，密钥不写进 patch 文件 |\n| 预设 | Agent 预设自带的技能以只读方式列出，因为它们位于安装包内 |\n| 边界 | 只改写本插件管理的配置块和技能根内的文件；MCP 删除仅针对本页添加的服务器，需二次确认 |\n\n## 界面\n\n![MCP 服务器](assets/screenshot-mcp.png)\n\n| 新建技能 | 文件夹选择 |\n| --- | --- |\n| ![新建技能](assets/screenshot-skill-create.png) | ![文件夹选择](assets/screenshot-folder-picker.png) |\n\n![技能详情](assets/screenshot-skill-detail.png)\n\n界面组件全部自绘：按钮、输入框、下拉选择、开关、弹窗与提示条都跟随 DSH 主题，不依赖原生控件样式。弹窗按内容自适应高度，常规场景不出现滚动条；文本域随内容自动增高，超长内容只在自己的区域内滚动。`/` 可以快速聚焦搜索框。\n\n## 安装\n\n要求 DSH `>= 0.2.0-rc.2 < 0.3.0`，范围写在 `peerDependencies` 中，插件管理器的兼容性检查会拦住版本不匹配。\n\n```bash\ndsh plugin --profile desktop add dsh-mcp-sk",
+      "install": [
+        "dsh plugin --profile desktop add dsh-mcp-skills-board",
+        "dsh plugin --profile desktop add link:/absolute/path/to/dsh-mcp-skills-board"
+      ],
+      "status": "review"
     }
   ]
 }
