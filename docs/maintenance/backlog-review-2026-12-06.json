@@ -825,7 +825,18 @@
         "test"
       ],
       "desc": "DSH 模型列表排序：侧边栏拖拽调整模型与提供方的顺序，宿主的模型选择器按这份顺序返回，写配置前自动备份 ｜ Model and provider ordering for DSH: drag to reorder in the sidebar, the host returns models in that order, and settings are backed up before every write",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add github:mengge237/dsh-model-priority"
+      ],
+      "readmeEvidence": [
+        "# dsh-model-priority",
+        "- **设置左导航**：可拖拽排序，顺序存 `~/.dsh/ui-order.json`（`GET/PUT /dsh-model-priority/ui-order.json`），刷新后保持。",
+        "dsh plugin --profile web add github:mengge237/dsh-model-priority",
+        "本地开发用 `dsh plugin --profile web add link:/path/to/dsh-model-priority`，装完重启一次 `dsh web`。"
+      ]
     },
     {
       "pr": 156,
@@ -851,7 +862,18 @@
         "test"
       ],
       "desc": "dsh 插件 · 侧栏收纳：把「新会话」下方的面板行与各插件入口收进一个二级菜单按钮；零字面选择器，明暗主题自动跟随",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add @weibaohui/dsh-sidebar-tidy"
+      ],
+      "readmeEvidence": [
+        "# @weibaohui/dsh-sidebar-tidy",
+        "[![DSH plugin](https://img.shields.io/badge/dsh-plugin-green)](https://github.com/topics/dsh-plugin)",
+        "[![npm version](https://img.shields.io/npm/v/@weibaohui/dsh-sidebar-tidy)](https://www.npmjs.com/package/@weibaohui/dsh-sidebar-tidy)",
+        "**dsh 侧栏收纳**：插件装多了，「新会话」下面被各插件塞满了入口行。本插件把这些入口（全局面板行、插件注入的家族行、底部入口）统统收进一个菜单按钮，点开二级菜单原样触发；想常驻的加白名单即可。"
+      ]
     },
     {
       "pr": 158,
@@ -890,7 +912,18 @@
         "vitest.config.ts"
       ],
       "desc": "一个赛博木鱼：可拖拽、点击敲击、累积功德的 Web 悬浮小摆件",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add github:TongY1n/ui-muyu"
+      ],
+      "readmeEvidence": [
+        "# @deepseek-ai/dsh-client-ui-muyu",
+        "dsh plugin --profile web add github:TongY1n/ui-muyu",
+        "- **No file, session, or conversation access** — DSH sessions and logs are left alone.",
+        "This round was shepherded by TongY1n — lively development by DeepSeek-V4-Flash+Pro, serious review by GLM5.3, all on DeepSeek-Harness. May your merit be boundless and your days be happy!"
+      ]
     },
     {
       "pr": 160,
@@ -930,7 +963,19 @@
         "types"
       ],
       "desc": "A DeepSeek Harness Web plugin for real-time Token usage, cost estimates, per-round charts, and DeepSeek API balance.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-usage-chart",
+        "dsh plugin --profile web add dsh-usage-chart@1.1.9"
+      ],
+      "readmeEvidence": [
+        "# dsh-usage-chart",
+        "> A usage, cost, and account-balance dashboard for DeepSeek Harness Web.",
+        "[![npm version](https://img.shields.io/npm/v/dsh-usage-chart)](https://www.npmjs.com/package/dsh-usage-chart)",
+        "[![CI](https://img.shields.io/github/actions/workflow/status/Max-Samson/dsh-usage-chart/ci.yml?branch=main)](https://github.com/Max-Samson/dsh-usage-chart/actions)"
+      ]
     },
     {
       "pr": 161,
@@ -953,7 +998,16 @@
         "test"
       ],
       "desc": "Lightweight sidebar UI for DSH: five fold switches, three density presets and three width presets in one footer row plus a settings section — no dependencies, one client file. 轻量级侧栏 UI。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-sidebar-density",
+        "**A lightweight sidebar UI for [DSH (DeepSeek Harness)](https://github.com/LUgABeEEE/dsh-main-workspace).** Five fold switches, three density presets and three width presets — one footer row plus a settings section, with no dependencies and no backgr",
+        "**轻量级侧栏 UI**：把 DSH 左侧栏被\"外壳\"吃掉的高度还给「工作区」，顺手给整套密度/宽度控制。没有依赖、没有常驻服务、没有构建步骤——一个 `lib/client.js` 加一张注入的样式表；装上是几行 CSS，卸载即完全还原。",
+        "| 底部：费用卡 + 导入会话 + 设置 | ≈ **190px** | dsh-cost-meter + 各插件 |"
+      ]
     },
     {
       "pr": 162,
@@ -980,7 +1034,16 @@
         "tests"
       ],
       "desc": "Audit and trim the static context an agent pays for on every request: rules, memory, skills, tool surface, sessions, KB.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-ctx-budget",
+        "`dsh-ctx-budget` 把这六层量出来（`baseline`）、找出失效引用（`capabilities`）、",
+        "> 所有路径都走 `--dsh-home` / `--workspace` / `--out` / 环境变量。",
+        "主目录解析优先级固定为：`--dsh-home DIR` > 环境变量 `$DSH_HOME` > `~/.dsh`。"
+      ]
     },
     {
       "pr": 165,
@@ -1012,7 +1075,16 @@
         "test"
       ],
       "desc": "DSH 模型整理（模型列表整理）：隐藏用不到的模型、给模型和渠道改备注名、用箭头调整排序，保留厂商计费倍率。Model list tidy for DeepSeek Harness.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-model-tidy",
+        "[![Listed on DSH Plugin Hub](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/zh/plugins/star-cosmo/dsh-model-tidy)",
+        "一个让 DeepSeek Harness 的模型选择器保持整洁的插件——决定哪些模型出现、给模型和渠道起你认得的名字、按你觉得顺手的顺序排列，并保住厂商标注的计费倍率。",
+        "安装后，DSH 设置里会出现「**模型整理**」分区。模型按来源渠道分组，每个渠道一张卡片，每一项各带一个开关："
+      ]
     },
     {
       "pr": 166,
@@ -1049,7 +1121,18 @@
         "src"
       ],
       "desc": "DSH × UN：一个面向 DeepSeek Harness 的联合国风格主题皮肤，支持 WebUI 与桌面 GUI（Linux / macOS / Windows）。内置覆盖上千种语言的母语搜索语言切换器，不改变任何核心功能按键。非商业、社区驱动，致力于让 AI 以每个人的母语抵达每个人。A UN-style skin for DSH with a native-name, searchable language switcher covering 1,000+ languages. Non-commercial, ",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add github:muzapar00/united_nation_skin_deepseek_harness"
+      ],
+      "readmeEvidence": [
+        "### DeepSeek Harness 主题皮肤",
+        "[![DSH](https://img.shields.io/badge/DeepSeek%20Harness-%E2%89%A5%200.1.5-009EDB)](https://github.com/deepseek-ai/deepseek-harness)",
+        "  - [方式一：DSH 原生插件页（推荐）](#方式一dsh-原生插件页推荐)",
+        "  - [方式二：旧版 DSH](#方式二旧版-dsh)"
+      ]
     },
     {
       "pr": 167,
@@ -1078,7 +1161,18 @@
         "test"
       ],
       "desc": "聊天引用：选中 DSH 消息文字即可引用或评论，引用常驻输入卡上方，发送后变成可跳回的引用块。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add github:Yhx888/dsh-quote-context"
+      ],
+      "readmeEvidence": [
+        "# dsh-quote-context",
+        "[![release](https://img.shields.io/github/v/release/Yhx888/dsh-quote-context?style=flat-square&color=4D6BFE)](https://github.com/Yhx888/dsh-quote-context/releases)",
+        "[![dsh](https://img.shields.io/badge/dsh-%E2%89%A5%200.2.1--rc.3-4D6BFE?style=flat-square)](package.json)",
+        "> 在 DSH 聊天里选中一段文字 → 引用或评论 → 引用收进输入卡顶部的「聊天引用 N」芯片；悬停或点击展开预览，逐条改批注、删条目；**发送的瞬间**才把引用块拼进消息正文。"
+      ]
     },
     {
       "pr": 168,
@@ -1105,7 +1199,16 @@
         "tests"
       ],
       "desc": "DSH 实时思维导图插件：Agent 与你共编同一棵树，改动即时互相同步，支持停靠分屏与全屏专注两种视图",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-mindmap-live",
+        "DSH（DeepSeek Harness）Web 插件：基于 mind-elixir-core 内核的**实时双向思维导图**。Agent 与用户通过 session projection（`mindmap` 投影）和 Connection RPC 通道（`/mindmap`）实时共编同一棵树。",
+        "- **界面多语言**：全部界面文案接入 DSH 的 locale 注册表（命名空间 `mindmap.live`），跟随界面当前语言实时显示中文/英文（设置 → 通用 → Language 可切换，导图文案即时刷新）；",
+        "- 已安装 DSH（`npx @deepseek-ai/dsh`）并能正常启动 `dsh web`；"
+      ]
     },
     {
       "pr": 169,
@@ -1147,7 +1250,19 @@
         "vitest.config.ts"
       ],
       "desc": "Unified @ mentions for the DeepSeek Harness web GUI — files, folders, skills, past chats, plugins, and @git. Line ranges, paths outside the workspace, typo tolerance, and the token cost of each reference before you send.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add github:jameswatt139240-crypto/dsh-ATLAS",
+        "dsh plugin --profile web add @sidequest-007/dsh-atlas@1.2.0"
+      ],
+      "readmeEvidence": [
+        "# dsh-ATLAS",
+        "> [![npm version](https://img.shields.io/npm/v/@sidequest-007/dsh-atlas?label=npm&color=blue)](https://www.npmjs.com/package/@sidequest-007/dsh-atlas) [![downloads](https://img.shields.io/npm/dm/@sidequest-007/dsh-atlas?label=downloads%2Fmonth)](http",
+        "A **Side Quest** project (工作室：支线任务, **Side Quest Labs**) — npm scope `@sidequest-007/*`, repository [`jameswatt139240-crypto/dsh-ATLAS`](https://github.com/jameswatt139240-crypto/dsh-ATLAS); the DSH plugin id keeps the ecosystem's unscoped `dsh-*` fo",
+        "Unified `@` mentions for the DeepSeek Harness web GUI: type `@` in the composer to reference **workspace files and folders**, **discoverable skills**, **past chats**, **installed plugins**, and **workspace git changes** — and any other plugin can add"
+      ]
     },
     {
       "pr": 170,
@@ -1181,7 +1296,19 @@
         "test"
       ],
       "desc": "DSH 用量插件：1 复用 DSH 已登录账号的 Session 调用官方接口，无需重复登录，查看余额、账单及逐日逐模型用量。2 本地聚合多 Provider 会话日志中的 Token 用量，按自定义模型费率与汇率估算费用。3 支持官方／本地模式切换、双口径并排对账、用量日历、趋势与排行。4 可设置每日 Token／金额限额，达限后熔断后续模型调用，次日自动恢复额度。5 提供多套主题色，侧边栏指标支持显隐、改名、换图标及拖动排序。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add deepseek-usage",
+        "dsh plugin --profile web add github:sdiwenchen-lang/DeepSeek-Usage"
+      ],
+      "readmeEvidence": [
+        "> DSH 里的轻量 DeepSeek 用量与预算面板：零运行时依赖，压缩包约 113 KB、共 21 个文件，不写本地数据库、不另起进程。",
+        "> 官方模式读取宿主已登录账号的余额、账单、每日用量与费用；本地模式读取 DSH 全部 Provider 的会话日志，按可编辑的逐模型费率估算 Token、费用和 API 次数，支持用量日历、趋势、模型排行、会话排行与官方/本地对账。支持主题切换，以及侧边栏 Token、消费、API 次数指标的开关、改名、换图标和拖动排序；可设置每日 Token／CNY 限额，达到上限后熔断所有后续模型调用，在状态栏显示红色告警并在对应会话返回失败原因，北京时间次日自动恢复；顶部状态栏与侧边栏共享同一份今日用量",
+        "> **官方账单口径**：复用 DSH 已登录的 DeepSeek 平台账户读取余额与账单，按账户汇总（可包含该账户在其他客户端或机器的调用），不提供单独配置 API Key 查询账单的入口；通过 API Key 或其他 Provider 发出的 DSH 请求，在会话日志上报 usage 后进入本地统计，本地金额按费率估算，不等于 Provider 实际账单。",
+        "- **官方模式（默认，免登录）**：面板里没有登录表单，不接收 token，不落盘凭据。取数时按需读一次宿主已登录 DeepSeek 账号的凭据记录，带 `x-dsh-auth-token` 调平台接口。拿到的是账单真值——实际扣了多少钱、余额还剩多少。"
+      ]
     },
     {
       "pr": 171,
@@ -1207,7 +1334,16 @@
         "test"
       ],
       "desc": "把 DeepSeek Harness 的 web_search 接到 AnySearch 远端 MCP，并在 设置 -> 插件 里给出一张可直接切换的卡片 | AnySearch search provider + settings toggle for DeepSeek Harness",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-web-search-anysearch",
+        "[![License: MIT](https://img.shields.io/github/license/sheen945/dsh-web-search-anysearch?color=16a34a)](LICENSE)",
+        "[![Release](https://img.shields.io/github/v/release/sheen945/dsh-web-search-anysearch?sort=semver&color=4D6BFE)](https://github.com/sheen945/dsh-web-search-anysearch/releases)",
+        "[![dsh](https://img.shields.io/badge/dsh-0.2.1--rc.2-4D6BFE)](https://github.com/deepseek-ai/deepseek-harness)"
+      ]
     },
     {
       "pr": 172,
@@ -1248,7 +1384,18 @@
         "vitest.config.ts"
       ],
       "desc": "把 DSH 内核的私有 remote 协议翻译成版本化 REST：让手机等受信任客户端在离开电脑后仍能使用聊天、文件与设备能力；桌面端在你的 DSH 设置里提供「手机设置」（根目录 / 远程访问 / 设备 / 回收站 / 审计 / App 下载）。A versioned REST bridge for DeepSeek Harness — remote access for trusted clients, plus a Phone-settings panel inside the DSH WebUI.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-remote-bridge"
+      ],
+      "readmeEvidence": [
+        "# dsh-remote-bridge",
+        "  把 DSH 内核的私有 remote 协议翻译成 WebSocket 帧（首选）与版本化 REST（老协议，逐步下线），",
+        "  配上手机客户端 dsh-Chat，",
+        "  <img src=\"assets/promo-16x9.png\" alt=\"dsh-remote-bridge：手机设置面板（主列表五张卡片 + 高级设置组）\" width=\"100%\">"
+      ]
     },
     {
       "pr": 173,
@@ -1280,7 +1427,16 @@
         "tsconfig.json"
       ],
       "desc": "给“上下文爆窗”的 DSH 会话叫救护车：识别溢出、把最老历史折叠成结构化摘要、原步重试；运行时零模型调用，可与任何压缩插件共存。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [],
+      "readmeEvidence": [
+        "# dsh-context-rescue",
+        "**给\"上下文爆窗\"的 DeepSeek Harness 会话叫救护车。**",
+        "这条失效链在上游有完整记录（DSH 讨论 #10138），它是**三段叠加**，不是单点 bug：",
+        "dsh plugin --profile <profile> add git+https://github.com/Lequait/dsh-context-rescue.git#master"
+      ]
     },
     {
       "pr": 174,
@@ -1312,7 +1468,18 @@
         "test"
       ],
       "desc": "学习模式（study-mode）agent 预设：主题知识库 + 检索优先的回答（命中标出处、查不到标未验证），侧边栏带知识库面板。",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile web add dsh-study-mode"
+      ],
+      "readmeEvidence": [
+        "# dsh-study-mode",
+        "[![npm version](https://img.shields.io/npm/v/dsh-study-mode)](https://www.npmjs.com/package/dsh-study-mode)",
+        "[![npm downloads](https://img.shields.io/npm/dm/dsh-study-mode)](https://www.npmjs.com/package/dsh-study-mode)",
+        "[![GitHub stars](https://img.shields.io/github/stars/waspqj/dsh-study-mode?style=social)](https://github.com/waspqj/dsh-study-mode)"
+      ]
     },
     {
       "pr": 175,
@@ -1432,7 +1599,18 @@
         "workspace-history.mjs"
       ],
       "desc": "Source-linked project text memory for DeepSeek Harness. 保留原话来源、项目边界和修订记录的文字记忆。MIT.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin --profile desktop add solopup-memory"
+      ],
+      "readmeEvidence": [
+        "[0.30.0 安装包](https://www.npmjs.com/package/solopup-memory/v/0.30.0) · [DSH Go 手机端说明与反馈](docs/guides/dsh-go.md) · [在线读 0.29 工程全景](https://oakcoderx.github.io/solopup-memory/articles/03-dsh-native-engineering-overview.html) · [三分钟养鱼自测](https://oakcoder",
+        "**让 DSH 记住你的工作偏好和项目约定，下次继续时少一些重复交代。**",
+        "SoloPup 是 DeepSeek Harness（DSH） 的文字记忆插件。它尝试保存值得长期保留的信息，帮助 DSH 在后续工作中找回并参考。记忆可能保存或召回失败，重要内容请核对。",
+        "[安装稳定版](docs/guides/quickstart.md) · [DSH Go 手机端说明与反馈](docs/guides/dsh-go.md) · [历史预览版 0.29.0-beta.2](https://github.com/OakcoderX/solopup-memory/releases/tag/v0.29.0-beta.2) · [0.29 定位与工程全景](docs/articles/03-dsh-native-engineering-overview.md) · [0."
+      ]
     },
     {
       "pr": 176,
@@ -1463,7 +1641,18 @@
         "tools"
       ],
       "desc": "Opt-in adaptation packs for the DSH mobile surface: 44px touch floor, rail clearance and floating-widget clearance for third-party plugin panels, delivered through dsh-mobile extensions.",
-      "status": "review"
+      "status": "review",
+      "readmeChecked": true,
+      "readmeDsh": true,
+      "commands": [
+        "dsh plugin add dsh-adapt-packs"
+      ],
+      "readmeEvidence": [
+        "# dsh-adapt-packs",
+        "**Opt-in adaptation packs for the DSH mobile surface.**",
+        "Third-party plugin panels on a phone have three problems a plugin cannot fix from inside its own component: touch targets a thumb cannot hit, a panel root wider than the phone's content box, and rows hidden underneath a floating widget. This reposito",
+        "Nothing here forks or patches an installed DSH or dsh-mobile. A pack is a directory:"
+      ]
     },
     {
       "pr": 177,
