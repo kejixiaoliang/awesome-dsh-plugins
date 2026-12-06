@@ -2,9 +2,9 @@
 
 # 🐋 Awesome DeepSeek Harness Plugins
 
-**A curated directory of 342+ [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) plugins across 14 categories — every entry with ⭐ stars and a `dsh plugin add` command. Bilingual (EN + 中文), machine-readable data, auto-sync CI.**
+**A curated directory of 443+ [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) plugins across 14 categories — with ⭐ repository stars and documented install commands where available. Bilingual (EN + 中文), machine-readable data, auto-sync CI.**
 
-![plugins](https://img.shields.io/badge/plugins-342-blue) ![categories](https://img.shields.io/badge/categories-14-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
+![plugins](https://img.shields.io/badge/plugins-443-blue) ![categories](https://img.shields.io/badge/categories-14-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
 **English** · [中文版](README.zh.md)
 
@@ -50,15 +50,15 @@ Top community plugins by GitHub stars:
 | # | Plugin | Description | ⭐ |
 |---|---|---|---|
 | 🥇 | [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | Official core repo: "everything is a plugin", driven by Cordis. | 291321 |
-| 🥈 | [deepseek-harness-desktop](https://github.com/anywhere-labs/deepseek-harness-desktop) | Modern DeepSeek Harness desktop experience | 37339 |
-| 🥉 | [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | Community curated list (105 plugins + sites + badges). | 26265 |
-| 4 | [dsh-desktop](https://github.com/dataelement/dsh-desktop) | Cross-platform desktop app | 19385 |
-| 5 | [dsh-market](https://github.com/dsh-market/dsh-market) | The plugin market inside DSH: a Settings page to browse and search the full community catalog by category, with confirmed one-click installs and an installed-plugins view. | 14226 |
-| 6 | [dsh-web-ui](https://github.com/zhu1090093659/dsh-web-ui) | DSH Web UI plugin and skin collection: task board, Git graph, right panel, mobile remote, skin center | 10747 |
-| 7 | [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | Claude Code-style full-screen terminal UI: pixel-whale header, live status line, and streaming thought expansion. | 8732 |
-| 8 | [deepseek-ai/awesome-deepseek-agent](https://github.com/deepseek-ai/awesome-deepseek-agent) | Official curated list of DeepSeek agents. | 6510 |
-| 9 | [dsh-context](https://github.com/bowenliang123/dsh-context) | Context insight panel: see what the model's context window is made of and how it evolves — composition vs. window size, per-request history, compression/injection events, and per-message token stats. | 5666 |
-| 10 | [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | Full sidebar workbench with file rendering and editing, terminal, Git, and subagents; third-party plugins can register new tabs. | 5433 |
+| 🥈 | [dsh-mole (Mole)](https://github.com/tw93/Mole) | Official DSH skill for Mole disk usage, cleanup previews and system health (stars belong to the whole Mole repository). Disk cleanup can delete files; review previews before approving. | 77344 |
+| 🥉 | [deepseek-harness-desktop](https://github.com/anywhere-labs/deepseek-harness-desktop) | Modern DeepSeek Harness desktop experience | 37339 |
+| 4 | [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | Community curated list (105 plugins + sites + badges). | 26265 |
+| 5 | [dsh-desktop](https://github.com/dataelement/dsh-desktop) | Cross-platform desktop app | 19385 |
+| 6 | [dsh-market](https://github.com/dsh-market/dsh-market) | The plugin market inside DSH: a Settings page to browse and search the full community catalog by category, with confirmed one-click installs and an installed-plugins view. | 14226 |
+| 7 | [dsh-web-ui](https://github.com/zhu1090093659/dsh-web-ui) | DSH Web UI plugin and skin collection: task board, Git graph, right panel, mobile remote, skin center | 10747 |
+| 8 | [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | Claude Code-style full-screen terminal UI: pixel-whale header, live status line, and streaming thought expansion. | 8732 |
+| 9 | [deepseek-ai/awesome-deepseek-agent](https://github.com/deepseek-ai/awesome-deepseek-agent) | Official curated list of DeepSeek agents. | 6510 |
+| 10 | [dsh-context](https://github.com/bowenliang123/dsh-context) | Context insight panel: see what the model's context window is made of and how it evolves — composition vs. window size, per-request history, compression/injection events, and per-message token stats. | 5666 |
 
 <!-- hot:end -->
 
@@ -66,7 +66,7 @@ Top community plugins by GitHub stars:
 
 | Metric | Value |
 |---|---|
-| Plugins listed | **342** entries (342 unique) |
+| Plugins listed | **443** entries (443 unique) |
 | Categories | **14** top-level |
 | Ecosystem reference | `dsh-plugin` topic ~3300+ repos · compat radar 286+ |
 
@@ -76,19 +76,19 @@ Top community plugins by GitHub stars:
 
 | # | Category | Plugins | Description |
 |---|---|---|---|
-| 1 | [🛠️ Tools](plugins/tools.md) | 33 | deterministic tools, git, test runners, safe delete |
-| 2 | [🧩 Skills](plugins/skills.md) | 18 | engineering discipline, skill migration, book-to-skill |
-| 3 | [🔌 MCP](plugins/mcp.md) | 8 | MCP server management, webfetch, vision MCP |
-| 4 | [🎨 UI / Skins / Themes](plugins/ui-themes.md) | 47 | skins, themes, generative UI, input enhancements |
-| 5 | [🖥️ Desktop / TUI / Mobile](plugins/desktop-tui-mobile.md) | 21 | desktop shells, terminal TUI, mobile, companions |
-| 6 | [🤖 Agent Orchestration](plugins/agent-orchestration.md) | 15 | agent teams, plan/execute, A2A, cross-session messaging |
-| 7 | [🧠 Context / Memory](plugins/context-memory.md) | 32 | long-term memory, context compression/audit, session control |
-| 8 | [👁️ Multimodal / Vision](plugins/multimodal.md) | 18 | image Q&A, OCR, screenshots, computer use |
-| 9 | [🔁 Workflow / Automation](plugins/workflow-automation.md) | 27 | deep research, cron, condition wakeup, review loops |
-| 10 | [📡 Notifications / Channels](plugins/notifications-channels.md) | 20 | Telegram/WeChat/Feishu bots, SSH, desktop notify |
-| 11 | [🌐 Browser / Search](plugins/browser-search.md) | 15 | browser control, scraping, search providers |
-| 12 | [🏗️ Infra / Plugin Mgmt](plugins/infrastructure-dev.md) | 42 | plugin managers, health checks, sandboxes, telemetry |
-| 13 | [🎮 Fun / Other](plugins/fun-other.md) | 36 | games, pets, stickers, learning, design |
+| 1 | [🛠️ Tools](plugins/tools.md) | 40 | deterministic tools, git, test runners, safe delete |
+| 2 | [🧩 Skills](plugins/skills.md) | 22 | engineering discipline, skill migration, book-to-skill |
+| 3 | [🔌 MCP](plugins/mcp.md) | 11 | MCP server management, webfetch, vision MCP |
+| 4 | [🎨 UI / Skins / Themes](plugins/ui-themes.md) | 67 | skins, themes, generative UI, input enhancements |
+| 5 | [🖥️ Desktop / TUI / Mobile](plugins/desktop-tui-mobile.md) | 24 | desktop shells, terminal TUI, mobile, companions |
+| 6 | [🤖 Agent Orchestration](plugins/agent-orchestration.md) | 22 | agent teams, plan/execute, A2A, cross-session messaging |
+| 7 | [🧠 Context / Memory](plugins/context-memory.md) | 47 | long-term memory, context compression/audit, session control |
+| 8 | [👁️ Multimodal / Vision](plugins/multimodal.md) | 20 | image Q&A, OCR, screenshots, computer use |
+| 9 | [🔁 Workflow / Automation](plugins/workflow-automation.md) | 36 | deep research, cron, condition wakeup, review loops |
+| 10 | [📡 Notifications / Channels](plugins/notifications-channels.md) | 24 | Telegram/WeChat/Feishu bots, SSH, desktop notify |
+| 11 | [🌐 Browser / Search](plugins/browser-search.md) | 21 | browser control, scraping, search providers |
+| 12 | [🏗️ Infra / Plugin Mgmt](plugins/infrastructure-dev.md) | 59 | plugin managers, health checks, sandboxes, telemetry |
+| 13 | [🎮 Fun / Other](plugins/fun-other.md) | 40 | games, pets, stickers, learning, design |
 | 14 | [🏛️ Official & Meta](plugins/official-meta.md) | 10 | core repo, awesome lists, compat radar, community hub |
 
 <!-- catindex:end -->
@@ -100,7 +100,7 @@ Expand any category to browse all plugins inline — no need to leave this page.
 <!-- categories:start -->
 
 <details>
-<summary>🛠️ Tools · 33</summary>
+<summary>🛠️ Tools · 40</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -137,11 +137,18 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [dsh-webdav-server](https://github.com/weibaohui/dsh-webdav-server) | 1 | WebDAV server: turns a shared directory into a WebDAV service that Windows, macOS and Linux can mount as a local disk, with token authentication, optional read-only mode, configurable directory/port/token, and per-platform mounting guides built into the settings page. | `dsh plugin add @weibaohui/dsh-webdav-server` |
 | [dsh-file-share](https://github.com/weibaohui/dsh-file-share) | 1 | Session workspace file manager: adds a \"Files\" tab to the conversation area to browse the current session workspace directory tree and manage it in place (upload, download, mkdir, rename, delete, search), with files mentionable into the composer for the agent to process. | `dsh plugin add @weibaohui/dsh-file-share` |
 | [dsh-dashboard](https://github.com/weibaohui/dsh-dashboard) | 3 | Usage dashboard: offline-scans session logs to chart daily/weekly/monthly tokens, estimated costs, model/tool/skill/command leaderboards, output speed, working hours and quality metrics; gridstack+ECharts cards are drag-and-drop composable, with custom formulas and AI arrangement (prompt round-trip import). | `dsh plugin add @weibaohui/dsh-dashboard` |
+| [dsh-favorites](https://github.com/weibaohui/dsh-favorites) | 2 | Session bookmarks with folders, notes, session resumption and fork relationships. | `dsh plugin --profile web add @weibaohui/dsh-favorites` |
+| [dsh-model-priority](https://github.com/mengge237/dsh-model-priority) | 1 | Adjust model list priority and ordering. | `dsh plugin --profile web add github:mengge237/dsh-model-priority` |
+| [dsh-atlas](https://github.com/jameswatt139240-crypto/dsh-ATLAS) |  | Composer mentions for file ranges, skills, plugins and repositories with token estimates. | `dsh plugin --profile web add github:jameswatt139240-crypto/dsh-ATLAS` |
+| [artifact-space](https://github.com/majestyjun/artifact-space) |  | Centralized browsing and management of agent artifacts. | `dsh plugin add @xxjxx/artifact-space` |
+| [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) |  | Automatic CBM refresh tool. |  |
+| [gis-workbench](https://github.com/yinchuanqi/gis-workbench) | 3 | GIS workbench based on MapLibre GL JS. | `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14` |
+| [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) | 2 | DSH session deletion management. Session deletion can be permanent; back up first. |  |
 
 </details>
 
 <details>
-<summary>🧩 Skills · 18</summary>
+<summary>🧩 Skills · 22</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -163,11 +170,15 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [forkprobe](https://github.com/Jayden-X-L/forkprobe) | 75 | Compare multiple skills on the same task and pick the winner. | `dsh plugin add github:Jayden-X-L/forkprobe` |
 | [dsh-amphoreus](https://github.com/xi-kari/dsh-amphoreus) | 6 | Turns the 13 δ-me13 character skill cards into seat workspaces: per-seat theme and wallpaper, first-turn skill-card injection, chat emotes, per-seat memory and presets, Alt+number seat switching, and a dispatch/handover overview canvas; skill suites load from a local directory. | `dsh plugin add dsh-amphoreus` |
 | [skills-management](https://github.com/weibaohui/skills-management) | 46 | Skill marketplace and manager: manage skills from all local coding agents (10+ executors, incl. Claude Code and Codex) in one page and import them into the DSH skill library; built-in market of 6600+ skills, per-skill token-overhead stats, and model visibility control. | `dsh plugin add @weibaohui/skills-management` |
+| [omni-learning-anything](https://github.com/ShawnRen57/omni-learning-anything) | 3 | Agent Skill for personalized learning plans and illustrated daily lessons via DSH's native skill directory. |  |
+| [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) | 1 | DSH skill management tools. | `dsh plugin add dsh-skills-tools` |
+| [dsh-skill-starter](https://github.com/ymck-x/dsh-skill-starter) | 2 | Starter skills and Chinese-language engineering workflow skill management. | `dsh plugin --profile desktop add dsh-skill-starter` |
+| [dsh-mole (Mole)](https://github.com/tw93/Mole) | 77344 | Official DSH skill for Mole disk usage, cleanup previews and system health (stars belong to the whole Mole repository). Disk cleanup can delete files; review previews before approving. |  |
 
 </details>
 
 <details>
-<summary>🔌 MCP · 8</summary>
+<summary>🔌 MCP · 11</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -179,11 +190,14 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [shadow-vision](https://github.com/WardLu/shadow-vision) | 1 | Open-source MCP vision server giving text-only LLMs image understanding/OCR/UI inspection |  |
 | [mcp-bridge](https://github.com/WongJingGitt/mcp-bridge) | 46 | MCP browser bridge enabling web AI to call MCP tools |  |
 | [dsh-acp-for-bitfun](https://github.com/bobleer/dsh-acp-for-bitfun) | 10 | ACP bridge between BitFun and DSH. | `dsh plugin add dsh-acp-for-bitfun` |
+| [dsh-mcp-skills-board](https://github.com/JasperPengC/dsh-mcp-skills-board) | 3 | Management board for DSH MCP servers and skills. | `dsh plugin --profile desktop add dsh-mcp-skills-board` |
+| [callai-seo-mcp](https://github.com/hanshengcc/callai-seo-mcp) | 1 | MCP tools for search engine optimization. | `dsh plugin --profile web add @callaiapi/seo` |
+| [dsh-mcp-station](https://github.com/WilShi/dsh-mcp-station) |  | Aggregated MCP marketplace and management entry. Review third-party plugin sources before installation. |  |
 
 </details>
 
 <details>
-<summary>🎨 UI / Skins / Themes · 47</summary>
+<summary>🎨 UI / Skins / Themes · 67</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -234,11 +248,31 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [dsh-worktree](https://github.com/alpacachen/dsh-worktree) | 2 | Minimal Git worktree manager: one button and one dialog create a task-branch worktree and open it directly as a DSH workspace. |  |
 | [dsh-settings-ui](https://github.com/weibaohui/dsh-settings-ui) | 6 | Settings-window customisation: resize the native settings window (fullscreen / presets / custom size) and set its background opacity and background (theme / colour / image), adjustable on the fly from a floating ball. | `dsh plugin add @weibaohui/dsh-settings-ui` |
 | [dsh-park-notes](https://github.com/kevin-zx/dsh-park-notes) |  | Jot down topics to come back to while waiting for the model: a persistent "talk later" note strip above the composer, zero interruption, saved with the session and insertable into the draft with one click. | `dsh plugin --profile web add github:kevin-zx/dsh-park-notes` |
+| [dsh-tool-indent](https://github.com/Asheep233/dsh-tool-indent) | 1 | Indent tool calls and customize summary dimming and line spacing. | `dsh plugin --profile web add github:Asheep233/dsh-tool-indent` |
+| [dsh-aide](https://github.com/PrismScopes/dsh-aide) | 2 | Integrated AI and IDE workbench for DSH. | `dsh plugin --profile web add dsh-aide` |
+| [dsh-boot-sequence-NICE](https://github.com/gxz19940730-blip/dsh-boot-sequence-NICE) | 1 | Configurable DSH boot sequence using user-provided video and images. | `dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE` |
+| [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) | 1 | Composer auto-pairing, wrap-selection, and word/file completion. |  |
+| [dsh-sidebar-tidy](https://github.com/weibaohui/dsh-sidebar-tidy) | 1 | Sidebar organization and decluttering. | `dsh plugin --profile web add @weibaohui/dsh-sidebar-tidy` |
+| [dsh-usage-chart](https://github.com/Max-Samson/dsh-usage-chart) | 9 | Charts for model usage and consumption. | `dsh plugin --profile web add dsh-usage-chart` |
+| [dsh-sidebar-density](https://github.com/LUgABeEEE/dsh-sidebar-density) | 1 | Adjust DSH sidebar density and layout. |  |
+| [dsh-model-tidy](https://github.com/star-Cosmo/dsh-model-tidy) | 7 | Hide, rename and reorder models and providers. |  |
+| [dsh-theme-un](https://github.com/muzapar00/united_nation_skin_deepseek_harness) | 1 | United Nations-inspired skin with a language picker. | `dsh plugin --profile web add github:muzapar00/united_nation_skin_deepseek_harness` |
+| [dsh-quote-context](https://github.com/Yhx888/dsh-quote-context) |  | Quote selected conversation text, annotate it and jump back to the source. | `dsh plugin --profile web add github:Yhx888/dsh-quote-context` |
+| [dsh-mindmap-live](https://github.com/SSShooter/dsh-mindmap-live) | 4 | Live mind maps in conversations. |  |
+| [DeepSeek-Usage](https://github.com/sdiwenchen-lang/DeepSeek-Usage) | 3 | Official-account balances and billing alongside local session token analytics. Uses signed-in account session and usage data. |  |
+| [dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) | 4 | Whale Trail: local achievements, marine collectibles and a pixel aquarium. |  |
+| [dsh-quote-reply](https://github.com/gf691271/dsh-quote-reply) | 1 | Quote replies to conversation messages. | `dsh plugin add dsh-quote-reply` |
+| [dsh-artifacts](https://github.com/modusensus/dsh-artifacts) |  | Artifact display panel. |  |
+| [dsh-prompt-optimizer](https://github.com/ViewWay/dsh-prompt-optimizer) | 3 | Multi-round prompt rewriting with role/skill awareness and previews. | `dsh plugin --profile web add @yimiliya/dsh-prompt-optimizer-bundle` |
+| [dsh-zhuoer-theme](https://github.com/zuoyunlai/dsh-zhuoer-theme) | 15 | Theme presets and custom editor with AI-generated color schemes. |  |
+| [dsh-fluent-korean](https://github.com/mubaid/dsh-fluent-korean) |  | Switchable Korean output style. |  |
+| [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) | 1 | Prompt template library with categories, favorites, search and variable filling. | `dsh plugin --profile web add dsh-prompt-hub` |
+| [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) | 9 | Research conversation graph with branching, merging and knowledge cards. | `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5` |
 
 </details>
 
 <details>
-<summary>🖥️ Desktop / TUI / Mobile · 21</summary>
+<summary>🖥️ Desktop / TUI / Mobile · 24</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -263,11 +297,14 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [dsh-mobile](https://github.com/lehhair/dsh-mobile) | 26 | Mobile client (⚠️ dsh-external, public availability unverified) |  |
 | [deepseek-harness-tui](https://github.com/openma-ai/deepseek-harness-tui) | 87 | A Rust/ratatui terminal client that speaks the DSH SDK JSON-RPC protocol directly and runs standalone or as a profile bundle. | `dsh plugin add github:openma-ai/deepseek-harness-tui` |
 | [dsh-ssh-tui](https://github.com/cyjyyd/dsh-ssh-tui) | 3 | DSH terminal over jump hosts and high-latency SSH: plain ANSI with incremental repaint; the session survives an SSH disconnect and `--resume` reattaches. |  |
+| [dsh-adapt-packs](https://github.com/LUgABeEEE/dsh-adapt-packs) | 2 | Mobile adaptation packs and compatibility list. | `dsh plugin add dsh-adapt-packs` |
+| [Rowel](https://github.com/0x5446/rowel) | 6 | Native iPhone client for DSH. Remote client: review device pairing and authorization. |  |
+| [DSH-Mobile-Agent-Remote](https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote) | 1 | Mobile remote access to DSH agents. Review authentication before enabling remote task and approval access. |  |
 
 </details>
 
 <details>
-<summary>🤖 Agent Orchestration · 15</summary>
+<summary>🤖 Agent Orchestration · 22</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -286,11 +323,18 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [dsh-product-subagent-console](https://github.com/Jokasa7/dsh-product-subagent-console) | 2 | Conversation-level multi-agent workbench: edit the task plan, watch the real sub-session tree, compare the plan against actual runs, and generate an evidence-based recovery preview. |  |
 | [dsh-smart-title](https://github.com/weibaohui/dsh-smart-title) | 10 | Smart session titles for DSH: after each conversation turn an independent auxiliary LLM call summarizes the full user+assistant transcript into a title that follows the session's real topic instead of echoing the first message; the first message is titled instantly, failed built-in titles auto-retry on later turns, manual renames are never overwritten, and subagent/fork sessions are skipped. | `dsh plugin add @weibaohui/dsh-smart-title` |
 | [experts-management](https://github.com/weibaohui/experts-management) | 4 | Expert manager: manage ntd-format experts and expert teams (plugin.json + Agent MD + skill sets), browse and install from a built-in market of 50+ experts, and run tasks in an expert persona via `/expert-<name>` without consuming model directory tokens. | `dsh plugin add @weibaohui/experts-management` |
+| [dsh-agent-mailbox](https://github.com/polaris-smart/dsh-agent-mailbox) | 1 | Project-scoped cross-agent mailbox and task board bridging agent-mailbox. |  |
+| [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) | 126 | Persistent agent teams with cross-session identities, memory, skills, channels and task threads. | `dsh plugin --profile web add @contexera/dsh-agent-team@0.2.9` |
+| [dsh-orquestrator](https://github.com/frederico-kluser/dsh-orquestrator) | 1 | Configure subagent models, reasoning-effort ceilings and output-token caps. | `dsh plugin --profile web add github:frederico-kluser/dsh-orquestrator` |
+| [dsh-subagent-watchdog](https://github.com/Lequait/dsh-subagent-watchdog) |  | Notify the parent agent when a subagent exits after an upstream failure. |  |
+| [LMTAgent](https://github.com/ECCVIK/LMTAgent) | 2 | Multi-agent orchestration and collaboration. | `dsh plugin add github:ECCVIK/LMTAgent` |
+| [dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) | 4 | Dispatch tasks to independent background subagents and return their reports to the main session. |  |
+| [dsh-science-plugin](https://github.com/SPYfighting/dsh-science-plugin) |  | Research workbench for DSH. | `dsh plugin --profile web add dsh-science-plugin@latest` |
 
 </details>
 
 <details>
-<summary>🧠 Context / Memory · 32</summary>
+<summary>🧠 Context / Memory · 47</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -326,11 +370,26 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [hermes-loop](https://github.com/weibaohui/hermes-loop) | 16 | Automatic retrospective: when a conversation wraps up, valuable lessons are distilled into reusable skills in the skill library, with an approval mode and library governance (archive/restore, never hard delete). | `dsh plugin add @weibaohui/hermes-loop` |
 | [dsh-session-manager](https://github.com/SunshineR04/dsh-session-manager) | 2 | Archived-session management: list, restore or permanently delete archived sessions from the settings page (physical delete, no backup layer), with a red delete item in the session menu; an already-open session can be deleted immediately (tombstoned, cleaned up after restart). | `dsh plugin add github:SunshineR04/dsh-session-manager` |
 | [context-razor](https://github.com/weibaohui/context-razor) | 3 | Context trimmer: lists the current session's context entries with role, preview and ≈token estimate (cl100k), highlights over-threshold items, and removes selected entries exactly without LLM summarization. | `dsh plugin add @weibaohui/context-razor` |
+| [dsh-tool-user-memory](https://github.com/IAMLieutenant/dsh-tool-user-memory) | 4 | Local Markdown user and project memory with history, archiving and migration rollback. |  |
+| [dsh-ctx-budget](https://github.com/LUgABeEEE/dsh-ctx-budget) | 1 | Context budget auditing and compaction assistance. |  |
+| [dsh-context-rescue](https://github.com/Lequait/dsh-context-rescue) | 1 | Context overflow recovery and model-free compaction. |  |
+| [dsh-study-mode](https://github.com/waspqj/dsh-study-mode) | 1 | Study mode with an agent preset and knowledge-base sidebar. | `dsh plugin --profile web add dsh-study-mode` |
+| [solopup-memory](https://github.com/OakcoderX/solopup-memory) | 2 | Long-term memory tooling for DSH. | `dsh plugin --profile desktop add solopup-memory` |
+| [ai-context-doctor](https://github.com/WJDdidi-1/ai-context-doctor) | 1 | Finds files that may be sensitive or unnecessary for AI coding-agent context. |  |
+| [task-passport](https://github.com/dongsheng123132/task-passport) | 10 | Task context and handoff information management. | `dsh plugin --profile web add task-passport@0.3.2` |
+| [dsh-docsmint](https://github.com/HiAi-gg/dsh-docsmint) | 1 | Document and knowledge workspace. | `dsh plugin --profile web add @hiai-gg/dsh-docsmint` |
+| [dsh-sidecar](https://github.com/jam2h/dsh-sidecar) | 2 | Side chats grounded in a compressed main-thread catalog. | `dsh plugin --profile desktop add @jam2h/dsh-sidecar` |
+| [dsh-evolution](https://github.com/veritaswiki/dsh-evolution) | 1 | Post-turn skill review, approval gates and version rollback. | `dsh plugin --profile web add github:veritaswiki/dsh-evolution` |
+| [dsh-auto-context](https://github.com/ASD-2233996/dsh-auto-context) |  | Automatic AI context management. | `dsh plugin --profile web add @asd2233996/dsh-auto-context` |
+| [dsh-memory-domains](https://github.com/lmx494/dsh-memory-domains) | 1 | Domain-scoped AI-drafted, human-approved memory cards with sources and review history. | `dsh plugin --profile desktop add dsh-memory-domains` |
+| [dsh-session-continuity](https://github.com/ymck-x/dsh-session-continuity) | 4 | Injects a compact continuity pointer from the previous session into a new one. |  |
+| [dsh-sieve](https://github.com/Sev7eEn7/dsh-sieve) | 114 | Filters tool output, trims stale context and progressively discloses skills. | `dsh plugin --profile web add dsh-sieve@0.4.1` |
+| [qing-self](https://github.com/malabananclauss-rgb/qing-self) |  | Cross-model continuity through layered memory, decision cards and handoff bundles. |  |
 
 </details>
 
 <details>
-<summary>👁️ Multimodal / Vision · 18</summary>
+<summary>👁️ Multimodal / Vision · 20</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -352,11 +411,13 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [dsh-plugin-aigc-canvas](https://github.com/HuanLinOTO/dsh-plugin-aigc-canvas) | 19 | Provider-agnostic AIGC HTTP bridge plus freeform canvas and ffmpeg post-processing | `dsh plugin add @huanlin/dsh-plugin-aigc-canvas` |
 | [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 1317 | Free vision for text-only agents: built-in keyless vision chain plus pixel tools (Q&A, grounding, crop, pixel diff, colors, OCR, SVG trace, cutout, screenshots); paste an image to use it. | `dsh plugin add dsh-vision-router` |
 | [dsh-labnana](https://github.com/exoticknight/dsh-labnana) | 2 | Labnana image generation plugin: text-to-image / image-to-image / precise editing for NanoBanana Pro, GPT-Image-2, Wan2.7 and Seedream, with in-chat image cards and credit estimate. | `dsh plugin add github:exoticknight/dsh-labnana` |
+| [dsh-agnes-image](https://github.com/SZTMBABY/dsh-agnes-image) | 9 | Image and video generation plugin. |  |
+| [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) | 11 | Video generation and processing plugin. | `dsh plugin --profile web add dsh-lovideo` |
 
 </details>
 
 <details>
-<summary>🔁 Workflow / Automation · 27</summary>
+<summary>🔁 Workflow / Automation · 36</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -387,11 +448,20 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) | 256 | Second-model review on the approval chain: an independent model reviews each pending action before you approve it. | `dsh plugin add dsh-auto-review` |
 | [dsh-continue](https://github.com/weibaohui/dsh-continue) | 8 | Auto-continue: after an interrupted agent session it picks up again, routing by failure type (rate limit / quota / auth / context overflow / orphaned crash) to backoff retry, a model switch, context compaction before continuing, or a stop-loss notice; the rules are editable in the UI. | `dsh plugin add @weibaohui/dsh-continue` |
 | [dsh-tasks](https://github.com/weibaohui/dsh-tasks) | 11 | Scheduled tasks: run a prompt on cron schedules, each run opens a new agent session to do the work, with workspace binding, manual run, session auto-naming, and a fullscreen task management page. | `dsh plugin add @weibaohui/dsh-tasks` |
+| [dsh-thinktank](https://github.com/weibaohui/dsh-thinktank) | 3 | Think tank: analyzes a question with multiple mental models and synthesizes consensus, disagreements, blind spots and actions. | `dsh plugin add @weibaohui/dsh-thinktank` |
+| [dsh-advisor](https://github.com/wweir/dsh-advisor) | 1 | Second-opinion review via a restricted read-only child session with severity-ranked advice. |  |
+| [dsh-global-todo](https://github.com/LUgABeEEE/dsh-global-todo) | 12 | Global to-do list across sessions. | `dsh plugin add dsh-global-todo` |
+| [dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) | 575 | Compare two to four answers, files or pages with synchronized context and recorded selection reasons. | `dsh plugin --profile web add dsh-agent-compare` |
+| [dsh-execution-bus](https://github.com/f-e-n-g-0531/dsh-execution-bus) | 1 | Xiao He: dependency scheduling, checkpoints and recovery records for multi-step tool tasks. |  |
+| [dsh-plugin-routerai](https://github.com/router-ai/dsh-plugin-routerai) | 1 | RouterAI model provider. | `dsh plugin --profile desktop add @router-ai/dsh-plugin-routerai` |
+| [dsh-science-review](https://github.com/SPYfighting/dsh-science-review) |  | Independent review of research responses. | `dsh plugin --profile web add dsh-science-review@latest` |
+| [dsh-expert-panel](https://github.com/veritaswiki/dsh-expert-panel) |  | Multi-expert agent analysis panel. | `dsh plugin --profile web add dsh-expert-panel` |
+| [dsh-ai-review](https://github.com/lmx494/dsh-ai-review) |  | Independent model-family review of code, documents and plans with structured evidence. | `dsh plugin --profile web add dsh-ai-review` |
 
 </details>
 
 <details>
-<summary>📡 Notifications / Channels · 20</summary>
+<summary>📡 Notifications / Channels · 24</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -415,11 +485,15 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [dsh-share](https://github.com/hellodigua/dsh-share) | 44 | Share your conversations with one click. | `dsh plugin add @dsh-external/dsh-share` |
 | [dsh-conversation-share](https://github.com/bill9109/dsh-conversation-share) | 3 | Share any excerpt of a conversation. | `dsh plugin add @bill9109/dsh-conversation-share` |
 | [dsh-remote-dsh](https://github.com/hutao562/dsh-remote-dsh) | 2 | Adds a row at the top of the sidebar that switches the whole Web GUI to another DSH host reached over a loopback port, with that host's session state on the row (running, unread activity, or waiting for your answer). |  |
+| [dsh-my-phone](https://github.com/ssy-in/dsh-my-phone) |  | Remote interaction with DSH sessions from a phone. Review authentication and network exposure before remote access. |  |
+| [dsh-mishu](https://github.com/AIcivilization/dsh-mishu) | 2 | Secretary for GitHub notification triage and dated reminders. Review credentials and issue-closing permissions for automated GitHub handling. |  |
+| [dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary) | 182 | Monitoring and notifications for DSH. | `dsh plugin --profile web add dsh-deepcanary@0.2.0-rc.3` |
+| [dsh-phone](https://github.com/opentandem/dsh-phone) | 1 | Send DSH tasks from a phone. Remote connection and background runner involve permissions. |  |
 
 </details>
 
 <details>
-<summary>🌐 Browser / Search · 15</summary>
+<summary>🌐 Browser / Search · 21</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -438,11 +512,17 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [dsh-web-search-pro](https://github.com/anweat/dsh-web-search-pro) | 92 | Persistent enhanced web search: multi-engine routing (DeepSeek/Exa/DDG/Bing/Jina + GitHub/Bilibili/YouTube/V2EX/Xiaohongshu/Twitter/Reddit/RSS), SQLite+LRU cache, userscript-style extraction, Playwright rendering. | `dsh plugin add dsh-web-search-pro` |
 | [modsearch](https://github.com/liustack/modsearch) | 1078 | Web search bridge for text-only agents: ask the web or X, get structured JSON evidence (search, fetch, citations). | `dsh plugin add @liustack/modsearch` |
 | [argo](https://github.com/taxueseek/argo) | 291 | Search built for agents: multilingual coverage across web, academic, code, shopping, finance, news, and encyclopedias. | `dsh plugin add github:taxueseek/argo` |
+| [dsh-web-search-anysearch](https://github.com/sheen945/dsh-web-search-anysearch) |  | AnySearch web search provider and settings switch. |  |
+| [dsh-bug-gps](https://github.com/lijiaqi-AI-Product-Manager/dsh-bug-gps) | 1 | Record browser bugs, capture expectations and verify fixes. | `dsh plugin --profile web add dsh-bug-gps@1.0.0` |
+| [better-ego-browser](https://github.com/cyrus-xc/better-ego-browser) | 3 | Ego Lite browser integration for DSH. Browser control may access signed-in pages; review permissions. |  |
+| [dsh-qwen-websearch](https://github.com/Archerkattri/dsh-qwen-websearch) |  | Qwen web search integration. |  |
+| [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 311 | Google Trends queries for agents. | `dsh plugin --profile web add google-trends-for-agent` |
+| [deepseek-harness-connector](https://github.com/CorsenAI/deepseek-harness-connector) |  | Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs. |  |
 
 </details>
 
 <details>
-<summary>🏗️ Infra / Plugin Mgmt · 42</summary>
+<summary>🏗️ Infra / Plugin Mgmt · 59</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -488,11 +568,28 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) | 144 | Declarative permission rules for DSH tool calls: state what is always allowed, always denied, or must always be asked, in one rule file. | `dsh plugin add dsh-permission-rules` |
 | [user-management](https://github.com/weibaohui/user-management) | 1 | Login gate for the dsh web UI: unauthenticated visitors get a login/register page and the first registrant becomes admin; includes user and role management plus login and access audit logs. | `dsh plugin add @weibaohui/user-management` |
 | [dsh-privacy-guard](https://github.com/amwangfan/dsh-privacy-guard) |  | Privacy protection: credential masking and streaming restore at the local gateway, an exemption allowlist, encryption-key management, a credential-protected model entry, plus a built-in Qwen2.5-0.5B local model probe, a leak-detection sandbox and deployment controls. | `dsh plugin add github:amwangfan/dsh-privacy-guard` |
+| [dsh-maze](https://github.com/lamost423/dsh-maze) | 99 | Execution maze with agent timelines, tool and token data, deterministic analysis and session comparisons. | `dsh plugin --profile web add dsh-maze` |
+| [dsh-version-guard](https://github.com/skyjjgw/dsh-version-guard) | 2 | Plugin version and profile snapshots with a recovery page for rollback after startup failures. | `dsh plugin --profile web add github:skyjjgw/dsh-version-guard` |
+| [dsh-remote-bridge](https://github.com/westanke/dsh-remote-bridge) | 6 | Remote connection bridge and deployment tooling for DSH. Remote file/device access and authentication require deployment review. |  |
+| [dsh-plugin-example](https://github.com/WJDdidi-1/dsh-plugin-example) |  | Example project for DSH plugin development. | `dsh plugin add dsh-plugin-example` |
+| [dsh-plugin-toolkit](https://github.com/WJDdidi-1/dsh-plugin-toolkit) | 6 | Toolkit for DSH plugin development. | `dsh plugin add dsh-plugin-toolkit` |
+| [dsh-plugin-upgrader](https://github.com/zuwenyin/dsh-plugin-upgrader) | 3 | Plugin upgrade management. Back up and review changes before upgrades. |  |
+| [dsh-server-resources](https://github.com/brungcm/dsh-server-resources) |  | Read-only CPU, memory, disk and process resource panel. |  |
+| [dsh-code-report](https://github.com/f-e-n-g-0531/dsh-code-report) |  | Generate multi-repository Git/SVN release reports. | `dsh plugin --profile desktop add @feng0531/dsh-code-report@1.10.3` |
+| [dsh-ruleset](https://github.com/cengcengcai-creator/dsh-ruleset) |  | Verify agent compliance with AGENTS.md-style project rules. | `dsh plugin --profile web add dsh-ruleset` |
+| [dsh-restart-wake](https://github.com/zgq0106/dsh-restart-wake) |  | DSH restart wake-up and core failure recovery. Save work before restart operations. |  |
+| [dsh-service-check](https://github.com/cndoin/dsh-service-check) |  | Check DSH host-service injection and method calls, scaffold plugins and audit repository links. |  |
+| [dsh-plugin-index](https://github.com/ymck-x/dsh-plugin-index) | 4 | DSH plugin index and installation interface. |  |
+| [dsh-workspace](https://github.com/gabrielbav/dsh-workspace) |  | DSH plugin collection covering session deletion, MCP connectors, plugin scanning, code sandboxing and AWS MCP. Review each component's installation and security boundaries individually. |  |
+| [undohaven](https://github.com/Antipas/undohaven) |  | Encrypted snapshots and restoration of the DSH home directory. Review keys and recovery procedures before backup/restore. |  |
+| [dsh-oauth](https://github.com/DSHJJJ/dsh-oauth) |  | Third-party OAuth/OIDC login and account allowlists for DSH Web. Authentication requires independent security review before production deployment. |  |
+| [beforewrite](https://github.com/caishengshuo/beforewrite) | 1 | Save file versions before writes, with diffs and rollback. |  |
+| [dsh-plugins-hub](https://github.com/maryasov/dsh-plugins-hub) |  | Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources. |  |
 
 </details>
 
 <details>
-<summary>🎮 Fun / Other · 36</summary>
+<summary>🎮 Fun / Other · 40</summary>
 
 | Plugin | ⭐ | Description | Install |
 |---|---|---|---|
@@ -532,6 +629,10 @@ Expand any category to browse all plugins inline — no need to leave this page.
 | [dsh-matrix](https://github.com/weibaohui/dsh-matrix) |  | Matrix digital rain: drapes the chat window in the classic green character rain — cascading columns with incandescent white heads and green tails, streaming the tokens the agent is generating into the rain in real time; opacity, speed, density, font size and colors are all adjustable, and rain intensity follows agent activity. | `dsh plugin add @weibaohui/dsh-matrix` |
 | [dsh-kite](https://github.com/weibaohui/dsh-kite) |  | Kite-flying engine: while the agent codes, an animated kite drifts and sways in the wind on screen, tethered to the bottom edge of the window — the busier the agent, the denser the events and the higher it flies; ships a Weifang-style framework card deck (sand-swallow, goldfish, butterfly, bagua, dragon-head and more, hard-wing / soft-wing / flat / dimensional frames), with shape x pattern x colors all swappable data configs, and supports pasting user images onto the kite face with real-time affine transforms as the kite banks. | `dsh plugin add @weibaohui/dsh-kite` |
 | [dsh-whale-musume](https://github.com/Sutera-Diffusus/dsh-whale-musume) | 234 | Genki whale-girl desktop pet: head-pat bonding, work-posture linkage, 90+ illustrations, 39 achievements and its own settings panel; desktop (DSH 0.2.0-rc.2) and legacy Web builds. | `dsh plugin add github:Sutera-Diffusus/dsh-whale-musume` |
+| [dsh-ambient](https://github.com/weibaohui/dsh-ambient) |  | Ambient white-noise player with multiple soundscapes, playback modes and a sleep timer. | `dsh plugin --profile web add @weibaohui/dsh-ambient` |
+| [蓝毛小女仆 (cute-fat-fish-pet)](https://github.com/12we21/cute-fat-fish-pet) | 43 | Animated blue-haired desktop pet with chat and optional screen interaction. Optional screen interaction has privacy implications; review permissions. |  |
+| [ui-muyu](https://github.com/TongY1n/ui-muyu) | 2 | Draggable interactive cyber wooden fish with a merit counter. | `dsh plugin --profile web add github:TongY1n/ui-muyu` |
+| [dsh-game-market](https://github.com/heswy/dsh-game-market) | 1 | Game marketplace and entertainment extension for DSH. | `dsh plugin add dsh-game-market` |
 
 </details>
 
@@ -555,6 +656,8 @@ Expand any category to browse all plugins inline — no need to leave this page.
 
 <!-- categories:end -->
 
+[Community backlog review and contribution credits (2026-12-06)](docs/maintenance/backlog-2026-12-06.md). Listing and documented installation do not imply runtime testing or security certification.
+
 [Archived and replaced projects / link cleanup history](ARCHIVED.md). Archived entries are retained for reference and are not recommended for installation.
 
 ## 📦 Install a Plugin
@@ -567,7 +670,7 @@ dsh plugin --profile <name> add <pkg>
 dsh plugin add dsh-cc-tui
 ```
 
-Each enriched entry above shows its install command, e.g. `` `dsh plugin add <npm-package>` ``.
+Entries with a verified documented command show it, e.g. `` `dsh plugin add <npm-package>` ``.
 
 ## 🛠️ For plugin developers
 
