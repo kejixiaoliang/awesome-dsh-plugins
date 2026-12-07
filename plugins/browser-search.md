@@ -24,6 +24,7 @@
 - [modsearch](https://github.com/liustack/modsearch) — CLI 搜索工具：把搜索查询转结构化 web 证据 JSON ⭐1078 · `dsh plugin add @liustack/modsearch`
 - [argo](https://github.com/taxueseek/argo) — 为 agent 打造的多语言搜索工具（中文/英文/学术/代码/购物/金融/新闻/百科） ⭐291 · `dsh plugin add github:taxueseek/argo`
 
+- [dsh-session-search](https://github.com/lmx494/dsh-session-search) — DeepSeek Harness 跨会话正文搜索：对所有会话日志做字面子串匹配（含中文单字），命中以会话标题+角色+上下文片段呈现，一点击即跳转并高亮定位。 ⭐1 · `dsh plugin add @lmxzsa/dsh-session-search`
 <!-- nav:start -->
 ---
 ← [上一类: 📡 通知 / 渠道 / 远程](notifications-channels.md) · [返回目录](../README.md) · [下一类: 🏗️ 基础设施 / 插件管理 / 开发工具](infrastructure-dev.md) →
