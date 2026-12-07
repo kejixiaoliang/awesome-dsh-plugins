@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import lib from './catalog-lib.cjs'
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url))
 const PLUGINS_DIR = join(ROOT, 'plugins')
@@ -56,18 +57,10 @@ for (const f of CATEGORY_FILES) {
   const out = lines.map((line) => {
     const m = line.match(/^(-\s*\[[^\]]+\]\(https:\/\/github\.com\/([^/]+\/[^)/?#]+)\)\s*—\s*)(.*)$/)
     if (!m) return line
-    const linkPart = m[1]
     const full = m[2].toLowerCase()
-    const rest = m[3]
     if (!starMap.has(full)) return line
-    const newStar = starMap.get(full)
-    const existingInstall = rest.match(/`dsh plugin add ([^`]+)`/)?.[1] ?? null
-    let clean = rest.replace(/\s*⭐\s*\d+/g, '').replace(/\s*·\s*`dsh plugin add [^`]+`/g, '').trimEnd()
-    let tail = ''
-    if (newStar > 0) tail += ` ⭐${newStar}`
-    if (existingInstall) tail += ` · \`dsh plugin add ${existingInstall}\``
     mdUpdated++
-    return `${linkPart}${clean}${tail}`
+    return lib.updateEntryStars(line, starMap.get(full))
   })
   writeFileSync(path, out.join('\n'))
 }

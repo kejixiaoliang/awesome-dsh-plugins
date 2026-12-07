@@ -11,6 +11,12 @@
 - [mcp-bridge](https://github.com/WongJingGitt/mcp-bridge) — MCP 浏览器桥接，让网页端 AI 调用 MCP 工具 ⭐46
 - [dsh-acp-for-bitfun](https://github.com/bobleer/dsh-acp-for-bitfun) — BitFun 与 DSH 的 ACP 交互对接 ⭐10 · `dsh plugin add dsh-acp-for-bitfun`
 
+## 社区投稿 / Community additions (2026-12)
+
+- [dsh-mcp-skills-board](https://github.com/JasperPengC/dsh-mcp-skills-board) — 集中管理 DSH 的 MCP 与技能。 ⭐3 · `dsh plugin --profile desktop add dsh-mcp-skills-board`
+- [callai-seo-mcp](https://github.com/hanshengcc/callai-seo-mcp) — SEO 相关 MCP 工具。 ⭐1 · `dsh plugin --profile web add @callaiapi/seo`
+- [dsh-mcp-station](https://github.com/WilShi/dsh-mcp-station) — 聚合 MCP 市场与管理入口。 第三方插件安装前请审查来源。
+
 <!-- nav:start -->
 ---
 ← [上一类: 🧩 技能类 Skills](skills.md) · [返回目录](../README.md) · [下一类: 🎨 Web UI / 皮肤 / 主题](ui-themes.md) →
