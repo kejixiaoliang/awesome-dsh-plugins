@@ -37,7 +37,7 @@
 - [dsh-thinktank](https://github.com/weibaohui/dsh-thinktank) — 智囊团：多种经典思维模型并行分析问题，综合形成共识、分歧、盲区和行动清单。 ⭐3 · `dsh plugin add @weibaohui/dsh-thinktank`
 - [dsh-advisor](https://github.com/wweir/dsh-advisor) — 以受限的只读子会话复核执行结果并给出分级建议。 ⭐1
 - [dsh-global-todo](https://github.com/LUgABeEEE/dsh-global-todo) — 跨会话全局待办清单。 ⭐12 · `dsh plugin add dsh-global-todo`
-- [dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) — 同步上下文对比 2–4 版回答、文件或网页，记录选择理由。 ⭐576 · `dsh plugin --profile web add dsh-agent-compare`
+- [dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) — 同步上下文对比 2–4 版回答、文件或网页，记录选择理由。 ⭐578 · `dsh plugin --profile web add dsh-agent-compare`
 - [dsh-execution-bus](https://github.com/f-e-n-g-0531/dsh-execution-bus) — 萧何：声明式多步骤工具任务依赖调度、检查点与恢复记录。 ⭐1
 - [dsh-plugin-routerai](https://github.com/router-ai/dsh-plugin-routerai) — RouterAI 模型提供方。 ⭐1 · `dsh plugin --profile desktop add @router-ai/dsh-plugin-routerai`
 - [dsh-science-review](https://github.com/SPYfighting/dsh-science-review) — 独立科研回答审查。 · `dsh plugin --profile web add dsh-science-review@latest`
