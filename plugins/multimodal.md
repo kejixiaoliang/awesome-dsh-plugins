@@ -7,7 +7,7 @@
 - [agent-vision-toolkit](https://github.com/Anionex/agent-vision-toolkit) — 同上，agent 通用视觉工具箱与技能（多图理解/GUI 自动化） ⭐1267
 - [dsh-vision](https://github.com/william-jin-cmu/dsh-vision) — view_image 工具桥接任意 OpenAI 兼容 VLM（默认智谱免费档） ⭐31
 - [dsh-vision-LMstudio](https://github.com/TiankunDai/dsh-vision-LMstudio) — 通过 LM Studio 调用本地视觉模型 ⭐1
-- [dsh-vision-proxy](https://github.com/Flyvhidbwo/dsh-vision-proxy) — DeepSeek 大脑 + 自动识图（图片经 Qwen VLM 转文字后作答） ⭐17 · `dsh plugin add dsh-vision-proxy`
+- [dsh-vision-proxy](https://github.com/Flyvhidbwo/dsh-vision-proxy) — DeepSeek 大脑 + 自动识图（图片经 Qwen VLM 转文字后作答） ⭐16 · `dsh plugin add dsh-vision-proxy`
 - [dsh-plugin-deepeye](https://github.com/Favio8/dsh-plugin-deepeye) — DeepEye 视觉插件：图片描述/OCR/VQA/UI 布局/剪贴板分析 ⭐3 · `dsh plugin add dsh-plugin-deepeye`
 - [deepseek-omnimodal](https://github.com/good-boy4069/Deepseek-omnimodal) — 开源多模态 MCP 插件：经 Qwen/DashScope 识别/生成图像、视频、音频（兼容 Codex/Claude Code/DSH） ⭐4
 - [sidesight](https://github.com/ZhuXinAI/sidesight) — CLI 优先的视觉 sidecar：分析截图/图表/UI diff/视频（OpenAI 兼容多模态模型） ⭐2 · `dsh plugin add sidesight`
