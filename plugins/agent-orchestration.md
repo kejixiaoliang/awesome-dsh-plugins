@@ -23,7 +23,7 @@
 ## 社区投稿 / Community additions (2026-12)
 
 - [dsh-agent-mailbox](https://github.com/polaris-smart/dsh-agent-mailbox) — 项目范围内的跨 Agent 信箱与任务板，桥接 agent-mailbox。 ⭐1
-- [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) — 持久 Agent 团队：跨会话保留成员身份、记忆和技能，通过频道及任务线程协作。 ⭐127 · `dsh plugin --profile web add @contexera/dsh-agent-team@0.2.9`
+- [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) — 持久 Agent 团队：跨会话保留成员身份、记忆和技能，通过频道及任务线程协作。 ⭐128 · `dsh plugin --profile web add @contexera/dsh-agent-team@0.2.9`
 - [dsh-orquestrator](https://github.com/frederico-kluser/dsh-orquestrator) — 为 DSH 子 Agent 配置模型、推理力度与输出 Token 上限。 ⭐1 · `dsh plugin --profile web add github:frederico-kluser/dsh-orquestrator`
 - [dsh-subagent-watchdog](https://github.com/Lequait/dsh-subagent-watchdog) — 子 Agent 因上游失败异常退出时通知主 Agent。
 - [LMTAgent](https://github.com/ECCVIK/LMTAgent) — 多 Agent 编排与协作。 ⭐2 · `dsh plugin add github:ECCVIK/LMTAgent`

@@ -40,7 +40,7 @@
 - [dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) — 同步上下文对比 2–4 版回答、文件或网页，记录选择理由。 ⭐579 · `dsh plugin --profile web add dsh-agent-compare`
 - [dsh-execution-bus](https://github.com/f-e-n-g-0531/dsh-execution-bus) — 萧何：声明式多步骤工具任务依赖调度、检查点与恢复记录。 ⭐1
 - [dsh-plugin-routerai](https://github.com/router-ai/dsh-plugin-routerai) — RouterAI 模型提供方。 ⭐1 · `dsh plugin --profile desktop add @router-ai/dsh-plugin-routerai`
-- [dsh-science-review](https://github.com/SPYfighting/dsh-science-review) — 独立科研回答审查。 · `dsh plugin --profile web add dsh-science-review@latest`
+- [dsh-science-review](https://github.com/SPYfighting/dsh-science-review) — 独立科研回答审查。 ⭐1 · `dsh plugin --profile web add dsh-science-review@latest`
 - [dsh-expert-panel](https://github.com/veritaswiki/dsh-expert-panel) — 多专家 Agent 分析面板。 · `dsh plugin --profile web add dsh-expert-panel`
 - [dsh-ai-review](https://github.com/lmx494/dsh-ai-review) — 用异源模型审查代码、文档和方案，输出带证据的结构化结论。 · `dsh plugin --profile web add dsh-ai-review`
 

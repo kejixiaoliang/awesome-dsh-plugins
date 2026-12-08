@@ -29,7 +29,7 @@
 - [dsh-bug-gps](https://github.com/lijiaqi-AI-Product-Manager/dsh-bug-gps) — 录制浏览器问题、固定预期并复核修复。 ⭐1 · `dsh plugin --profile web add dsh-bug-gps@1.0.0`
 - [better-ego-browser](https://github.com/cyrus-xc/better-ego-browser) — DSH 的 ego lite 浏览器集成。 浏览器控制涉及已登录页面，请核查权限。 ⭐3
 - [dsh-qwen-websearch](https://github.com/Archerkattri/dsh-qwen-websearch) — 接入千问网页搜索。
-- [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) — Agent 使用 Google Trends 趋势查询。 ⭐338 · `dsh plugin --profile web add google-trends-for-agent`
+- [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) — Agent 使用 Google Trends 趋势查询。 ⭐361 · `dsh plugin --profile web add google-trends-for-agent`
 - [deepseek-harness-connector](https://github.com/CorsenAI/deepseek-harness-connector) — 浏览器扩展与本地 companion，连接 DSH 到经用户授权的标签页。 浏览器操作涉及已登录标签页，请核查权限。
 
 <!-- nav:start -->
