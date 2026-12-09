@@ -6,7 +6,7 @@
 
 - [dsh-browser](https://github.com/Lum1104/dsh-browser) — Chrome 侧边栏扩展，让 DSH 直接操作你的浏览器（无需视觉能力） ⭐1204
 - [dsh-browser-control](https://github.com/PangYiMing/dsh-browser-control) — CDP/Playwright 操控浏览器 · `dsh plugin add dsh-browser-control`
-- [ego-browser](https://github.com/Fisfzy/ego-browser) — 把 ego-lite（给 AI Agent 的 Chromium）接入 DSH，13 个结构化 ego_* 工具 ⭐617
+- [ego-browser](https://github.com/Fisfzy/ego-browser) — 把 ego-lite（给 AI Agent 的 Chromium）接入 DSH，13 个结构化 ego_* 工具 ⭐620
 - [dsh-better-browser](https://github.com/titanwings/dsh-better-browser) — 通过 Kimi WebBridge 让 Agent 操作用户已登录浏览器（13 个工具） ⭐12 · `dsh plugin add @dsh-external/dsh-better-browser`
 - [dsh-webbridge](https://github.com/bill9109/dsh-webbridge) — DSH 结合 Kimi WebBridge ⭐3 · `dsh plugin add @bill9109/dsh-webbridge`
 - [dsh-browser](https://github.com/ben7am1n/dsh-browser) — Playwright 驱动的浏览器自动化 ⭐7 · `dsh plugin add dsh-browser`
@@ -29,7 +29,7 @@
 - [dsh-bug-gps](https://github.com/lijiaqi-AI-Product-Manager/dsh-bug-gps) — 录制浏览器问题、固定预期并复核修复。 ⭐1 · `dsh plugin --profile web add dsh-bug-gps@1.0.0`
 - [better-ego-browser](https://github.com/cyrus-xc/better-ego-browser) — DSH 的 ego lite 浏览器集成。 浏览器控制涉及已登录页面，请核查权限。 ⭐3
 - [dsh-qwen-websearch](https://github.com/Archerkattri/dsh-qwen-websearch) — 接入千问网页搜索。
-- [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) — Agent 使用 Google Trends 趋势查询。 ⭐388 · `dsh plugin --profile web add google-trends-for-agent`
+- [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) — Agent 使用 Google Trends 趋势查询。 ⭐416 · `dsh plugin --profile web add google-trends-for-agent`
 - [deepseek-harness-connector](https://github.com/CorsenAI/deepseek-harness-connector) — 浏览器扩展与本地 companion，连接 DSH 到经用户授权的标签页。 浏览器操作涉及已登录标签页，请核查权限。
 
 <!-- nav:start -->

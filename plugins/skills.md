@@ -6,7 +6,7 @@
 - [dsh-skillport](https://github.com/Jesse-njx/dsh-skillport) — 把已有 Agent Skills（Claude/Codex/Cursor/Gemini 的 SKILL.md）带进 DSH，渐进式索引 + 按需加载 ⭐7 · `dsh plugin add @dsh-skillport/bundle`
 - [dsh-find-skill](https://github.com/Moximxxx/dsh-find-skill) — 桥接 vercel-labs/skills 生态：LLM 驱动技能搜索/安装/生命周期管理 ⭐4 · `dsh plugin add dsh-find-skill`
 - [dsh-plugin-skills](https://github.com/omdsh-dev/dsh-plugin-skills) — 构建与测试 DSH 插件的 Agent 技能（脚手架到测试分层） ⭐15
-- [dsh-book2skill](https://github.com/omdsh-dev/dsh-book2skill) — 五阶段「书→技能」长任务（抓取→解析→理解→生成→安装）+ 3 个人工关卡 ⭐4 · `dsh plugin add dsh-book2skill`
+- [dsh-book2skill](https://github.com/omdsh-dev/dsh-book2skill) — 五阶段「书→技能」长任务（抓取→解析→理解→生成→安装）+ 3 个人工关卡 ⭐3 · `dsh plugin add dsh-book2skill`
 - [dsh-superpowers](https://github.com/codeAnqiang-ma/dsh-superpowers) — Superpowers（obra/superpowers）作为 DSH 插件：方法论技能 + 会话引导 ⭐14 · `dsh plugin add dsh-superpowers`
 - [dsh-plugin-code-review](https://github.com/YYTbit/dsh-plugin-code-review) — 结构化代码审查技能（YYTbit 系列） ⭐1 · `dsh plugin add dsh-plugin-code-review`
 - [dsh-review-loop](https://github.com/wuxiangru915/dsh-review-loop) — 增量 diff 审查：checkpoint 队列 + Web 面板 + 审查意见注入 agent ⭐1 · `dsh plugin add @dsh-plugin/dsh-review-loop`
@@ -27,7 +27,7 @@
 - [omni-learning-anything](https://github.com/ShawnRen57/omni-learning-anything) — 生成个性化学习计划与图文每日课程的 Agent Skill，支持 DSH 原生技能目录。 ⭐3
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) — DSH 技能管理工具。 ⭐1 · `dsh plugin add dsh-skills-tools`
 - [dsh-skill-starter](https://github.com/ymck-x/dsh-skill-starter) — 基础技能与中文工程流程技能管理。 ⭐2 · `dsh plugin --profile desktop add dsh-skill-starter`
-- [dsh-mole (Mole)](https://github.com/tw93/Mole) — Mole 官方 DSH 磁盘清理技能，支持占用分析、清理预览及健康状态（星数为整个 Mole 仓库）。 涉及磁盘清理，仅在确认预览后执行。 ⭐77584
+- [dsh-mole (Mole)](https://github.com/tw93/Mole) — Mole 官方 DSH 磁盘清理技能，支持占用分析、清理预览及健康状态（星数为整个 Mole 仓库）。 涉及磁盘清理，仅在确认预览后执行。 ⭐77614
 
 <!-- nav:start -->
 ---
