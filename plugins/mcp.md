@@ -17,6 +17,8 @@
 - [callai-seo-mcp](https://github.com/hanshengcc/callai-seo-mcp) — SEO 相关 MCP 工具。 ⭐1 · `dsh plugin --profile web add @callaiapi/seo`
 - [dsh-mcp-station](https://github.com/WilShi/dsh-mcp-station) — 聚合 MCP 市场与管理入口。 第三方插件安装前请审查来源。
 
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) — 面向 AI Agent 支付的 MIT 开源 MCP 服务（免密钥文档 + Ed25519 预付消费），支持虚拟 Visa/Mastercard 卡、150+ 国家旅行 eSIM 与礼品卡，无提币接口。
+
 <!-- nav:start -->
 ---
 ← [上一类: 🧩 技能类 Skills](skills.md) · [返回目录](../README.md) · [下一类: 🎨 Web UI / 皮肤 / 主题](ui-themes.md) →
