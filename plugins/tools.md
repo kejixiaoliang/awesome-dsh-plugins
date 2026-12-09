@@ -45,7 +45,7 @@
 - [artifact-space](https://github.com/majestyjun/artifact-space) — Agent 产物的集中查看与管理。 · `dsh plugin add @xxjxx/artifact-space`
 - [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) — CBM 自动刷新工具。
 - [gis-workbench](https://github.com/yinchuanqi/gis-workbench) — 基于 MapLibre GL JS 的 GIS 工作台。 ⭐3 · `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14`
-- [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) — DSH 会话删除管理。 涉及永久删除会话，操作前备份。 ⭐2
+- [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) — DSH 会话删除管理。 涉及永久删除会话，操作前备份。 ⭐4
 
 <!-- nav:start -->
 ---
