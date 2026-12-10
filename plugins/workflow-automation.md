@@ -21,7 +21,7 @@
 - [dsh-tool-approval](https://github.com/ilharp/dsh-tool-approval) — 手动审批模式（Manual/Ask Mode） ⭐1 · `dsh plugin add dsh-tool-approval`
 - [dsh-tiered-approval](https://github.com/Elaina-real/dsh-tiered-approval) — 分层自动审查：静态规则 + LLM 审查 + 人工兜底 · `dsh plugin add dsh-tiered-approval`
 - [dsh-event-auditor](https://github.com/qing3a/dsh-event-auditor) — 事件流审计面板：观察事件类型/分发模式/计数，帮插件作者理解内部 · `dsh plugin add @dsh-external/dsh-event-auditor`
-- [dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue) — 自动续传：网络中断后自动发「继续」恢复请求 ⭐216 · `dsh plugin add github:HsiangNianian/dsh-auto-continue`
+- [dsh-auto-continue](https://github.com/HsiangNianian/dsh-auto-continue) — 自动续传：网络中断后自动发「继续」恢复请求 ⭐218 · `dsh plugin add github:HsiangNianian/dsh-auto-continue`
 
 - [dsh-oh-my-claude](https://github.com/lcestou/dsh-oh-my-claude) — 把本机已登录的 Claude Code CLI 接成 dsh 的模型提供方：在 dsh 的模型选择器里直接选 Claude 模型，不需要 API Key；带会话恢复、权限模式和用量面板，中英双语 ⭐60 · `dsh plugin add dsh-oh-my-claude`
 - [dsh-edit-approval](https://github.com/SiriLee/dsh-edit-approval) — 写文件/工具调用前的逐处审批门：write/edit/stream 操作显示红绿行级 diff 后再放行，bash 命令审批（默认关） ⭐7 · `dsh plugin add dsh-edit-approval`
@@ -37,7 +37,7 @@
 - [dsh-thinktank](https://github.com/weibaohui/dsh-thinktank) — 智囊团：多种经典思维模型并行分析问题，综合形成共识、分歧、盲区和行动清单。 ⭐3 · `dsh plugin add @weibaohui/dsh-thinktank`
 - [dsh-advisor](https://github.com/wweir/dsh-advisor) — 以受限的只读子会话复核执行结果并给出分级建议。 ⭐1
 - [dsh-global-todo](https://github.com/LUgABeEEE/dsh-global-todo) — 跨会话全局待办清单。 ⭐12 · `dsh plugin add dsh-global-todo`
-- [dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) — 同步上下文对比 2–4 版回答、文件或网页，记录选择理由。 ⭐579 · `dsh plugin --profile web add dsh-agent-compare`
+- [dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) — 同步上下文对比 2–4 版回答、文件或网页，记录选择理由。 ⭐581 · `dsh plugin --profile web add dsh-agent-compare`
 - [dsh-execution-bus](https://github.com/f-e-n-g-0531/dsh-execution-bus) — 萧何：声明式多步骤工具任务依赖调度、检查点与恢复记录。 ⭐1
 - [dsh-plugin-routerai](https://github.com/router-ai/dsh-plugin-routerai) — RouterAI 模型提供方。 ⭐1 · `dsh plugin --profile desktop add @router-ai/dsh-plugin-routerai`
 - [dsh-science-review](https://github.com/SPYfighting/dsh-science-review) — 独立科研回答审查。 ⭐1 · `dsh plugin --profile web add dsh-science-review@latest`
