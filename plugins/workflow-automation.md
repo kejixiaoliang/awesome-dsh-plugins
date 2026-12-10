@@ -43,6 +43,7 @@
 - [dsh-science-review](https://github.com/SPYfighting/dsh-science-review) — 独立科研回答审查。 ⭐1 · `dsh plugin --profile web add dsh-science-review@latest`
 - [dsh-expert-panel](https://github.com/veritaswiki/dsh-expert-panel) — 多专家 Agent 分析面板。 · `dsh plugin --profile web add dsh-expert-panel`
 - [dsh-ai-review](https://github.com/lmx494/dsh-ai-review) — 用异源模型审查代码、文档和方案，输出带证据的结构化结论。 · `dsh plugin --profile web add dsh-ai-review`
+- [dsh-newapi-pricing](https://github.com/KawaiiSparkle/dsh-newapi-pricing) — New-API 中转站全功能控制台：定价与 24h 可用率看板、11 路官方榜单选型、模型验真防混流，以及免重启热同步 DSH Provider 与默认模型。 · `dsh plugin --profile desktop add dsh-newapi-pricing`
 
 <!-- nav:start -->
 ---
