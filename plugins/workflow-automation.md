@@ -27,7 +27,7 @@
 - [dsh-edit-approval](https://github.com/SiriLee/dsh-edit-approval) — 写文件/工具调用前的逐处审批门：write/edit/stream 操作显示红绿行级 diff 后再放行，bash 命令审批（默认关） ⭐7 · `dsh plugin add dsh-edit-approval`
 - [dsh-process](https://github.com/weibaohui/dsh-process) — 工艺管理：把 ntd 的「工艺」（多阶段·多环节 agent 工作流模板）接进 dsh web——浏览/编辑/校验/导入导出/AI 生成工艺，内置库只读、我的库可写，文件改动实时同步；agent 可通过 process_* 工具读工艺库、按工艺分阶段推进 ⭐2 · `dsh plugin add @weibaohui/dsh-process`
 - [dsh-flow](https://github.com/weibaohui/dsh-flow) — 执行流程图：把会话执行过程画成纵向节点流（回合/用户/助手/工具/审批/重试/压缩），SSE 实时追加、自动跟随滚动 ⭐1 · `dsh plugin add @weibaohui/dsh-flow`
-- [dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) — 审批链上的第二模型自动审查：只读审查子代理给出带理由的 allow/deny 裁决，默认失败即拒绝、全程可审计 ⭐258 · `dsh plugin add dsh-auto-review`
+- [dsh-auto-review](https://github.com/PerryLink/dsh-auto-review) — 审批链上的第二模型自动审查：只读审查子代理给出带理由的 allow/deny 裁决，默认失败即拒绝、全程可审计 ⭐259 · `dsh plugin add dsh-auto-review`
 
 - [dsh-continue](https://github.com/weibaohui/dsh-continue) — 自动续跑：agent 会话中断后自动续上，按失败类型（限流/额度/鉴权/上下文超限/崩溃孤儿）路由到退避重试、换模型、压缩上下文后继续或止损通知，规则可视化编辑 ⭐8 · `dsh plugin add @weibaohui/dsh-continue`
 - [dsh-tasks](https://github.com/weibaohui/dsh-tasks) — 定时任务：用 cron 表达式定时执行提示词，到点自动开一个新 agent 会话替你干活，支持绑定工作区、手动立即执行与会话自动命名 ⭐11 · `dsh plugin add @weibaohui/dsh-tasks`
@@ -37,7 +37,7 @@
 - [dsh-thinktank](https://github.com/weibaohui/dsh-thinktank) — 智囊团：多种经典思维模型并行分析问题，综合形成共识、分歧、盲区和行动清单。 ⭐3 · `dsh plugin add @weibaohui/dsh-thinktank`
 - [dsh-advisor](https://github.com/wweir/dsh-advisor) — 以受限的只读子会话复核执行结果并给出分级建议。 ⭐1
 - [dsh-global-todo](https://github.com/LUgABeEEE/dsh-global-todo) — 跨会话全局待办清单。 ⭐12 · `dsh plugin add dsh-global-todo`
-- [dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) — 同步上下文对比 2–4 版回答、文件或网页，记录选择理由。 ⭐581 · `dsh plugin --profile web add dsh-agent-compare`
+- [dsh-agent-compare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare) — 同步上下文对比 2–4 版回答、文件或网页，记录选择理由。 ⭐582 · `dsh plugin --profile web add dsh-agent-compare`
 - [dsh-execution-bus](https://github.com/f-e-n-g-0531/dsh-execution-bus) — 萧何：声明式多步骤工具任务依赖调度、检查点与恢复记录。 ⭐1
 - [dsh-plugin-routerai](https://github.com/router-ai/dsh-plugin-routerai) — RouterAI 模型提供方。 ⭐1 · `dsh plugin --profile desktop add @router-ai/dsh-plugin-routerai`
 - [dsh-science-review](https://github.com/SPYfighting/dsh-science-review) — 独立科研回答审查。 ⭐1 · `dsh plugin --profile web add dsh-science-review@latest`
