@@ -358,6 +358,7 @@
  "pc2005-cloud/dsh-pet#dsh-pet": "Desktop pet for the DSH Web UI with 25 transparent animations, screen wandering, click reactions and drag, plus a reproducible asset-generation pipeline.",
  "xiekai886/dsh-musicplayer": "A collapsible/expandable draggable floating music player with NetEase Cloud Music playlist import and song/artist search — chat and listen at the same time.",
  "609476965/dsh-lorebookmd": "Import SillyTavern/TavernAI character cards and world books, save them as local Markdown lore documents, and generate novel prose from your prompts with the world settings as reference.",
+ "lusihan11/dsh-mcp-dock": "MCP dock for DSH: one manifest for npx / pip-venv / uvx / http MCP servers — handshake-probe a package before installing it, then toggle, health-check and test-call it; only its own managed block in cordis.patch.yml is rewritten, never app.asar.",
  "lxj808624/dsh-tool-git": "Structured Git tools (status/diff/log/branch/stage/commit/stash/show) with dangerous-command guards",
  "ben7am1n/dsh-security-scan": "Scans for secrets and dangerous patterns (API keys/tokens/private keys), zero dependencies",
  "lhh010/dsh-bash-encoding": "Auto-detects and decodes Bash output encoding (UTF-16LE/UTF-8/GBK), fixing Chinese mojibake",
