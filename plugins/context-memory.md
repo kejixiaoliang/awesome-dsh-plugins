@@ -44,6 +44,7 @@
 - [hermes-loop](https://github.com/weibaohui/hermes-loop) — 自动复盘：对话收尾后自动把有价值的经验蒸馏成可复用技能存入技能库，支持审批模式与技能库治理（归档/恢复，永不直接删除） ⭐16 · `dsh plugin add @weibaohui/hermes-loop`
 - [dsh-session-manager](https://github.com/SunshineR04/dsh-session-manager) — 已归档会话管理：设置页列出/恢复/彻底删除（直接物理删除，无备份层），会话菜单红色删除项；已打开的会话也能立即删除（墓碑隐藏，重启后自动清理） ⭐2 · `dsh plugin add github:SunshineR04/dsh-session-manager`
 - [context-razor](https://github.com/weibaohui/context-razor) — 上下文剃刀：把当前会话上下文逐条列出（角色/预览/≈token 估算），超阈值标红，勾选后不经 LLM 精确裁剪，删了什么一目了然 ⭐3 · `dsh plugin add @weibaohui/context-razor`
+- [dsh-del-msg](https://github.com/colin4k/dsh-del-msg) — 任意选择一段对话删除，并从模型可见上下文中移除：通过表面替换遮蔽该范围而不重写磁盘日志，专用视图高亮选区并拒绝会切开工具配对的边界
 
 ## 社区投稿 / Community additions (2026-12)
 
