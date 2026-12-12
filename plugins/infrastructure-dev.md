@@ -21,6 +21,7 @@
 - [dsh-security-audit](https://github.com/omdsh-dev/dsh-security-audit) — 本机安全审计：配置/插件来源/会话/网络暴露面，只读脱敏报告 ⭐17 · `dsh plugin add @deepseek-ai/dsh-security-audit`
 - [dsh-session-health](https://github.com/omdsh-dev/dsh-session-health) — 会话文件帧级扫描诊断（torn/损坏/空会话检测） ⭐9 · `dsh plugin add @deepseek-ai/dsh-session-health`
 - [dsh-passwords](https://github.com/slywalker2006/dsh-passwords) — dsh 登录网关（密码门）：远程访问鉴权 + 多用户账号管理，HTTPS/防爆破/审计日志 ⭐97 · `dsh plugin add github:slywalker2006/dsh-passwords`
+- [dsh-sub2api](https://github.com/pscly/dsh-sub2api) — 中转站账号接入：邮箱密码登录即自动建密钥、同步模型目录，余额/用量/充值/兑换码集中在一个面板，内置 24 个模型实测上下文容量，充值按支付站阶梯折扣实时估算 ⭐1 · `dsh plugin add dsh-sub2api`
 
 ## 运行时 / 沙箱 / 遥测 / hook
 
