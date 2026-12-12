@@ -2,12 +2,12 @@
 
 > **多 Agent 与编排**：Agent 团队、plan/execute 路由、A2A、meta-orchestrator、跨会话消息。返回 [目录](../README.md#分类目录)
 
-- [dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) — AgentTeams 多智能体团队协作 ⭐3296 · `dsh plugin add dsh-agent-teams`
-- [dsh_workflow](https://github.com/icetomoyo/dsh_workflow) — 把 UltraCode 式多 Agent 调度带给 DSH：可生成/保存/治理/观察/恢复的 Workflow 层 ⭐159 · `dsh plugin add @dsh-external/workflow`
+- [dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) — AgentTeams 多智能体团队协作 ⭐3301 · `dsh plugin add dsh-agent-teams`
+- [dsh_workflow](https://github.com/icetomoyo/dsh_workflow) — 把 UltraCode 式多 Agent 调度带给 DSH：可生成/保存/治理/观察/恢复的 Workflow 层 ⭐160 · `dsh plugin add @dsh-external/workflow`
 - [dsh-meta-orchestrator](https://github.com/jiruidai/dsh-meta-orchestrator) — 模型原生 meta-agent：运行时合成任务专属工作流并协调工具/子代理 ⭐8 · `dsh plugin add dsh-meta-orchestrator`
 - [dsh-crosstalk](https://github.com/Jesse-njx/dsh-crosstalk) — 跨会话消息互发：本机任意会话像 Claude Code 一样互发消息 ⭐5 · `dsh plugin add @dsh-crosstalk/bundle`
 - [dsh-agent-messaging](https://github.com/happyren/dsh-agent-messaging) — 跨会话 agent-to-agent 消息投递（按会话名寻址） ⭐7 · `dsh plugin add dsh-agent-messaging`
-- [dsh-interconnect](https://github.com/Chinesezjc/dsh-interconnect) — 跨实例消息/事件交接（interconnect 服务 + 工具） ⭐43 · `dsh plugin add dsh-interconnect`
+- [dsh-interconnect](https://github.com/Chinesezjc/dsh-interconnect) — 跨实例消息/事件交接（interconnect 服务 + 工具） ⭐44 · `dsh plugin add dsh-interconnect`
 - [dsh-session-hub](https://github.com/Asaiuta/dsh-session-hub) — 多服务器 DSH 会话聚合与原生操控（hub 网关 + 官方 UI 桥） ⭐7 · `dsh plugin add dsh-session-hub`
 - [dsh-plugin-yet-another-subagent](https://github.com/HuanLinOTO/dsh-plugin-yet-another-subagent) — 可配置子代理 profiles + 实时工具调用/token 显示 + 子会话跳转 ⭐18 · `dsh plugin add @huanlin/dsh-plugin-yet-another-subagent`
 - [dsh-a2a](https://github.com/dpskh/dsh-a2a) — Agent2Agent 网状互联 ⚠️ dsh-external，公开性待核实 ⭐12
@@ -23,7 +23,7 @@
 ## 社区投稿 / Community additions (2026-12)
 
 - [dsh-agent-mailbox](https://github.com/polaris-smart/dsh-agent-mailbox) — 项目范围内的跨 Agent 信箱与任务板，桥接 agent-mailbox。 ⭐1
-- [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) — 持久 Agent 团队：跨会话保留成员身份、记忆和技能，通过频道及任务线程协作。 ⭐131 · `dsh plugin --profile web add @contexera/dsh-agent-team@0.2.9`
+- [dsh-agent-team](https://github.com/Contexera/dsh-agent-team) — 持久 Agent 团队：跨会话保留成员身份、记忆和技能，通过频道及任务线程协作。 ⭐132 · `dsh plugin --profile web add @contexera/dsh-agent-team@0.2.9`
 - [dsh-orquestrator](https://github.com/frederico-kluser/dsh-orquestrator) — 为 DSH 子 Agent 配置模型、推理力度与输出 Token 上限。 ⭐1 · `dsh plugin --profile web add github:frederico-kluser/dsh-orquestrator`
 - [dsh-subagent-watchdog](https://github.com/Lequait/dsh-subagent-watchdog) — 子 Agent 因上游失败异常退出时通知主 Agent。
 - [LMTAgent](https://github.com/ECCVIK/LMTAgent) — 多 Agent 编排与协作。 ⭐2 · `dsh plugin add github:ECCVIK/LMTAgent`
