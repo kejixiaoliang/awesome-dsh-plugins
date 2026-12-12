@@ -47,6 +47,8 @@
 - [gis-workbench](https://github.com/yinchuanqi/gis-workbench) — 基于 MapLibre GL JS 的 GIS 工作台。 ⭐3 · `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14`
 - [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) — DSH 会话删除管理。 涉及永久删除会话，操作前备份。 ⭐4
 
+- [dsh-paper-workbench](https://github.com/qianxi-00/dsh-paper-workbench) — 零依赖 DSH 科研论文工作台：常驻毫秒级 PDF 双语对照、1–100 并发持久翻译、120k 深度精讲、规则+AI 自动分类管理、全局暗黑主题、可配置提示词/术语表、多源学术/知网检索、双语 PDF 与 Obsidian 同步。 · `dsh plugin add dsh-paper-workbench`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🏛️ 官方核心与元项目](official-meta.md) · [返回目录](../README.md) · [下一类: 🧩 技能类 Skills](skills.md) →
