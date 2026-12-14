@@ -16,6 +16,7 @@
 - [dsh-mcp-skills-board](https://github.com/JasperPengC/dsh-mcp-skills-board) — 集中管理 DSH 的 MCP 与技能。 ⭐3 · `dsh plugin --profile desktop add dsh-mcp-skills-board`
 - [callai-seo-mcp](https://github.com/hanshengcc/callai-seo-mcp) — SEO 相关 MCP 工具。 ⭐1 · `dsh plugin --profile web add @callaiapi/seo`
 - [dsh-mcp-station](https://github.com/WilShi/dsh-mcp-station) — 聚合 MCP 市场与管理入口。 第三方插件安装前请审查来源。
+- [dsh-mcp-dock](https://github.com/lusihan11/dsh-mcp-dock) — MCP 拓展坞：一份清单管 npx、pip-venv、uvx、http 四类 MCP 服务器，装前先握手探测，装完启停、体检、试调，只改写自己的托管块不动 app.asar。 ⭐1 · `dsh plugin add dsh-mcp-dock`
 
 <!-- nav:start -->
 ---
