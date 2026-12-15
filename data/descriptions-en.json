@@ -614,7 +614,7 @@
  "zuwenyin/dsh-plugin-upgrader": "Plugin upgrade management. Back up and review changes before upgrades.",
  "hanshengcc/callai-seo-mcp": "MCP tools for search engine optimization.",
  "gf691271/dsh-quote-reply": "Quote replies to conversation messages.",
- "lijiaqi-ai-product-manager/dsh-agent-compare": "Compare two to four answers, files or pages with synchronized context and recorded selection reasons.",
+ "lijiaqi-ai-product-manager/dsh-agent-compare": "Compare two to six answers, files or pages in DSH and review project changes before applying them.",
  "hxlog/dsh-skills-tools": "DSH skill management tools.",
  "lijiaqi-ai-product-manager/dsh-bug-gps": "Record browser bugs, capture expectations and verify fixes.",
  "lequait/dsh-subagent-watchdog": "Notify the parent agent when a subagent exits after an upstream failure.",
