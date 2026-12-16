@@ -669,4 +669,6 @@
  "corsenai/deepseek-harness-connector": "Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs.",
  "caishengshuo/beforewrite": "Save file versions before writes, with diffs and rollback.",
  "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources."
+,
+ "tia-forge/dsh-tiaforge": "DSH plugin for Siemens TIA Portal (V17-V21): 48 tools to read/write blocks, compile, download and read back on a live project. Read-only without a licence; no Openness server to install."
 }

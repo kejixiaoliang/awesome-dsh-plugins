@@ -17,6 +17,9 @@
 - [callai-seo-mcp](https://github.com/hanshengcc/callai-seo-mcp) — SEO 相关 MCP 工具。 ⭐1 · `dsh plugin --profile web add @callaiapi/seo`
 - [dsh-mcp-station](https://github.com/WilShi/dsh-mcp-station) — 聚合 MCP 市场与管理入口。 第三方插件安装前请审查来源。
 
+
+- [dsh-tiaforge](https://github.com/tia-forge/dsh-tiaforge) — DSH 博途插件：装完即连本机正在运行的博途工程（V17–V21），48 项工具读写块、编译、下载并读回；未授权只读，不用自己搭 Openness 服务 · `dsh plugin --profile web add dsh-tiaforge`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🧩 技能类 Skills](skills.md) · [返回目录](../README.md) · [下一类: 🎨 Web UI / 皮肤 / 主题](ui-themes.md) →
