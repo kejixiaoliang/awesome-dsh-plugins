@@ -62,6 +62,7 @@
 - [dsh-session-continuity](https://github.com/ymck-x/dsh-session-continuity) — 向新会话注入上一会话的简短接续指针。 ⭐4
 - [dsh-sieve](https://github.com/Sev7eEn7/dsh-sieve) — 过滤工具输出、裁剪陈旧上下文并按需披露技能。 ⭐107 · `dsh plugin --profile web add dsh-sieve@0.4.1`
 - [qing-self](https://github.com/malabananclauss-rgb/qing-self) — 跨模型延续的分层记忆、判断卡与会话交接包。
+- [dsh-memory](https://github.com/lemonmmice/dsh-agent-toolchain) — 将修复依据与排障经验分开保存在 SQLite，支持新会话按项目检索、查阅旧版本，适用于 Windows x64 和 Node.js 24。
 
 <!-- nav:start -->
 ---
