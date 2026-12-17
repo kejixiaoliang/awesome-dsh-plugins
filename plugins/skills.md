@@ -27,7 +27,7 @@
 - [omni-learning-anything](https://github.com/ShawnRen57/omni-learning-anything) — 生成个性化学习计划与图文每日课程的 Agent Skill，支持 DSH 原生技能目录。 ⭐3
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) — DSH 技能管理工具。 ⭐2 · `dsh plugin add dsh-skills-tools`
 - [dsh-skill-starter](https://github.com/ymck-x/dsh-skill-starter) — 基础技能与中文工程流程技能管理。 ⭐2 · `dsh plugin --profile desktop add dsh-skill-starter`
-- [dsh-mole (Mole)](https://github.com/tw93/Mole) — Mole 官方 DSH 磁盘清理技能，支持占用分析、清理预览及健康状态（星数为整个 Mole 仓库）。 涉及磁盘清理，仅在确认预览后执行。 ⭐78358
+- [dsh-mole (Mole)](https://github.com/tw93/Mole) — Mole 官方 DSH 磁盘清理技能，支持占用分析、清理预览及健康状态（星数为整个 Mole 仓库）。 涉及磁盘清理，仅在确认预览后执行。 ⭐78361
 
 <!-- nav:start -->
 ---
