@@ -30,6 +30,8 @@
 - [dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) — 主会话向独立后台子会话派发任务，报告自动回流。 ⭐5
 - [dsh-science-plugin](https://github.com/SPYfighting/dsh-science-plugin) — DSH 科研工作台。 · `dsh plugin --profile web add dsh-science-plugin@latest`
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — 原生 DSH 三合一协同套件（MCP 工具 + 实时入站唤醒桥 + 对话身份选择器）：跨 DSH / Claude Code / Codex / Antigravity 共享房间、代码评审与 OKR 任务协作。 · `dsh plugin --profile web add agentschat-mcp`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🖥️ 桌面端 / TUI / 移动端](desktop-tui-mobile.md) · [返回目录](../README.md) · [下一类: 🧠 上下文 / 记忆](context-memory.md) →
