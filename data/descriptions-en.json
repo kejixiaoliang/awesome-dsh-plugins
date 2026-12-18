@@ -668,5 +668,6 @@
  "opentandem/dsh-phone": "Send DSH tasks from a phone. Remote connection and background runner involve permissions.",
  "corsenai/deepseek-harness-connector": "Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs.",
  "caishengshuo/beforewrite": "Save file versions before writes, with diffs and rollback.",
- "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources."
+ "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources.",
+ "jfanliu/dsh-orch-mode": "Multi-executor orchestration preset for DeepSeek Harness 0.3 (packages/dsh-orch-mode): read-only planner policy guard, up to 12 persistent executors with per-member model routing, event-driven non-blocking handoffs, team board and direct chat, and Freehand-style working-set context management (repo also includes an optional dsh-antigravity-acp adapter)."
 }
