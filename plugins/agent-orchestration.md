@@ -29,6 +29,7 @@
 - [LMTAgent](https://github.com/ECCVIK/LMTAgent) — 多 Agent 编排与协作。 ⭐2 · `dsh plugin add github:ECCVIK/LMTAgent`
 - [dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) — 主会话向独立后台子会话派发任务，报告自动回流。 ⭐5
 - [dsh-science-plugin](https://github.com/SPYfighting/dsh-science-plugin) — DSH 科研工作台。 · `dsh plugin --profile web add dsh-science-plugin@latest`
+- [dsh-orch-mode](https://github.com/JfanLiu/dsh-orch-mode) — DeepSeek Harness 0.3 多执行者编排模式：编排者默认只读门控、最多 12 名持久命名执行者绑定独立模型并发协作、事件驱动非阻塞交付与空闲自动唤醒、执行者看板/时间线/独立私聊与 Freehand 式工作集上下文管理（monorepo 另含可选 `dsh-antigravity-acp` 适配器）。 · `dsh plugin --profile web add dsh-orch-mode`
 
 <!-- nav:start -->
 ---
