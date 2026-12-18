@@ -74,7 +74,7 @@
 - [dsh-quote-context](https://github.com/Yhx888/dsh-quote-context) — 会话划词引用、批注及原文跳转。 · `dsh plugin --profile web add github:Yhx888/dsh-quote-context`
 - [dsh-mindmap-live](https://github.com/SSShooter/dsh-mindmap-live) — 会话中的实时思维导图。 ⭐4
 - [DeepSeek-Usage](https://github.com/sdiwenchen-lang/DeepSeek-Usage) — 官方账户余额、账单与本地会话 Token 用量分析。 涉及已登录账号会话与用量数据。 ⭐3
-- [dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) — 鲸迹：DSH 本地成就、海洋收藏和像素水族箱。 ⭐4
+- [dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) — 鲸迹 v4.0.0 把本机对话记录变成收藏徽章和年度航海护照，在新会话的像素水族馆里用鲸鱼娘的船队提示任务状态。 ⭐4
 - [dsh-quote-reply](https://github.com/gf691271/dsh-quote-reply) — 会话内容引用回复。 ⭐1 · `dsh plugin add dsh-quote-reply`
 - [dsh-artifacts](https://github.com/modusensus/dsh-artifacts) — 产物展示面板。
 - [dsh-prompt-optimizer](https://github.com/ViewWay/dsh-prompt-optimizer) — 多轮提示词改写，支持角色、技能感知及逐轮预览。 ⭐4 · `dsh plugin --profile web add @yimiliya/dsh-prompt-optimizer-bundle`
