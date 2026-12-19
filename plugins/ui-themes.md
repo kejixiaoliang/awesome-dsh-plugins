@@ -81,6 +81,7 @@
 - [dsh-zhuoer-theme](https://github.com/zuoyunlai/dsh-zhuoer-theme) — 主题配色预设与自定义编辑器，支持 AI 生成配色。 ⭐39
 - [dsh-fluent-korean](https://github.com/mubaid/dsh-fluent-korean) — 可切换的韩语输出风格。
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) — 提示词模板库：分类、收藏、搜索及变量填充。 ⭐1 · `dsh plugin --profile web add dsh-prompt-hub`
+- [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) — 在对话中找互动作品，在侧边栏试玩并起草带原作者署名的改编提示词（闭源，公开作品需联网、免登录）。
 - [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) — 研究会话图谱，支持分支、会话汇合与知识卡片。 ⭐9 · `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5`
 
 <!-- nav:start -->

@@ -1,4 +1,5 @@
 {
+ "beacon-ai-labs/dsh-explore": "Search for interactive projects in chat, try them in the sidebar and draft remix prompts with creator credit. Proprietary. Browsing public projects requires internet access and no account.",
  "acidgr/dsh-web-mobile-fix": "Mobile layout fixes for the Web UI on narrow screens: full-screen settings panel, one-row plugin nav, full-screen sidebar, centered popups, icon-only session-log button.",
  "acidgr/dsh-web-lan-access": "LAN/remote access for the Web UI: injects a crypto.randomUUID polyfill on plain-HTTP origins so the frontend survives LAN or Tailscale IP direct links.",
  "bernardxu123/dsh-mobile-gate": "LAN mobile gateway: isolated child-process reverse proxy with first-visit approval, per-device token binding, rate limiting, and mobile layout injection (compact composer pills, randomUUID polyfill).",
