@@ -82,3 +82,4 @@
 ---
 ← [上一类: 🌐 浏览器 / 搜索](browser-search.md) · [返回目录](../README.md) · [下一类: 🎮 娱乐 / 其他](fun-other.md) →
 <!-- nav:end -->
+- [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) — BullModel 多模型提供商与实时比价插件：通过 `llm-pi-ai` 注入 DeepSeek/GPT/Claude/Gemini 渠道（`BULLMODEL_API_KEY`），附免 Key 实时比价、$1 预算估算与配置工具（MIT）
