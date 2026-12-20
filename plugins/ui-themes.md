@@ -82,6 +82,7 @@
 - [dsh-fluent-korean](https://github.com/mubaid/dsh-fluent-korean) — 可切换的韩语输出风格。
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) — 提示词模板库：分类、收藏、搜索及变量填充。 ⭐1 · `dsh plugin --profile web add dsh-prompt-hub`
 - [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) — 研究会话图谱，支持分支、会话汇合与知识卡片。 ⭐9 · `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5`
+- [dsh-session-queue-marker](https://github.com/nuoiosa/dsh-session-queue-marker) — 为侧边栏中排队等待模型流的会话显示沙漏、等待后台任务的会话显示暂停条，替代原生转圈。 · `dsh plugin --profile web add github:nuoiosa/dsh-session-queue-marker`
 
 <!-- nav:start -->
 ---
