@@ -46,6 +46,7 @@
 - [dsh-adapt-packs](https://github.com/LUgABeEEE/dsh-adapt-packs) — 移动端适配包与兼容列表。 ⭐2 · `dsh plugin add dsh-adapt-packs`
 - [Rowel](https://github.com/0x5446/rowel) — DSH 原生 iPhone 客户端。 远程客户端，核查设备配对与授权。 ⭐6
 - [DSH-Mobile-Agent-Remote](https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote) — 手机端远程连接 DSH Agent。 远程任务与审批，部署前核查鉴权。 ⭐2
+- [dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) — 远程访问与端到端加密多机对等组网：通过手机 PWA 远程操控和审批 DSH 会话，支持锁屏 Web Push，可在配对电脑之间共享会话，机器无需公网 IP。
 
 <!-- nav:start -->
 ---
