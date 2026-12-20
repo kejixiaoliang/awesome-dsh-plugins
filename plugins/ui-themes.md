@@ -82,6 +82,7 @@
 - [dsh-fluent-korean](https://github.com/mubaid/dsh-fluent-korean) — 可切换的韩语输出风格。
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) — 提示词模板库：分类、收藏、搜索及变量填充。 ⭐1 · `dsh plugin --profile web add dsh-prompt-hub`
 - [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) — 研究会话图谱，支持分支、会话汇合与知识卡片。 ⭐9 · `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5`
+- [dsh-widescreen-chat](https://github.com/asknico/dsh-widescreen-chat) — 移除 DSH 对话页 920px 的内容宽度上限，让正文、输入框与停靠卡片铺满整列；关闭插件后恢复官方宽度。 · `dsh plugin --profile web add dsh-widescreen-chat`
 
 <!-- nav:start -->
 ---
