@@ -87,3 +87,6 @@
 ---
 ← [上一类: 🔌 MCP 接入](mcp.md) · [返回目录](../README.md) · [下一类: 🖥️ 桌面端 / TUI / 移动端](desktop-tui-mobile.md) →
 <!-- nav:end -->
+- [dsh-turn-rail](https://github.com/DDNdles/dsh-turn-rail) — 原生风格按天分组的轮次导航轨，便于在长对话中快速定位与跳转 · `dsh plugin add @ddnoodles/dsh-turn-rail`
+- [dsh-followups](https://github.com/DDNdles/dsh-followups) — 在每条完成回复下方生成上下文相关的追问建议按钮 · `dsh plugin add @ddnoodles/dsh-followups`
+- [dsh-active-top](https://github.com/DDNdles/dsh-active-top) — 自动将正在运行的活跃会话及其所属项目置顶到侧边栏顶部 · `dsh plugin add @ddnoodles/dsh-active-top`
