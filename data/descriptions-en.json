@@ -578,6 +578,8 @@
  "lamost423/dsh-maze": "Execution maze with agent timelines, tool and token data, deterministic analysis and session comparisons.",
  "frederico-kluser/dsh-orquestrator": "Configure subagent models, reasoning-effort ceilings and output-token caps.",
  "12we21/cute-fat-fish-pet": "Animated blue-haired desktop pet with chat and optional screen interaction. Optional screen interaction has privacy implications; review permissions.",
+ "fubai-fenzhi/dsh-bilibili-upload": "Upload and edit Bilibili videos from a DSH conversation: title, description, tags, cover, partition and visibility via the Bilibili web API.",
+ "fubai-fenzhi/dsh-whale-console": "One-click console for a local desktop pet, local voice and local model: start or stop the whale-girl companion from DSH.",
  "iamlieutenant/dsh-tool-user-memory": "Local Markdown user and project memory with history, archiving and migration rollback.",
  "skyjjgw/dsh-version-guard": "Plugin version and profile snapshots with a recovery page for rollback after startup failures.",
  "weibaohui/dsh-favorites": "Session bookmarks with folders, notes, session resumption and fork relationships.",
