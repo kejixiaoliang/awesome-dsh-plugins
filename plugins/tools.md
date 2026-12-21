@@ -46,6 +46,7 @@
 - [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) — CBM 自动刷新工具。
 - [gis-workbench](https://github.com/yinchuanqi/gis-workbench) — 基于 MapLibre GL JS 的 GIS 工作台。 ⭐3 · `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14`
 - [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) — DSH 会话删除管理。 涉及永久删除会话，操作前备份。 ⭐4
+- [ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens) — 在右侧栏索引本机的 TypeScript、JavaScript、Python、Go、Rust 代码库，列出一处改动会影响的调用方、路由和测试，并找出循环依赖（闭源，免费用 5 次后付费）。 `dsh plugin --profile web add dsh-archlens`
 
 <!-- nav:start -->
 ---
