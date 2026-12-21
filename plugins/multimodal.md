@@ -30,3 +30,4 @@
 ---
 ← [上一类: 🧠 上下文 / 记忆](context-memory.md) · [返回目录](../README.md) · [下一类: 🔁 工作流 / 自动化](workflow-automation.md) →
 <!-- nav:end -->
+- [dsh-office-annotate](https://github.com/DDNdles/dsh-office-annotate) — 在 Office 与 PDF 文档预览中框选区域并直接发起修改批注请求 · `dsh plugin add @ddnoodles/dsh-office-annotate`
