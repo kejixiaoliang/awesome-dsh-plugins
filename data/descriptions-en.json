@@ -644,6 +644,7 @@
  "gtilor/dsh-session-delete": "DSH session deletion management. Session deletion can be permanent; back up first.",
  "jam2h/dsh-sidecar": "Side chats grounded in a compressed main-thread catalog.",
  "oscar-williams/dsh-deepcanary": "Monitoring and notifications for DSH.",
+ "fubai-fenzhi/dsh-qqmail": "Bring multiple mailboxes (QQ, 139, ...) into one DSH entry: list, search, read, archive by rule, mark read, deduplicate, send, and get a daily digest.",
  "cndoin/dsh-service-check": "Check DSH host-service injection and method calls, scaffold plugins and audit repository links.",
  "0x5446/rowel": "Native iPhone client for DSH. Remote client: review device pairing and authorization.",
  "veritaswiki/dsh-expert-panel": "Multi-expert agent analysis panel.",
