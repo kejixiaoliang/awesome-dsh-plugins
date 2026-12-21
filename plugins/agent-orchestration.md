@@ -29,6 +29,8 @@
 - [LMTAgent](https://github.com/ECCVIK/LMTAgent) — 多 Agent 编排与协作。 ⭐2 · `dsh plugin add github:ECCVIK/LMTAgent`
 - [dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) — 主会话向独立后台子会话派发任务，报告自动回流。 ⭐5
 - [dsh-science-plugin](https://github.com/SPYfighting/dsh-science-plugin) — DSH 科研工作台。 · `dsh plugin --profile web add dsh-science-plugin@latest`
+- [dsh-team-room](https://github.com/fubai-fenzhi/dsh-team-room) — DSH 团队协作室：聊天、任务、发布请求、成员、归属与未读回执，并唤醒空闲会话
+- [dsh-session-admin](https://github.com/fubai-fenzhi/dsh-session-admin) — 会话管理工具：给 agent 提供会话重命名、归档、Agent Teams 开关与清理/置顶/排序，走 Host 会话服务，带审计与回滚 · `dsh plugin --profile web add @fubai-fenzhi/dsh-session-admin`
 
 <!-- nav:start -->
 ---
