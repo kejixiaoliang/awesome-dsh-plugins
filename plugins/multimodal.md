@@ -26,6 +26,7 @@
 - [dsh-agnes-image](https://github.com/SZTMBABY/dsh-agnes-image) — 图像和视频生成插件。 ⭐10
 - [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) — 视频生成与处理插件。 ⭐13 · `dsh plugin --profile web add dsh-lovideo`
 
+- [SimpleDSHPlugins](https://github.com/SimpleAI2026/SimpleDSHPlugins) — 一个仓库里的两个 DSH 插件：MyCreatorPlugin 是图片、视频、灵感、游戏和小说创作工作台；Star500Plugin 是列出 GitHub Stars 大于 500 插件的精选面板。
 <!-- nav:start -->
 ---
 ← [上一类: 🧠 上下文 / 记忆](context-memory.md) · [返回目录](../README.md) · [下一类: 🔁 工作流 / 自动化](workflow-automation.md) →
