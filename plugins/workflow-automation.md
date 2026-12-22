@@ -44,7 +44,8 @@
 - [dsh-expert-panel](https://github.com/veritaswiki/dsh-expert-panel) — 多专家 Agent 分析面板。 · `dsh plugin --profile web add dsh-expert-panel`
 - [dsh-ai-review](https://github.com/lmx494/dsh-ai-review) — 用异源模型审查代码、文档和方案，输出带证据的结构化结论。 ⭐1 · `dsh plugin --profile web add dsh-ai-review`
 
-<!-- nav:start -->
+- [credit-board](https://github.com/l-da-da/credit-board) — 每日自动签到 WorkBuddy / 豆包（多账号）/ CodeArts，四家额度汇总到 DSH 侧边栏看板；CDP 界面自动化，不改客户端文件，账号不一致标红 · 安装：clone 后运行 install.ps1（会注册计划任务并替换插件 checkinDir）
+`n<!-- nav:start -->
 ---
 ← [上一类: 👁️ 多模态 / 视觉](multimodal.md) · [返回目录](../README.md) · [下一类: 📡 通知 / 渠道 / 远程](notifications-channels.md) →
 <!-- nav:end -->
