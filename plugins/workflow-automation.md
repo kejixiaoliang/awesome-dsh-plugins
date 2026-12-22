@@ -48,3 +48,5 @@
 ---
 ← [上一类: 👁️ 多模态 / 视觉](multimodal.md) · [返回目录](../README.md) · [下一类: 📡 通知 / 渠道 / 远程](notifications-channels.md) →
 <!-- nav:end -->
+- [dsh-workflow](https://github.com/DDNdles/dsh-workflow) — 基于 SQLite 的强类型持久化多智能体动态工作流引擎，支持依赖图调度、审批检查点与断点续跑 · `dsh plugin add @ddnoodles/dsh-workflow`
+- [dsh-grill-me](https://github.com/DDNdles/dsh-grill-me) — 交互式 /grill-me 需求访谈工作流，通过结构化选择题在编码前逐项对齐设计决策 · `dsh plugin add @ddnoodles/dsh-grill-me`
