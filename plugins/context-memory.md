@@ -63,6 +63,8 @@
 - [dsh-sieve](https://github.com/Sev7eEn7/dsh-sieve) — 过滤工具输出、裁剪陈旧上下文并按需披露技能。 ⭐102 · `dsh plugin --profile web add dsh-sieve@0.4.1`
 - [qing-self](https://github.com/malabananclauss-rgb/qing-self) — 跨模型延续的分层记忆、判断卡与会话交接包。
 
+- [recallnest](https://github.com/pu-han/recallnest) — 给 DeepSeek Harness 的本地长期记忆：16 个模型工具、4 路召回（关键词/实体/向量/图扩展）、自动召回注入、衰减与巩固、审计链与静态加密，数据留在本机。 ⭐4 · `dsh plugin --profile web add @pu-han/recallnest`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🤖 Agent 编排 / 多 Agent](agent-orchestration.md) · [返回目录](../README.md) · [下一类: 👁️ 多模态 / 视觉](multimodal.md) →
