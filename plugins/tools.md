@@ -51,3 +51,6 @@
 ---
 ← [上一类: 🏛️ 官方核心与元项目](official-meta.md) · [返回目录](../README.md) · [下一类: 🧩 技能类 Skills](skills.md) →
 <!-- nav:end -->
+- [Better-DeepSeek-Harness](https://github.com/DDNdles/Better-DeepSeek-Harness) — 一站式 21 合一插件套件，内置 Cordis 子 Fiber 故障隔离、单模块热开关、统一反馈弹窗与插件页自动更新 · `dsh plugin add better-deepseek-harness`
+- [dsh-toolsearch](https://github.com/DDNdles/dsh-toolsearch) — 按需延迟工具检索与懒加载 Schema 插件，降低海量工具场景下的上下文开销 · `dsh plugin add @ddnoodles/dsh-toolsearch`
+- [dsh-clean](https://github.com/DDNdles/dsh-clean) — 面向 DeepSeek Harness 配置、缓存与日志的本地磁盘占用分析与安全清理工具 · `dsh plugin add @ddnoodles/dsh-clean`
