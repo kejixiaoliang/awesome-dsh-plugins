@@ -34,3 +34,4 @@
 ---
 ← [上一类: 🖥️ 桌面端 / TUI / 移动端](desktop-tui-mobile.md) · [返回目录](../README.md) · [下一类: 🧠 上下文 / 记忆](context-memory.md) →
 <!-- nav:end -->
+- [dsh-orchestrator](https://github.com/DDNdles/dsh-orchestrator) — 双模型规划与执行编排插件，提供只读规划、同轮交接、有界重规划与原生输入框控制栏 · `dsh plugin add @ddnoodles/dsh-orchestrator`
