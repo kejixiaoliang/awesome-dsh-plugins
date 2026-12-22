@@ -82,3 +82,5 @@
 ---
 ← [上一类: 🌐 浏览器 / 搜索](browser-search.md) · [返回目录](../README.md) · [下一类: 🎮 娱乐 / 其他](fun-other.md) →
 <!-- nav:end -->
+- [dsh-model-hub](https://github.com/DDNdles/dsh-model-hub) — 重构的模型设置中心，支持思考模式与多模态能力自动识别，并内置 11 个 Magpie 本地反代适配器 · `dsh plugin add @ddnoodles/dsh-model-hub`
+- [dsh-agent-md](https://github.com/DDNdles/dsh-agent-md) — 原生通用设置编辑器，用于直接管理注入会话的 AGENTS.md 与 CLAUDE.md 指令文件 · `dsh plugin add @ddnoodles/dsh-agent-md`
