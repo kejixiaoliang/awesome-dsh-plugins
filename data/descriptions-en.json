@@ -603,7 +603,7 @@
  "westanke/dsh-remote-bridge": "Remote connection bridge and deployment tooling for DSH. Remote file/device access and authentication require deployment review.",
  "lequait/dsh-context-rescue": "Context overflow recovery and model-free compaction.",
  "waspqj/dsh-study-mode": "Study mode with an agent preset and knowledge-base sidebar.",
- "oakcoderx/solopup-memory": "MIT text-memory plugin for DSH (0.32.0): recalls current workspace instructions with original-message sources, applicable exceptions and correction history across sessions. Check the host version first (0.3.0-rc.1/rc.2 declared supported; rc.4 not yet declared supported).",
+ "oakcoderx/solopup-memory": "MIT text-memory plugin for DSH (0.32.0): recalls current workspace instructions with original-message sources, applicable exceptions and correction history across sessions. Check the host version first (official rc.4 Linux Web install/start/restart smoke passed; memory reads/writes, live-model delivery and physical-device connectivity untested).",
  "lugabeeee/dsh-adapt-packs": "Mobile adaptation packs and compatibility list.",
  "shawnren57/omni-learning-anything": "Agent Skill for personalized learning plans and illustrated daily lessons via DSH's native skill directory.",
  "shawnren57/dsh-whale-trail": "Whale Trail: local achievements, marine collectibles and a pixel aquarium.",
