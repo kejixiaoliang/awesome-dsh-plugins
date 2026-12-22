@@ -39,6 +39,7 @@
 - [dsh-mishu](https://github.com/AIcivilization/dsh-mishu) — 小秘书：GitHub 通知分诊与到期事项提醒。 自动处理 GitHub 通知与事项，需核查凭据和关闭权限。 ⭐2
 - [dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary) — DSH 监测和通知插件。 ⭐153 · `dsh plugin --profile web add dsh-deepcanary@0.2.0-rc.3`
 - [dsh-phone](https://github.com/opentandem/dsh-phone) — 通过手机向 DSH 发送任务。 远程连接与后台 Runner 涉及权限。 ⭐1
+- [dsh-qqmail](https://github.com/fubai-fenzhi/dsh-qqmail) — 把 QQ/139 等多个邮箱合到一个入口：列出、搜索、按规则归档、标已读、去重、发信，并给每日摘要
 
 <!-- nav:start -->
 ---
