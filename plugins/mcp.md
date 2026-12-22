@@ -16,6 +16,7 @@
 - [dsh-mcp-skills-board](https://github.com/JasperPengC/dsh-mcp-skills-board) — 集中管理 DSH 的 MCP 与技能。 ⭐3 · `dsh plugin --profile desktop add dsh-mcp-skills-board`
 - [callai-seo-mcp](https://github.com/hanshengcc/callai-seo-mcp) — SEO 相关 MCP 工具。 ⭐1 · `dsh plugin --profile web add @callaiapi/seo`
 - [dsh-mcp-station](https://github.com/WilShi/dsh-mcp-station) — 聚合 MCP 市场与管理入口。 第三方插件安装前请审查来源。
+- [dsh-blootrue](https://github.com/bloolab/dsh-blootrue) — 接入 BlooTrue 的 MCP 服务：查看你的评价组件，获取适合你网站的嵌入代码并放入页面（OAuth 登录）。
 
 <!-- nav:start -->
 ---
