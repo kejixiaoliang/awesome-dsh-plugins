@@ -51,7 +51,7 @@
 - [dsh-ctx-budget](https://github.com/LUgABeEEE/dsh-ctx-budget) — 上下文预算审计和压缩辅助。 ⭐1
 - [dsh-context-rescue](https://github.com/Lequait/dsh-context-rescue) — 上下文超窗后的急救和无额外模型折叠。 ⭐2
 - [dsh-study-mode](https://github.com/waspqj/dsh-study-mode) — 学习模式：Agent 预设与知识库侧栏。 ⭐1 · `dsh plugin --profile web add dsh-study-mode`
-- [solopup-memory](https://github.com/OakcoderX/solopup-memory) — MIT 许可的 DSH 文字记忆插件（0.32.0）：跨会话按工作区找回带原话出处的现行约定、适用例外和修订记录；请先核对宿主版本（0.3.0-rc.1/rc.2 已声明支持，rc.4 尚未声明支持）。 ⭐3 · `dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts`
+- [solopup-memory](https://github.com/OakcoderX/solopup-memory) — MIT 许可的 DSH 文字记忆插件（0.32.0）：跨会话按工作区找回带原话出处的现行约定、适用例外和修订记录；请先核对宿主版本（官方 rc.4 Linux Web 安装、启动和重启冒烟测试通过，实际记忆读写、真实模型与手机真机仍待测）。 ⭐3 · `dsh plugin --profile desktop add solopup-memory@0.32.0 --ignore-scripts`
 - [ai-context-doctor](https://github.com/WJDdidi-1/ai-context-doctor) — 检查代码代理读取上下文时可能涉及的敏感或不必要文件。 ⭐1
 - [task-passport](https://github.com/dongsheng123132/task-passport) — 任务上下文与交接信息管理。 ⭐10 · `dsh plugin --profile web add task-passport@0.3.2`
 - [dsh-docsmint](https://github.com/HiAi-gg/dsh-docsmint) — 文档与知识工作区。 ⭐1 · `dsh plugin --profile web add @hiai-gg/dsh-docsmint`
