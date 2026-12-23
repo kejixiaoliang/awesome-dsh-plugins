@@ -77,6 +77,7 @@
 - [dsh-oauth](https://github.com/DSHJJJ/dsh-oauth) — DSH Web 第三方 OAuth/OIDC 登录与账号白名单。 涉及登录认证，生产部署前需独立安全审查。
 - [beforewrite](https://github.com/caishengshuo/beforewrite) — 写盘前保存文件版本，支持差异查看和回滚。 ⭐1
 - [dsh-plugins-hub](https://github.com/maryasov/dsh-plugins-hub) — 插件市场侧栏与 Agent 搜索、详情、安装工具。 package.json 声明 MIT，独立许可证文件待补；第三方安装来源需核查。
+- [dsh-official-capabilities](https://github.com/SeeYangZhi/dsh-official-capabilities) — 集中发现并管理 DSH 官方可选和按需能力，包括默认隐藏的 Execution Host，支持确认后启用、停用或安装。 · `dsh plugin --profile desktop add github:SeeYangZhi/dsh-official-capabilities`
 
 <!-- nav:start -->
 ---
