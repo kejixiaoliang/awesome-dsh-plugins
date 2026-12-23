@@ -29,6 +29,7 @@
 - [LMTAgent](https://github.com/ECCVIK/LMTAgent) — 多 Agent 编排与协作。 ⭐2 · `dsh plugin add github:ECCVIK/LMTAgent`
 - [dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) — 主会话向独立后台子会话派发任务，报告自动回流。 ⭐5
 - [dsh-science-plugin](https://github.com/SPYfighting/dsh-science-plugin) — DSH 科研工作台。 · `dsh plugin --profile web add dsh-science-plugin@latest`
+- [SideChat Plus](https://github.com/leliu/dsh-sidechat-plus) — 在 Harness Desktop 中把选中的内容交给侧聊或分支处理，按投递记录追踪回信并返回来源会话。
 
 <!-- nav:start -->
 ---
