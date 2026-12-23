@@ -29,6 +29,7 @@
 - [LMTAgent](https://github.com/ECCVIK/LMTAgent) — 多 Agent 编排与协作。 ⭐2 · `dsh plugin add github:ECCVIK/LMTAgent`
 - [dsh-mini-superagent](https://github.com/wychmod/dsh-mini-superagent) — 主会话向独立后台子会话派发任务，报告自动回流。 ⭐5
 - [dsh-science-plugin](https://github.com/SPYfighting/dsh-science-plugin) — DSH 科研工作台。 · `dsh plugin --profile web add dsh-science-plugin@latest`
+- [dsh-better-team](https://github.com/xyh892/dsh-better-team) — 为 DeepSeek Harness 的智能团队补上生命周期可靠性控制：停止时级联收掉整棵子树、失败成员自动复活、父回合等待子任务、额度耗尽或持续限流时整树切换备用模型，以及卡住任务回收。 · `dsh plugin --profile web add dsh-better-team`
 
 <!-- nav:start -->
 ---
