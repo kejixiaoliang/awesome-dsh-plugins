@@ -1,4 +1,7 @@
 {
+ "12lai12/dsh-bulk-session-delete": "Real session deletion for DSH on Windows: single or bulk delete lands in the Recycle Bin with one-click restore, child sessions cascade, running sessions stay protected.",
+ "12lai12/dsh-doc-write-gate": "Write gate for long-lived documents: enforces a per-file format contract on write/edit/apply_patch in the tool pipeline; non-conforming structural additions are rejected atomically with an error code and fix hint; relaxations are human-only.",
+ "12lai12/dsh-plugin-doc-work": "DSH installer for the doc-work office skill (Word/PPT/Excel/PDF): template filling, conversion, batch edits and deliverable checks, with real MS Office and WPS measurement on Windows.",
  "acidgr/dsh-web-mobile-fix": "Mobile layout fixes for the Web UI on narrow screens: full-screen settings panel, one-row plugin nav, full-screen sidebar, centered popups, icon-only session-log button.",
  "acidgr/dsh-web-lan-access": "LAN/remote access for the Web UI: injects a crypto.randomUUID polyfill on plain-HTTP origins so the frontend survives LAN or Tailscale IP direct links.",
  "bernardxu123/dsh-mobile-gate": "LAN mobile gateway: isolated child-process reverse proxy with first-visit approval, per-device token binding, rate limiting, and mobile layout injection (compact composer pills, randomUUID polyfill).",
