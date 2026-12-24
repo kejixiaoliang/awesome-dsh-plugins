@@ -18,7 +18,7 @@
 - [dsh-tool-search](https://github.com/vibeinging/dsh-tool-search) — 按 agent 的按需工具发现 + 渐进式 schema 披露 ⭐1 · `dsh plugin add @deepseek-ai/dsh-tool-search`
 - [dsh-custom-tool](https://github.com/omdsh-dev/dsh-custom-tool) — 用 Monaco 编辑器创建/管理沙箱化自定义 JS 工具 ⭐23 · `dsh plugin add dsh-custom-tool`
 - [dsh-bash-encoding](https://github.com/lhh010/dsh-bash-encoding) — 自动识别并解码 Bash 输出编码（UTF-16LE/UTF-8/GBK），修中文乱码 ⭐9
-- [dsh-at-file](https://github.com/omdsh-dev/dsh-at-file) — Codex 风格 `@file` 文件引用，输入框里直接搜索并引用工作区文件 ⭐583 · `dsh plugin add dsh-at-file`
+- [dsh-at-file](https://github.com/omdsh-dev/dsh-at-file) — Codex 风格 `@file` 文件引用，输入框里直接搜索并引用工作区文件 ⭐584 · `dsh plugin add dsh-at-file`
 - [dsh-wikilink](https://github.com/zhaoscsc/dsh-wikilink) — Obsidian 风格 `[[wikilink]]` 提及：模糊搜索笔记标题并附加内容 ⭐2 · `dsh plugin add dsh-wikilink`
 - [dsh-safe-delete](https://github.com/Qintsg/dsh-safe-delete) — 安全删除：移入回收站/暂存区而非永久删除，支持恢复（已归档，仅供参考） ⭐1
 - [dsh-bisect-debug](https://github.com/PangYiMing/dsh-bisect-debug) — 二分法定位 bug 根因（代码/边界/commit） ⭐1 · `dsh plugin add dsh-bisect-debug`
@@ -44,7 +44,7 @@
 - [dsh-atlas](https://github.com/jameswatt139240-crypto/dsh-ATLAS) — 输入框 @ 引用文件行范围、技能、插件和仓库，预估引用 Token。 · `dsh plugin --profile web add github:jameswatt139240-crypto/dsh-ATLAS`
 - [artifact-space](https://github.com/majestyjun/artifact-space) — Agent 产物的集中查看与管理。 · `dsh plugin add @xxjxx/artifact-space`
 - [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) — CBM 自动刷新工具。
-- [gis-workbench](https://github.com/yinchuanqi/gis-workbench) — 基于 MapLibre GL JS 的 GIS 工作台。 ⭐3 · `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14`
+- [gis-workbench](https://github.com/yinchuanqi/gis-workbench) — 基于 MapLibre GL JS 的 GIS 工作台。 ⭐4 · `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14`
 - [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) — DSH 会话删除管理。 涉及永久删除会话，操作前备份。 ⭐6
 
 <!-- nav:start -->
