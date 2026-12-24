@@ -28,6 +28,7 @@
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) — DSH 技能管理工具。 ⭐2 · `dsh plugin add dsh-skills-tools`
 - [dsh-skill-starter](https://github.com/ymck-x/dsh-skill-starter) — 基础技能与中文工程流程技能管理。 ⭐2 · `dsh plugin --profile desktop add dsh-skill-starter`
 - [dsh-mole (Mole)](https://github.com/tw93/Mole) — Mole 官方 DSH 磁盘清理技能，支持占用分析、清理预览及健康状态（星数为整个 Mole 仓库）。 涉及磁盘清理，仅在确认预览后执行。 ⭐78959
+- [dsh-plugin-doc-work](https://github.com/12lai12/dsh-plugin-doc-work) — doc-work 办公文档技能（Word/PPT/Excel/PDF）一键安装载体：套模板排版、格式转换、批量修改、交付核验，Office 与 WPS 双通道实量（Windows） · `dsh plugin add dsh-plugin-doc-work`
 
 <!-- nav:start -->
 ---
