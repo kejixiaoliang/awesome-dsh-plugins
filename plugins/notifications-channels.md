@@ -22,6 +22,7 @@
 
 - [dsh-bell-notify](https://github.com/Laplace-bit/dsh-bell-notify) — 生命周期事件铃声 + 右下角呼吸状态点（Web Audio 合成，零音频文件，可上传自定义音） ⭐5 · `dsh plugin add github:Laplace-bit/dsh-bell-notify`
 - [task-chime](https://github.com/Abel-86/task-chime) — 审批/权限请求与任务完成提示音，GUI 设置中可自定义声音、音量与冷却 · `dsh plugin add task-chime`
+- [dsh-reminder-macos-ios](https://github.com/nuoiosa/dsh-reminder-macos-ios) — 会话回合结束而你不在 DSH 时,通过 macOS Reminders(经 iCloud 同步到 iPhone)提醒你;合并提醒、已读取消、到期自动删除 · `dsh plugin --profile web add github:nuoiosa/dsh-reminder-macos-ios`
 
 ## 远程 / 集成 / 分享
 
