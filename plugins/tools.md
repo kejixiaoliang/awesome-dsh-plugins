@@ -40,7 +40,6 @@
 ## 社区投稿 / Community additions (2026-12)
 
 - [dsh-favorites](https://github.com/weibaohui/dsh-favorites) — 会话收藏夹：文件夹、备注、继续会话及分支关系管理。 ⭐2 · `dsh plugin --profile web add @weibaohui/dsh-favorites`
-- [dsh-model-priority](https://github.com/mengge237/dsh-model-priority) — 调整模型列表的显示优先级和顺序。 ⭐1 · `dsh plugin --profile web add github:mengge237/dsh-model-priority`
 - [dsh-atlas](https://github.com/jameswatt139240-crypto/dsh-ATLAS) — 输入框 @ 引用文件行范围、技能、插件和仓库，预估引用 Token。 · `dsh plugin --profile web add github:jameswatt139240-crypto/dsh-ATLAS`
 - [artifact-space](https://github.com/majestyjun/artifact-space) — Agent 产物的集中查看与管理。 · `dsh plugin add @xxjxx/artifact-space`
 - [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) — CBM 自动刷新工具。
