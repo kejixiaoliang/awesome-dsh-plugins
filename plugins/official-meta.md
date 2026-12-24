@@ -4,7 +4,7 @@
 
 ## 官方
 
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — 官方核心仓库：「一切皆插件」，Cordis 驱动 ⭐299784
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — 官方核心仓库：「一切皆插件」，Cordis 驱动 ⭐299819
 - [deepseek-ai/awesome-deepseek-agent](https://github.com/deepseek-ai/awesome-deepseek-agent) — 官方 Agent 精选列表 ⭐6564
 - 官方插件开发文档：[架构](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/architecture.zh.md) · [Cordis 入门](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/cordis-primer.zh.md) · [第一个插件](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/index.zh.md) · [打包安装](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/user/develop/basic/publish.zh.md)
 
@@ -12,7 +12,7 @@
 
 ## 社区目录 / awesome 列表
 
-- [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) — 社区精选列表（105 插件 + 站点 + 徽章） ⭐27077
+- [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) — 社区精选列表（105 插件 + 站点 + 徽章） ⭐27080
 - [bruc3van/awesome-dsh-plugin](https://github.com/bruc3van/awesome-dsh-plugin) — 「30 秒找到适合你的插件」，带场景说明 + 505 全量快照 ⭐548
 - [0xsline/awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) — DSH 生态精选：插件/工具/基础设施 ⭐1456
 - [AdamPlatin123/awesome-dsh-plugins](https://github.com/AdamPlatin123/awesome-dsh-plugins) — 目录 + **每日兼容性雷达**（四维检查 + 运行实测） ⭐1507
