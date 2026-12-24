@@ -65,7 +65,7 @@
 - [dsh-tool-indent](https://github.com/Asheep233/dsh-tool-indent) — 工具调用统一缩进，可调摘要灰度与行间距。 ⭐1 · `dsh plugin --profile web add github:Asheep233/dsh-tool-indent`
 - [dsh-aide](https://github.com/PrismScopes/dsh-aide) — AI 与 IDE 集成工作台。 ⭐2 · `dsh plugin --profile web add dsh-aide`
 - [dsh-boot-sequence-NICE](https://github.com/gxz19940730-blip/dsh-boot-sequence-NICE) — 可配置 DSH 启动画面，播放自定义视频及图片序列。 ⭐1 · `dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE`
-- [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) — 输入框括号引号配对、选中环绕和词语/文件补全。 ⭐1
+- [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) — 输入框括号引号配对、选中环绕和词语/文件补全。 ⭐1 · `dsh plugin --profile web add dsh-composer-ease`
 - [dsh-sidebar-tidy](https://github.com/weibaohui/dsh-sidebar-tidy) — 侧栏收纳和整理。 ⭐1 · `dsh plugin --profile web add @weibaohui/dsh-sidebar-tidy`
 - [dsh-usage-chart](https://github.com/Max-Samson/dsh-usage-chart) — 模型使用量与消耗统计图表。 ⭐9 · `dsh plugin --profile web add dsh-usage-chart`
 - [dsh-sidebar-density](https://github.com/LUgABeEEE/dsh-sidebar-density) — 调整 DSH 侧栏列表密度和布局。 ⭐1
