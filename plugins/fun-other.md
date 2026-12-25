@@ -61,6 +61,8 @@
 - [蓝毛小女仆 (cute-fat-fish-pet)](https://github.com/12we21/cute-fat-fish-pet) — 蓝毛小女仆桌宠：动画、陪聊及可选的屏幕互动。 可选屏幕互动涉及隐私，请核查权限。 ⭐45
 - [ui-muyu](https://github.com/TongY1n/ui-muyu) — 可拖拽、点击敲击并累计功德的赛博木鱼。 ⭐2 · `dsh plugin --profile web add github:TongY1n/ui-muyu`
 - [dsh-game-market](https://github.com/heswy/dsh-game-market) — DSH 游戏市场与娱乐扩展。 ⭐1 · `dsh plugin add dsh-game-market`
+- [dsh-bilibili-upload](https://github.com/fubai-fenzhi/dsh-bilibili-upload) — 在对话里上传和编辑 B 站视频：标题、简介、标签、封面、分区与可见性，走 B 站 Web API
+- [dsh-whale-console](https://github.com/fubai-fenzhi/dsh-whale-console) — 鲸鱼娘控制台：一键启动/关闭本地桌宠、本地语音与本地模型
 
 <!-- nav:start -->
 ---
