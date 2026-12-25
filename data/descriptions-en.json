@@ -89,6 +89,8 @@
  "penguin-oo/dsh-bookmarks": "Bookmark assistant replies with notes and tags; browse every bookmark in one cross-session center and export to Markdown.",
  "anionex/dsh-turn-rewind": "Rewind conversation and workspace state, powered by a persistent Change Ledger.",
  "jesse-njx/dsh-crosstalk": "Cross-session messaging for DSH: any session on the machine can list and message any other, Claude Code-style, via a local heartbeat registry and inbox.",
+ "fubai-fenzhi/dsh-team-room": "Team room for DSH: shared chat, tasks, release requests, members, ownership with conflict flags and unread receipts, plus idle-session wake-up.",
+ "fubai-fenzhi/dsh-session-admin": "Session administration for DSH agents: rename, archive, Agent Teams toggle, sweep, pin and reorder via the host session service, with audit and rollback.",
  "dongsheng123132/task-passport": "Task context and handoff information management.",
  "lesliewylie/dsh-task-relay": "Cross-session task queue with handoff notes: sessions and subagents push, claim, complete and cancel tasks on a shared file-backed queue, and leave a handoff summary for whoever picks up next.",
  "hellodigua/dsh-share": "Share your conversations with one click.",
