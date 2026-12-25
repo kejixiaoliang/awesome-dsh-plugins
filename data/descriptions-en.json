@@ -668,5 +668,8 @@
  "opentandem/dsh-phone": "Send DSH tasks from a phone. Remote connection and background runner involve permissions.",
  "corsenai/deepseek-harness-connector": "Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs.",
  "caishengshuo/beforewrite": "Save file versions before writes, with diffs and rollback.",
+ "fubai-fenzhi/dsh-publish-helper": "Publishing assistant for DSH plugins: discover plugins by topic, check listing readiness, generate submission artifacts, run preflight, and publish or recall npm releases.",
+ "fubai-fenzhi/dsh-gate": "Deterministic gates driven by gates.json: PASS/FAIL with failure codes for publish and alignment checks; bundles the gate and grill-me skills.",
+ "fubai-fenzhi/dsh-capability-index": "Capability index for DSH: one tool plus an on-demand skill that list installed plugins' tools and skills, so agents reuse existing capabilities first.",
  "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources."
 }
