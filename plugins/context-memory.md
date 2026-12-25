@@ -62,6 +62,7 @@
 - [dsh-session-continuity](https://github.com/ymck-x/dsh-session-continuity) — 向新会话注入上一会话的简短接续指针。 ⭐4
 - [dsh-sieve](https://github.com/Sev7eEn7/dsh-sieve) — 过滤工具输出、裁剪陈旧上下文并按需披露技能。 ⭐102 · `dsh plugin --profile web add dsh-sieve@0.4.1`
 - [qing-self](https://github.com/malabananclauss-rgb/qing-self) — 跨模型延续的分层记忆、判断卡与会话交接包。
+- [dsh-procedures](https://github.com/fubai-fenzhi/dsh-procedures) — 按报错触发的经验卡库：命中即注入一行提示，随包带写卡、校验与多平台上架技能 · `dsh plugin --profile web add dsh-procedures`
 
 <!-- nav:start -->
 ---
