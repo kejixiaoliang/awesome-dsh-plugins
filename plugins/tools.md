@@ -46,6 +46,7 @@
 - [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) — CBM 自动刷新工具。
 - [gis-workbench](https://github.com/yinchuanqi/gis-workbench) — 基于 MapLibre GL JS 的 GIS 工作台。 ⭐4 · `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14`
 - [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) — DSH 会话删除管理。 涉及永久删除会话，操作前备份。 ⭐6
+- [dsh-bulk-session-delete](https://github.com/12lai12/dsh-bulk-session-delete) — DSH 会话批量真删除（Windows）：删除落系统回收站一键还原，批量面板、子会话级联、运行中会话保护 · `dsh plugin add dsh-bulk-session-delete`
 
 <!-- nav:start -->
 ---
