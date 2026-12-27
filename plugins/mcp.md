@@ -21,3 +21,4 @@
 ---
 ← [上一类: 🧩 技能类 Skills](skills.md) · [返回目录](../README.md) · [下一类: 🎨 Web UI / 皮肤 / 主题](ui-themes.md) →
 <!-- nav:end -->
+- [dsh-keen](https://github.com/bsbofmusic/dsh-keen) — 零运行时 stdio MCP 桥接插件，为 DSH 接入 keen 只读 Rust Markdown 记忆库检索。
