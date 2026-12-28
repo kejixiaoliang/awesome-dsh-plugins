@@ -62,7 +62,7 @@
 - [dsh-session-continuity](https://github.com/ymck-x/dsh-session-continuity) — 向新会话注入上一会话的简短接续指针。 ⭐4
 - [dsh-sieve](https://github.com/Sev7eEn7/dsh-sieve) — 过滤工具输出、裁剪陈旧上下文并按需披露技能。 ⭐102 · `dsh plugin --profile web add dsh-sieve@0.4.1`
 - [qing-self](https://github.com/malabananclauss-rgb/qing-self) — 跨模型延续的分层记忆、判断卡与会话交接包。
-- [dsh-memory-tracks](https://github.com/abckfc4/dsh-memory-tracks) — 本地优先的多轨记忆：原话自动落盘、压缩后仍可按 rid 一字不差取回原文，事实带出处引用，附日记与反思、对话压缩（v1.3.0）及可选本地语义检索。 · `dsh plugin --profile desktop add dsh-memory-tracks`
+- [dsh-memory-tracks](https://github.com/abckfc4/dsh-memory-tracks) — 本地优先的多轨记忆：原话自动落盘、压缩后仍可按 rid 一字不差取回原文，事实带出处引用，附日记与反思、对话压缩（v1.3.0）及可选本地语义检索。 原话以明文 JSONL 存于本机；full 档对话压缩默认会把被压缩会话发给所配置的模型，可能产生费用（可关闭）。 · `dsh plugin --profile desktop add dsh-memory-tracks`
 
 <!-- nav:start -->
 ---
