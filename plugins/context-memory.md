@@ -63,6 +63,8 @@
 - [dsh-sieve](https://github.com/Sev7eEn7/dsh-sieve) — 过滤工具输出、裁剪陈旧上下文并按需披露技能。 ⭐102 · `dsh plugin --profile web add dsh-sieve@0.4.1`
 - [qing-self](https://github.com/malabananclauss-rgb/qing-self) — 跨模型延续的分层记忆、判断卡与会话交接包。
 
+- [dsh-knowledge-base-plugin](https://github.com/Turroise/dsh-knowledge-base) — 面向 DeepSeek Harness 的本地科研知识库插件：Web 仪表盘、审阅队列、文献库、原文对照、入库管理、文献源连接器与追踪节点图。 · `dsh plugin --profile web add dsh-knowledge-base-plugin`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🤖 Agent 编排 / 多 Agent](agent-orchestration.md) · [返回目录](../README.md) · [下一类: 👁️ 多模态 / 视觉](multimodal.md) →
