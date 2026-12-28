@@ -30,7 +30,6 @@
 - [dsh-plugin-spur](https://github.com/HuanLinOTO/dsh-plugin-spur) — 挂在聊天流里的辫子，抓住甩一甩给 agent 发「去干活」 ⭐5 · `dsh plugin add @huanlin/dsh-plugin-spur`
 - [dsh-toy](https://github.com/c3ll256/dsh-toy) — 连接小型玩具到 DSH（Toy Control Protocol） ⭐84 · `dsh plugin add dsh-toy`
 - [dsh-whale-live](https://github.com/zyfgg-666/dsh-whale-live) — 鲸鱼弹幕直播间：真实 Agent 活动变成 11 种样式飘屏弹幕，蓝鲸主播播报余额与每轮收入 · `dsh plugin --profile web add github:zyfgg-666/dsh-whale-live`
-- 
 
 ## 教学 / 学习 / 研究
 
@@ -68,4 +67,3 @@
 ---
 ← [上一类: 🏗️ 基础设施 / 插件管理 / 开发工具](infrastructure-dev.md) · [返回目录](../README.md) · [下一类: 🏛️ 官方核心与元项目](official-meta.md) →
 <!-- nav:end -->
-- 
