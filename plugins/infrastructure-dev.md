@@ -77,6 +77,7 @@
 - [dsh-oauth](https://github.com/DSHJJJ/dsh-oauth) — DSH Web 第三方 OAuth/OIDC 登录与账号白名单。 涉及登录认证，生产部署前需独立安全审查。
 - [beforewrite](https://github.com/caishengshuo/beforewrite) — 写盘前保存文件版本，支持差异查看和回滚。 ⭐1
 - [dsh-plugins-hub](https://github.com/maryasov/dsh-plugins-hub) — 插件市场侧栏与 Agent 搜索、详情、安装工具。 package.json 声明 MIT，独立许可证文件待补；第三方安装来源需核查。
+- [dsh-think-loop-guard](https://github.com/abckfc4/dsh-think-loop-guard) — 推理流退化复读检测：发现重复循环即中止本次输出，并通过 agent/request-error 请求同一步骤换新采样重试，不改写提示词与对话历史。 · `dsh plugin --profile desktop add dsh-think-loop-guard`
 
 <!-- nav:start -->
 ---
