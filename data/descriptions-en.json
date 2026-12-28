@@ -668,5 +668,6 @@
  "opentandem/dsh-phone": "Send DSH tasks from a phone. Remote connection and background runner involve permissions.",
  "corsenai/deepseek-harness-connector": "Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs.",
  "caishengshuo/beforewrite": "Save file versions before writes, with diffs and rollback.",
- "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources."
+ "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources.",
+ "big-dao/dsh-plugin-wsl-env": "Run a Windows DeepSeek Harness session inside a WSL 2 distro: the model gets a POSIX login shell instead of PowerShell/cmd, files are read directly from the distro ext4 filesystem, the GUI terminal opens inside the distro, and restricted commands run sandboxed with bubblewrap plus a systemd user scope (fails closed when bubblewrap is missing)."
 }
