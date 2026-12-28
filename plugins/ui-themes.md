@@ -19,7 +19,7 @@
 
 ## 界面增强 / 面板
 
-- [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) — 侧边栏完整工作台：文件渲染编辑/终端/Git/子代理，支持三方注册 Tab ⭐5589 · `dsh plugin add dsh-better-sidebar`
+- [DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) — 侧边栏完整工作台：文件渲染编辑/终端/Git/子代理，支持三方注册 Tab ⭐5591 · `dsh plugin add dsh-better-sidebar`
 - [dsh-side-panel](https://github.com/ccq1/dsh-side-panel) — 侧边栏集成文件浏览器、终端和 Git 审查 ⭐16 · `dsh plugin add @dsh-external/dsh-side-panel`
 - [ui-status-label](https://github.com/alingalingling/ui-status-label) — 把鲸鱼娘思考时的 "deep diving" 状态文案自定义 ⭐51 · `dsh plugin add dsh-ui-status-label`
 - [dsh-web-archive](https://github.com/renat3u/dsh-web-archive) — 折叠对话中的 Think、Bash 等「无用消息」 ⭐6 · `dsh plugin add dsh-web-archive`
@@ -39,7 +39,7 @@
 - [dsh-web-billing](https://github.com/bpc-oss/dsh-web-billing) — RMB/USD token 计费：官方峰谷价自动计价、按 provider/来源分组统计、预算与余额可视、CSV/JSON 导出 ⭐11 · `dsh plugin --profile web add github:bpc-oss/dsh-web-billing`
 - [dsh-plugin-usage-meter](https://github.com/fancr-code/dsh-plugin-usage-meter) — API 用量/费用/余额仪表：按钮式用量条（峰/谷时段标签）、当日/近 7 天按模型堆叠柱状图、模型分布、预算提醒与跨会话账本 ⭐6 · `dsh plugin add dsh-plugin-usage-meter`
 - [dsh-model-config-sync](https://github.com/LiangYin233/dsh-provider-model-configurator) — 高级模型配置器：把 pi-ai 预设一键应用到自定义提供商（已归档，保留观察） ⭐18
-- [dsh-web-ui](https://github.com/zhu1090093659/dsh-web-ui) — DSH Web UI 插件与皮肤集合：任务看板、Git 图谱、右侧面板、移动端远程、皮肤中心 ⭐10914 · `dsh plugin add dsh-web-ui`
+- [dsh-web-ui](https://github.com/zhu1090093659/dsh-web-ui) — DSH Web UI 插件与皮肤集合：任务看板、Git 图谱、右侧面板、移动端远程、皮肤中心 ⭐10918 · `dsh plugin add dsh-web-ui`
 - [dsh-plugin-open-app](https://github.com/2nd1st/dsh-plugin-open-app) — 把 open-mcp-apps 带进 DSH：每个 MCP app 一个侧边栏容器（独立 workspace + 会话 + App mode），带 agent 状态条、聊天内行内渲染与 App Store ⭐9 · `dsh plugin --profile web add @2nd1st/dsh-plugin-open-app`
 - [dsh-ui-hub](https://github.com/Han-1413141/dsh-ui-hub) — UI 管家：官方/插件 UI 分区折叠、逐条开关，拖拽移动/改大小，碰撞避让与一键自动排布 ⭐4 · `dsh plugin --profile web add github:Han-1413141/dsh-ui-hub`
 - [dsh-easyrewrite](https://github.com/Renzic-Stone/DSH-EasyRewrite) — DSH Web 用户消息气泡内联编辑与撤回：惰性提交、无痕替换、版本翻页器、草稿自动备份、三语 i18n ⭐145 · `dsh plugin add dsh-easyrewrite`
@@ -47,10 +47,10 @@
 
 ## 生成式 UI / 组件
 
-- [dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize) — 对话内生成式 UI：模型把交互式 HTML 卡片直接画进会话流，带流式预览 ⭐361 · `dsh plugin add @dsh-external/dsh-visualize`
-- [dsh-genui](https://github.com/omdsh-dev/dsh-genui) — 助手回复内渲染交互式 UI 组件：布局、图表、表单、测验、mermaid、3D 场景 ⭐1198 · `dsh plugin add @omdsh-dev/dsh-genui`
+- [dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize) — 对话内生成式 UI：模型把交互式 HTML 卡片直接画进会话流，带流式预览 ⭐362 · `dsh plugin add @dsh-external/dsh-visualize`
+- [dsh-genui](https://github.com/omdsh-dev/dsh-genui) — 助手回复内渲染交互式 UI 组件：布局、图表、表单、测验、mermaid、3D 场景 ⭐1199 · `dsh plugin add @omdsh-dev/dsh-genui`
 - [web-components](https://github.com/omdsh-dev/web-components) — Web Components 支持 ⭐1 · `dsh plugin add @deepseek-ai/dsh-client-web-component`
-- [dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) — OpenPencil 设计预览与编辑（Agent 操作真实设计画布） ⭐276 · `dsh plugin add @zseven-w/dsh-openpencil`
+- [dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) — OpenPencil 设计预览与编辑（Agent 操作真实设计画布） ⭐277 · `dsh plugin add @zseven-w/dsh-openpencil`
 
 - [dsh-approval-hotkeys](https://github.com/SiriLee/dsh-approval-hotkeys) — 审批面板键盘快捷键：Enter 批准一次、Esc 拒绝、Esc 暂停键盘驱动审阅 ⭐3 · `dsh plugin add dsh-approval-hotkeys`
 - [dsh-billing-badge](https://github.com/devacc8/dsh-billing-badge) — 输入框统计行里、原生 Cache hit 之后的小胶囊：高峰/非高峰圆点与切换倒计时，点击展开余额面板（总额、赠送、充值的拆分与 API 可用性），货币取自接口返回值 ⭐1 · `dsh plugin --profile web add dsh-billing-badge`
@@ -65,7 +65,7 @@
 - [dsh-tool-indent](https://github.com/Asheep233/dsh-tool-indent) — 工具调用统一缩进，可调摘要灰度与行间距。 ⭐1 · `dsh plugin --profile web add github:Asheep233/dsh-tool-indent`
 - [dsh-aide](https://github.com/PrismScopes/dsh-aide) — AI 与 IDE 集成工作台。 ⭐2 · `dsh plugin --profile web add dsh-aide`
 - [dsh-boot-sequence-NICE](https://github.com/gxz19940730-blip/dsh-boot-sequence-NICE) — 可配置 DSH 启动画面，播放自定义视频及图片序列。 ⭐1 · `dsh plugin --profile desktop add github:gxz19940730-blip/dsh-boot-sequence-NICE`
-- [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) — 输入框括号引号配对、选中环绕和词语/文件补全。 ⭐1
+- [dsh-composer-ease](https://github.com/mengge237/dsh-composer-ease) — 输入框括号引号配对、选中环绕和词语/文件补全。 ⭐2
 - [dsh-sidebar-tidy](https://github.com/weibaohui/dsh-sidebar-tidy) — 侧栏收纳和整理。 ⭐1 · `dsh plugin --profile web add @weibaohui/dsh-sidebar-tidy`
 - [dsh-usage-chart](https://github.com/Max-Samson/dsh-usage-chart) — 模型使用量与消耗统计图表。 ⭐9 · `dsh plugin --profile web add dsh-usage-chart`
 - [dsh-sidebar-density](https://github.com/LUgABeEEE/dsh-sidebar-density) — 调整 DSH 侧栏列表密度和布局。 ⭐1
@@ -78,7 +78,7 @@
 - [dsh-quote-reply](https://github.com/gf691271/dsh-quote-reply) — 会话内容引用回复。 ⭐1 · `dsh plugin add dsh-quote-reply`
 - [dsh-artifacts](https://github.com/modusensus/dsh-artifacts) — 产物展示面板。
 - [dsh-prompt-optimizer](https://github.com/ViewWay/dsh-prompt-optimizer) — 多轮提示词改写，支持角色、技能感知及逐轮预览。 ⭐4 · `dsh plugin --profile web add @yimiliya/dsh-prompt-optimizer-bundle`
-- [dsh-zhuoer-theme](https://github.com/zuoyunlai/dsh-zhuoer-theme) — 主题配色预设与自定义编辑器，支持 AI 生成配色。 ⭐49
+- [dsh-zhuoer-theme](https://github.com/zuoyunlai/dsh-zhuoer-theme) — 主题配色预设与自定义编辑器，支持 AI 生成配色。 ⭐53
 - [dsh-fluent-korean](https://github.com/mubaid/dsh-fluent-korean) — 可切换的韩语输出风格。
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) — 提示词模板库：分类、收藏、搜索及变量填充。 ⭐1 · `dsh plugin --profile web add dsh-prompt-hub`
 - [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) — 研究会话图谱，支持分支、会话汇合与知识卡片。 ⭐9 · `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5`
