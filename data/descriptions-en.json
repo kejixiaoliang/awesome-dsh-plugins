@@ -668,5 +668,6 @@
  "opentandem/dsh-phone": "Send DSH tasks from a phone. Remote connection and background runner involve permissions.",
  "corsenai/deepseek-harness-connector": "Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs.",
  "caishengshuo/beforewrite": "Save file versions before writes, with diffs and rollback.",
- "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources."
+ "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources.",
+ "larrye135/dsh-flash-presets": "Efficiency suite for DeepSeek V4.1 Flash: two adaptive hybrid PTC presets (lean v3.5 and v3.5 balance), configurable compaction, prompt-cache stabilization, assess plan mode with a zero-token efficiency/acceptance panel, and bundled Windows x64 Bash tool fl_bash (flash-sh.exe)."
 }

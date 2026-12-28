@@ -43,6 +43,7 @@
 - [dsh-science-review](https://github.com/SPYfighting/dsh-science-review) — 独立科研回答审查。 ⭐1 · `dsh plugin --profile web add dsh-science-review@latest`
 - [dsh-expert-panel](https://github.com/veritaswiki/dsh-expert-panel) — 多专家 Agent 分析面板。 · `dsh plugin --profile web add dsh-expert-panel`
 - [dsh-ai-review](https://github.com/lmx494/dsh-ai-review) — 用异源模型审查代码、文档和方案，输出带证据的结构化结论。 ⭐1 · `dsh plugin --profile web add dsh-ai-review`
+- [dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) — 面向 DeepSeek V4.1 Flash 的效率套件：自适应混合双预设（lean v3.5 与 v3.5 balance）、可配压缩与前缀缓存稳定、研判计划模式与零 Token 效率/验收面板，并在 Windows x64 内置单文件 Bash 工具 fl_bash（flash-sh.exe）。 · `dsh plugin --profile web add dsh-flash-presets@0.4.3`
 
 <!-- nav:start -->
 ---
