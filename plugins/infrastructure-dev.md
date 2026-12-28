@@ -10,7 +10,7 @@
 - [dsh-plugin-installer](https://github.com/Toukaiteio/dsh-plugin-installer) — 把 DSH 快速接入 GitHub 插件生态的市场插件 ⭐5 · `dsh plugin add dsh-plugin-installer`
 - [dsh-super-injector](https://github.com/yjh051108/dsh-super-injector) — 超级模组注入器：运行时注入本地插件包（junction + loader.create，热重载） ⭐166 · `dsh plugin add @dsh-external/dsh-super-injector`
 - [oh-my-dsh](https://github.com/LaplaceYoung/oh-my-dsh) — 面向 DSH 的插件生态：700+ 插件，扩展接缝注册不改 agent-loop ⭐59
-- [dsh-plugin-hub](https://github.com/Noob-stupid/dsh-plugin-hub) — 插件管理面板 + 多源市场：一键启停（HMR 生效）、GitHub/Gitee/自定义源并行搜索、静态索引市场（500+ 插件 / 300 技能）、技能安装/停用/删除、套装一键装配、框架一键升级 ⭐138 · `dsh plugin add dsh-plugin-hub`
+- [dsh-plugin-hub](https://github.com/Noob-stupid/dsh-plugin-hub) — 插件管理面板 + 多源市场：一键启停（HMR 生效）、GitHub/Gitee/自定义源并行搜索、静态索引市场（500+ 插件 / 300 技能）、技能安装/停用/删除、套装一键装配、框架一键升级 ⭐139 · `dsh plugin add dsh-plugin-hub`
 
 ## 健康检查 / 诊断 / 审计
 
@@ -20,7 +20,7 @@
 - [dsh-capability-inspector](https://github.com/tree201/dsh-capability-inspector) — DSH Doctor + 运行时诊断（工具/模型/技能/工作区/会话/插件/MCP 排障） ⭐2 · `dsh plugin add dsh-capability-inspector`
 - [dsh-security-audit](https://github.com/omdsh-dev/dsh-security-audit) — 本机安全审计：配置/插件来源/会话/网络暴露面，只读脱敏报告 ⭐17 · `dsh plugin add @deepseek-ai/dsh-security-audit`
 - [dsh-session-health](https://github.com/omdsh-dev/dsh-session-health) — 会话文件帧级扫描诊断（torn/损坏/空会话检测） ⭐9 · `dsh plugin add @deepseek-ai/dsh-session-health`
-- [dsh-passwords](https://github.com/slywalker2006/dsh-passwords) — dsh 登录网关（密码门）：远程访问鉴权 + 多用户账号管理，HTTPS/防爆破/审计日志 ⭐100 · `dsh plugin add github:slywalker2006/dsh-passwords`
+- [dsh-passwords](https://github.com/slywalker2006/dsh-passwords) — dsh 登录网关（密码门）：远程访问鉴权 + 多用户账号管理，HTTPS/防爆破/审计日志 ⭐101 · `dsh plugin add github:slywalker2006/dsh-passwords`
 
 ## 运行时 / 沙箱 / 遥测 / hook
 
@@ -39,12 +39,12 @@
 
 ## 分发 / 运维 / 迁移
 
-- [deepseek-harness-docker](https://github.com/runzhliu/deepseek-harness-docker) — 社区 Docker/K8s 打包（加固镜像 + Compose + Helm） ⭐227
+- [deepseek-harness-docker](https://github.com/runzhliu/deepseek-harness-docker) — 社区 Docker/K8s 打包（加固镜像 + Compose + Helm） ⭐228
 - [dsh-harness-ops](https://github.com/fakechris/dsh-harness-ops) — 运维工具箱：A/B 双槽快照升级、自动恢复、回滚、诊断自愈 ⭐16
 - [dsh-multica-runtime](https://github.com/multica-ai/dsh-multica-runtime) — Multica 的 DSH runtime 桥接（stdio JSONL 协议） ⭐96 · `dsh plugin add @multica-ai/dsh-runtime`
 - [session-teleport](https://github.com/omdsh-dev/session-teleport) — PostgreSQL 单写者会话交接服务 ⭐2 · `dsh plugin add @mattheliu/session-teleport`
 - [session-persistence-rdb](https://github.com/morlay/session-persistence-rdb) — session 关系型数据库持久化（已归档，仅供参考） ⭐3
-- [dsh-market](https://github.com/dsh-market/dsh-market) — DSH 可视化插件市场：浏览/搜索/一键安装 ⭐15600 · `dsh plugin add github:dsh-market/dsh-market`
+- [dsh-market](https://github.com/dsh-market/dsh-market) — DSH 可视化插件市场：浏览/搜索/一键安装 ⭐15637 · `dsh plugin add github:dsh-market/dsh-market`
 - [dsh-webui-market-plugin](https://github.com/Sanqi-normal/dsh-webui-market-plugin) — dsh Web GUI 社区插件市场：浏览 awesome-dsh-plugin 目录/安装/卸载 ⭐105 · `dsh plugin add github:Sanqi-normal/dsh-webui-market-plugin`
 
 - [dsh-config-manager](https://github.com/xiajiajun516/dsh-config-manager) — DSH 配置备份 / 恢复 / 导出 / 导入 / 迁移与同步：dry-run 预览、冲突逐项决策、失败自动回滚、跨机路径重映射、可选加密凭据载荷 ⭐467 · `dsh plugin add dsh-config-manager`
@@ -62,10 +62,10 @@
 
 - [dsh-maze](https://github.com/lamost423/dsh-maze) — 执行迷宫：可视化 Agent 执行轨迹、工具与 Token 数据，支持多会话对比。 ⭐98 · `dsh plugin --profile web add dsh-maze`
 - [dsh-version-guard](https://github.com/skyjjgw/dsh-version-guard) — 记录插件版本与 profile 快照，启动失败时可通过独立恢复页回退。 ⭐2 · `dsh plugin --profile web add github:skyjjgw/dsh-version-guard`
-- [dsh-remote-bridge](https://github.com/westanke/dsh-remote-bridge) — DSH 远程连接桥接与部署运维。 远程访问涉及文件、设备与鉴权，部署前审查。 ⭐6
+- [dsh-remote-bridge](https://github.com/westanke/dsh-remote-bridge) — DSH 远程连接桥接与部署运维。 远程访问涉及文件、设备与鉴权，部署前审查。 ⭐7
 - [dsh-plugin-example](https://github.com/WJDdidi-1/dsh-plugin-example) — DSH 插件开发示例。 · `dsh plugin add dsh-plugin-example`
 - [dsh-plugin-toolkit](https://github.com/WJDdidi-1/dsh-plugin-toolkit) — DSH 插件开发工具包。 ⭐6 · `dsh plugin add dsh-plugin-toolkit`
-- [dsh-plugin-upgrader](https://github.com/zuwenyin/dsh-plugin-upgrader) — 插件升级管理。 升级前备份并核查变更。 ⭐4
+- [dsh-plugin-upgrader](https://github.com/zuwenyin/dsh-plugin-upgrader) — 插件升级管理。 升级前备份并核查变更。 ⭐5
 - [dsh-server-resources](https://github.com/brungcm/dsh-server-resources) — 只读查看 CPU、内存、磁盘及进程资源。
 - [dsh-code-report](https://github.com/f-e-n-g-0531/dsh-code-report) — 生成多仓库 Git/SVN 发布报告。 · `dsh plugin --profile desktop add @feng0531/dsh-code-report@1.10.3`
 - [dsh-ruleset](https://github.com/cengcengcai-creator/dsh-ruleset) — 验证 Agent 是否遵循 AGENTS.md 等项目规则。 · `dsh plugin --profile web add dsh-ruleset`
