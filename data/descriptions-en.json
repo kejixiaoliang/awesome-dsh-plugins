@@ -669,4 +669,5 @@
  "corsenai/deepseek-harness-connector": "Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs.",
  "caishengshuo/beforewrite": "Save file versions before writes, with diffs and rollback.",
  "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources."
-}
+,
+"miaoyuanxyz/dsh-myxyz": "Global memory rules, the 4/6/7 experience shortcuts, sound and system-notification reminders, Desktop avatar-menu Restart, a first-run letter and an optional Windows GitHub-only proxy."}
