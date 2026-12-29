@@ -1,4 +1,5 @@
 {
+ "gifts1912/wechat-markdown-article-format-welayout": "Format Markdown or Word drafts for WeChat and preview the result before copying. Two personal drafts are free. New drafts then require Pro.",
  "acidgr/dsh-web-mobile-fix": "Mobile layout fixes for the Web UI on narrow screens: full-screen settings panel, one-row plugin nav, full-screen sidebar, centered popups, icon-only session-log button.",
  "acidgr/dsh-web-lan-access": "LAN/remote access for the Web UI: injects a crypto.randomUUID polyfill on plain-HTTP origins so the frontend survives LAN or Tailscale IP direct links.",
  "bernardxu123/dsh-mobile-gate": "LAN mobile gateway: isolated child-process reverse proxy with first-visit approval, per-device token binding, rate limiting, and mobile layout injection (compact composer pills, randomUUID polyfill).",
@@ -668,6 +669,5 @@
  "opentandem/dsh-phone": "Send DSH tasks from a phone. Remote connection and background runner involve permissions.",
  "corsenai/deepseek-harness-connector": "Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs.",
  "caishengshuo/beforewrite": "Save file versions before writes, with diffs and rollback.",
- "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources.",
- "gifts1912/wechat-markdown-article-format-welayout": "Turns Markdown or Word (.docx) drafts into WeChat Official Account HTML with inline styles, previewed in the DSH sidebar and copied in one click. Closed source; 5 free articles, then a paid license."
+ "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources."
 }
