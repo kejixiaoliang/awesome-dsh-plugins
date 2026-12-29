@@ -83,6 +83,8 @@
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) — 提示词模板库：分类、收藏、搜索及变量填充。 ⭐1 · `dsh plugin --profile web add dsh-prompt-hub`
 - [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) — 研究会话图谱，支持分支、会话汇合与知识卡片。 ⭐9 · `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5`
 
+- [dsh-skin-wanzhou](https://github.com/zyfgg-666/dsh-skin-wanzhou) — 绝区零挽昼皮肤：官方/同人署名壁纸、10 张动态壁纸、自定义壁纸、街头风组件与警示带 DIY、拉挂坠跳出 wink 看板显示本轮花费与余额 · `dsh plugin --profile web add github:zyfgg-666/dsh-skin-wanzhou`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🔌 MCP 接入](mcp.md) · [返回目录](../README.md) · [下一类: 🖥️ 桌面端 / TUI / 移动端](desktop-tui-mobile.md) →
