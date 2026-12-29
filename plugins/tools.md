@@ -16,14 +16,14 @@
 - [dsh-tool-git](https://github.com/lxj808624/dsh-tool-git) — 结构化 Git 工具（status/diff/log/branch/stage/commit/stash/show）+ 危险命令守卫 ⭐6 · `dsh plugin add dsh-tool-git`
 - [dsh-security-scan](https://github.com/ben7am1n/dsh-security-scan) — 密钥/危险模式扫描（API key/token/私钥脱敏，零依赖） · `dsh plugin add dsh-security-scan`
 - [dsh-tool-search](https://github.com/vibeinging/dsh-tool-search) — 按 agent 的按需工具发现 + 渐进式 schema 披露 ⭐1 · `dsh plugin add @deepseek-ai/dsh-tool-search`
-- [dsh-custom-tool](https://github.com/omdsh-dev/dsh-custom-tool) — 用 Monaco 编辑器创建/管理沙箱化自定义 JS 工具 ⭐23 · `dsh plugin add dsh-custom-tool`
+- [dsh-custom-tool](https://github.com/omdsh-dev/dsh-custom-tool) — 用 Monaco 编辑器创建/管理沙箱化自定义 JS 工具 ⭐22 · `dsh plugin add dsh-custom-tool`
 - [dsh-bash-encoding](https://github.com/lhh010/dsh-bash-encoding) — 自动识别并解码 Bash 输出编码（UTF-16LE/UTF-8/GBK），修中文乱码 ⭐9
-- [dsh-at-file](https://github.com/omdsh-dev/dsh-at-file) — Codex 风格 `@file` 文件引用，输入框里直接搜索并引用工作区文件 ⭐580 · `dsh plugin add dsh-at-file`
+- [dsh-at-file](https://github.com/omdsh-dev/dsh-at-file) — Codex 风格 `@file` 文件引用，输入框里直接搜索并引用工作区文件 ⭐583 · `dsh plugin add dsh-at-file`
 - [dsh-wikilink](https://github.com/zhaoscsc/dsh-wikilink) — Obsidian 风格 `[[wikilink]]` 提及：模糊搜索笔记标题并附加内容 ⭐2 · `dsh plugin add dsh-wikilink`
 - [dsh-safe-delete](https://github.com/Qintsg/dsh-safe-delete) — 安全删除：移入回收站/暂存区而非永久删除，支持恢复（已归档，仅供参考） ⭐1
 - [dsh-bisect-debug](https://github.com/PangYiMing/dsh-bisect-debug) — 二分法定位 bug 根因（代码/边界/commit） ⭐1 · `dsh plugin add dsh-bisect-debug`
 - [dsh-payload-capture](https://github.com/Moeblack/dsh-payload-capture) — 捕捉每次上行模型 API payload 落盘 JSON（调试/可观测） · `dsh plugin add dsh-payload-capture`
-- [dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) — 让 AI 帮你连数据库、写 SQL ⭐145 · `dsh plugin add @deepseek-ai/dsh-data-agent`
+- [dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) — 让 AI 帮你连数据库、写 SQL ⭐146 · `dsh plugin add @deepseek-ai/dsh-data-agent`
 - [dsh-plugin-interpreters](https://github.com/HuanLinOTO/dsh-plugin-interpreters) — 暴露 run_python / run_node 工具，可配置解释器路径 ⭐11 · `dsh plugin add @huanlin/dsh-plugin-interpreters`
 - [dsh-cowork](https://github.com/Jesse-njx/dsh-cowork) — doc_read/doc_write：以有界、单元格寻址方式读写 xlsx/pdf/docx/pptx/ipynb ⭐4
 - [dsh-plugin-mineru](https://github.com/HuanLinOTO/dsh-plugin-mineru) — 向模型暴露 MineRU 文档解析工具 ⭐53 · `dsh plugin add @huanlin/dsh-plugin-mineru`
@@ -44,9 +44,9 @@
 - [dsh-atlas](https://github.com/jameswatt139240-crypto/dsh-ATLAS) — 输入框 @ 引用文件行范围、技能、插件和仓库，预估引用 Token。 · `dsh plugin --profile web add github:jameswatt139240-crypto/dsh-ATLAS`
 - [artifact-space](https://github.com/majestyjun/artifact-space) — Agent 产物的集中查看与管理。 · `dsh plugin add @xxjxx/artifact-space`
 - [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) — CBM 自动刷新工具。
-- [gis-workbench](https://github.com/yinchuanqi/gis-workbench) — 基于 MapLibre GL JS 的 GIS 工作台。 ⭐3 · `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14`
-- [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) — DSH 会话删除管理。 涉及永久删除会话，操作前备份。 ⭐4
-- [ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens) — 在右侧栏索引本机的 TypeScript、JavaScript、Python、Go、Rust 代码库，列出一处改动会影响的调用方、路由和测试，并找出循环依赖（闭源，免费用 5 次后付费）。 `dsh plugin --profile web add dsh-archlens`
+- [gis-workbench](https://github.com/yinchuanqi/gis-workbench) — 基于 MapLibre GL JS 的 GIS 工作台。 ⭐4 · `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14`
+- [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) — DSH 会话删除管理。 涉及永久删除会话，操作前备份。 ⭐6
+- [代码依赖图与改动影响分析 · ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens) — 本机查看代码依赖、循环依赖及改动影响。依赖图免费，影响分析可免费核对 3 个不同目标，之后新目标需 Pro。 `dsh plugin --profile web add dsh-archlens`
 
 <!-- nav:start -->
 ---
