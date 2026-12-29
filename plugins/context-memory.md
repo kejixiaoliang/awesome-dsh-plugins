@@ -63,6 +63,8 @@
 - [dsh-sieve](https://github.com/Sev7eEn7/dsh-sieve) — 过滤工具输出、裁剪陈旧上下文并按需披露技能。 ⭐102 · `dsh plugin --profile web add dsh-sieve@0.4.1`
 - [qing-self](https://github.com/malabananclauss-rgb/qing-self) — 跨模型延续的分层记忆、判断卡与会话交接包。
 
+- [dsh-myxyz](https://github.com/miaoyuanxyz/dsh-myxyz) — 全局记忆规则、4/6/7 经验快捷方式、声音与系统通知、桌面版头像菜单重启、首启信与可选的 Windows GitHub 专用代理。 · `dsh plugin --profile web add dsh-myxyz`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🤖 Agent 编排 / 多 Agent](agent-orchestration.md) · [返回目录](../README.md) · [下一类: 👁️ 多模态 / 视觉](multimodal.md) →
