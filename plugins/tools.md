@@ -46,6 +46,7 @@
 - [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) — CBM 自动刷新工具。
 - [gis-workbench](https://github.com/yinchuanqi/gis-workbench) — 基于 MapLibre GL JS 的 GIS 工作台。 ⭐4 · `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14`
 - [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) — DSH 会话删除管理。 涉及永久删除会话，操作前备份。 ⭐6
+- [bank-recon-workpaper](https://github.com/stulin/bank-recon-workpaper) — 本地优先的 DSH 插件：按精确的带符号金额和含端点的日期窗口，对银行流水与总账 CSV 做一对一匹配，生成供人工复核的 XLSX 底稿与 JSON 快照；不联网、不调用模型、不自动调账、不审批、不回写银行或 ERP；MIT。
 
 <!-- nav:start -->
 ---
