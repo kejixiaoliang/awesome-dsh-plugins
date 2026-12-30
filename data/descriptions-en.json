@@ -1,5 +1,4 @@
 {
- "gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens": "Map code dependencies and find cycles locally for free. Impact analysis covers three distinct targets for free, then requires Pro for new targets.",
  "acidgr/dsh-web-mobile-fix": "Mobile layout fixes for the Web UI on narrow screens: full-screen settings panel, one-row plugin nav, full-screen sidebar, centered popups, icon-only session-log button.",
  "acidgr/dsh-web-lan-access": "LAN/remote access for the Web UI: injects a crypto.randomUUID polyfill on plain-HTTP origins so the frontend survives LAN or Tailscale IP direct links.",
  "bernardxu123/dsh-mobile-gate": "LAN mobile gateway: isolated child-process reverse proxy with first-visit approval, per-device token binding, rate limiting, and mobile layout injection (compact composer pills, randomUUID polyfill).",
@@ -365,6 +364,7 @@
  "zhaoscsc/dsh-wikilink": "Obsidian-style `[[wikilink]]` mentions: fuzzy-search note titles and attach content",
  "qintsg/dsh-safe-delete": "Safe deletion: moves files to trash/staging instead of permanent deletion, supports recovery (Archived; reference only)",
  "pangyiming/dsh-bisect-debug": "Bisects to locate bug root causes (code/boundary/commit)",
+ "gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens": "Map code dependencies and find cycles locally for free. Impact analysis covers three distinct targets for free, then requires Pro for new targets.",
  "moeblack/dsh-payload-capture": "Captures every upstream model API payload to disk as JSON (debug/observability)",
  "huanlinoto/dsh-plugin-interpreters": "Exposes run_python / run_node tools with configurable interpreter paths",
  "huanlinoto/dsh-plugin-sleep": "Exposes a single `sleep` tool for on-demand pauses (cancelable)",

@@ -22,6 +22,7 @@
 - [dsh-wikilink](https://github.com/zhaoscsc/dsh-wikilink) — Obsidian 风格 `[[wikilink]]` 提及：模糊搜索笔记标题并附加内容 ⭐2 · `dsh plugin add dsh-wikilink`
 - [dsh-safe-delete](https://github.com/Qintsg/dsh-safe-delete) — 安全删除：移入回收站/暂存区而非永久删除，支持恢复（已归档，仅供参考） ⭐1
 - [dsh-bisect-debug](https://github.com/PangYiMing/dsh-bisect-debug) — 二分法定位 bug 根因（代码/边界/commit） ⭐1 · `dsh plugin add dsh-bisect-debug`
+- [代码依赖图与改动影响分析 · ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens) — 本机查看代码依赖、循环依赖及改动影响。依赖图免费，影响分析可免费核对 3 个不同目标，之后新目标需 Pro。 `dsh plugin --profile web add dsh-archlens`
 - [dsh-payload-capture](https://github.com/Moeblack/dsh-payload-capture) — 捕捉每次上行模型 API payload 落盘 JSON（调试/可观测） · `dsh plugin add dsh-payload-capture`
 - [dsh-data-agent](https://github.com/omdsh-dev/dsh-data-agent) — 让 AI 帮你连数据库、写 SQL ⭐146 · `dsh plugin add @deepseek-ai/dsh-data-agent`
 - [dsh-plugin-interpreters](https://github.com/HuanLinOTO/dsh-plugin-interpreters) — 暴露 run_python / run_node 工具，可配置解释器路径 ⭐11 · `dsh plugin add @huanlin/dsh-plugin-interpreters`
@@ -45,8 +46,7 @@
 - [artifact-space](https://github.com/majestyjun/artifact-space) — Agent 产物的集中查看与管理。 · `dsh plugin add @xxjxx/artifact-space`
 - [dsh-cbm-autorefresh](https://github.com/xingbei437/dsh-cbm-autorefresh) — CBM 自动刷新工具。
 - [gis-workbench](https://github.com/yinchuanqi/gis-workbench) — 基于 MapLibre GL JS 的 GIS 工作台。 ⭐4 · `dsh plugin --profile web add @focus-daima/gis-workbench@0.9.14`
-- [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) — DSH 会话删除管理。 涉及永久删除会话，操作前备份。 ⭐6
-- [代码依赖图与改动影响分析 · ArchLens](https://github.com/gifts1912/codebase-architecture-code-graph-dependency-impact-analysis-archlens) — 本机查看代码依赖、循环依赖及改动影响。依赖图免费，影响分析可免费核对 3 个不同目标，之后新目标需 Pro。 `dsh plugin --profile web add dsh-archlens`
+- [dsh-session-delete](https://github.com/GTilor/dsh-session-delete) — DSH 会话删除管理。 涉及永久删除会话，操作前备份。 ⭐7
 
 <!-- nav:start -->
 ---
