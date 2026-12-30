@@ -1,5 +1,4 @@
 {
- "gifts1912/wechat-markdown-article-format-welayout": "Format Markdown or Word drafts for WeChat and preview the result before copying. Two personal drafts are free. New drafts then require Pro.",
  "acidgr/dsh-web-mobile-fix": "Mobile layout fixes for the Web UI on narrow screens: full-screen settings panel, one-row plugin nav, full-screen sidebar, centered popups, icon-only session-log button.",
  "acidgr/dsh-web-lan-access": "LAN/remote access for the Web UI: injects a crypto.randomUUID polyfill on plain-HTTP origins so the frontend survives LAN or Tailscale IP direct links.",
  "bernardxu123/dsh-mobile-gate": "LAN mobile gateway: isolated child-process reverse proxy with first-visit approval, per-device token binding, rate limiting, and mobile layout injection (compact composer pills, randomUUID polyfill).",
@@ -158,6 +157,7 @@
  "omdsh-dev/dsh-tool-encoding": "base64/url/hex encoding, common hashes, and UUID generation.",
  "omdsh-dev/dsh-tool-json": "JSON queries with a JMESPath subset.",
  "omdsh-dev/dsh-tool-markdown": "HTML↔Markdown conversion, GFM table normalization, and TOC generation.",
+ "gifts1912/wechat-markdown-article-format-welayout": "Format Markdown or Word drafts for WeChat and preview the result before copying. Two personal drafts are free. New drafts then require Pro.",
  "omdsh-dev/dsh-tool-regex": "Test/extract/safe-replace/statically explain regexes without executing code.",
  "omdsh-dev/dsh-tool-schema": "JSON Schema validation: validate/paths/explain/normalize.",
  "omdsh-dev/dsh-tool-stat": "Descriptive statistics, percentiles, frequency distributions, and correlation.",
