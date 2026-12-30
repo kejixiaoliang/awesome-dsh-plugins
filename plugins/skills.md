@@ -28,6 +28,7 @@
 - [dsh-skills-tools](https://github.com/hxlog/dsh-skills-tools) — DSH 技能管理工具。 ⭐2 · `dsh plugin add dsh-skills-tools`
 - [dsh-skill-starter](https://github.com/ymck-x/dsh-skill-starter) — 基础技能与中文工程流程技能管理。 ⭐2 · `dsh plugin --profile desktop add dsh-skill-starter`
 - [dsh-mole (Mole)](https://github.com/tw93/Mole) — Mole 官方 DSH 磁盘清理技能，支持占用分析、清理预览及健康状态（星数为整个 Mole 仓库）。 涉及磁盘清理，仅在确认预览后执行。 ⭐79441
+- [secure-ec-harness](https://github.com/okamoto53515606/secure-ec-harness) — 基于 AWS（CDK、Lambda、Aurora DSQL）与 Stripe Checkout 的无管理后台游客结账店铺模板：内置技能覆盖初始设置、店面、商品与库存、订单与退货、发货、营销与故障处理 · `dsh plugin add dsh-secure-ec-harness`
 
 <!-- nav:start -->
 ---
