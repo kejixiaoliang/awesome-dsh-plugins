@@ -669,5 +669,5 @@
  "corsenai/deepseek-harness-connector": "Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs.",
  "caishengshuo/beforewrite": "Save file versions before writes, with diffs and rollback.",
  "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources.",
- "seeyangzhi/dsh-official-capabilities": "Discover official optional and on-demand DSH bundles, including hidden capabilities such as Execution Host, and enable, disable or install them after confirmation."
+ "seeyangzhi/dsh-official-capabilities": "Find official DSH tools hidden by default, such as Execution Host, check what’s running and confirm before enabling, disabling or installing a tool."
 }
