@@ -668,5 +668,6 @@
  "opentandem/dsh-phone": "Send DSH tasks from a phone. Remote connection and background runner involve permissions.",
  "corsenai/deepseek-harness-connector": "Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs.",
  "caishengshuo/beforewrite": "Save file versions before writes, with diffs and rollback.",
- "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources."
+ "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources.",
+ "jcstrong/dsh-hearth": "Hearth home screen in the DSH sidebar: a horizontal Bento board for local self-hosted web apps with 5-size Agent widgets, Space Quick Look, a built-in Agent Watch app, optional formal-Hearth sync and Bark notifications."
 }
