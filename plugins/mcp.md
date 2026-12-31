@@ -21,3 +21,4 @@
 ---
 ← [上一类: 🧩 技能类 Skills](skills.md) · [返回目录](../README.md) · [下一类: 🎨 Web UI / 皮肤 / 主题](ui-themes.md) →
 <!-- nav:end -->
+- [dsh-mcp-anywhere](https://github.com/a1417091141/dsh-mcp-anywhere) — 让智能体在任何位置远程控制你的 Windows 电脑：文件 / Shell / 桌面 / 浏览器共 63 个 MCP 工具，令牌鉴权 + 高危操作审批 · `dsh plugin --profile web add dsh-mcp-anywhere`
