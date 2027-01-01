@@ -82,6 +82,7 @@
 - [dsh-fluent-korean](https://github.com/mubaid/dsh-fluent-korean) — 可切换的韩语输出风格。
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) — 提示词模板库：分类、收藏、搜索及变量填充。 ⭐1 · `dsh plugin --profile web add dsh-prompt-hub`
 - [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) — 研究会话图谱，支持分支、会话汇合与知识卡片。 ⭐9 · `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5`
+- [dsh-agent-replay](https://github.com/forrestsweet/dsh-agent-replay) — 在 DSH Web 内回放会话并导出脱敏的独立交互 HTML，用于文档、演示和问题反馈（含 Codex/OpenAI 协助披露；自动脱敏后仍需人工检查） ⭐1 · `dsh plugin --profile web add github:forrestsweet/dsh-agent-replay`
 
 <!-- nav:start -->
 ---
