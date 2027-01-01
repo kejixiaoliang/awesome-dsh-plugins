@@ -83,6 +83,8 @@
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) — 提示词模板库：分类、收藏、搜索及变量填充。 ⭐1 · `dsh plugin --profile web add dsh-prompt-hub`
 - [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) — 研究会话图谱，支持分支、会话汇合与知识卡片。 ⭐9 · `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5`
 
+- [dsh-intent-interpreter](https://github.com/zexuanl070-del/dsh-intent-interpreter) — 输入框提示词优化（五种模式、流式输出、可撤销、绝不自动发送）与结构化意图理解单；每条人类消息后追加可审阅的意图理解单，原话不改。 · `dsh plugin --profile web add github:zexuanl070-del/dsh-intent-interpreter`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🔌 MCP 接入](mcp.md) · [返回目录](../README.md) · [下一类: 🖥️ 桌面端 / TUI / 移动端](desktop-tui-mobile.md) →
