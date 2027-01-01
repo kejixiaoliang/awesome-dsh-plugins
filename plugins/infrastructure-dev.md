@@ -77,6 +77,9 @@
 - [dsh-oauth](https://github.com/DSHJJJ/dsh-oauth) — DSH Web 第三方 OAuth/OIDC 登录与账号白名单。 涉及登录认证，生产部署前需独立安全审查。
 - [beforewrite](https://github.com/caishengshuo/beforewrite) — 写盘前保存文件版本，支持差异查看和回滚。 ⭐1
 - [dsh-plugins-hub](https://github.com/maryasov/dsh-plugins-hub) — 插件市场侧栏与 Agent 搜索、详情、安装工具。 package.json 声明 MIT，独立许可证文件待补；第三方安装来源需核查。
+- [dsh-publish-helper](https://github.com/fubai-fenzhi/dsh-publish-helper) — DSH 插件发布助手：按 topic 发现插件、上架就绪检查、生成提交材料、preflight、发布与撤回 · `dsh plugin --profile web add dsh-publish-helper`
+- [dsh-gate](https://github.com/fubai-fenzhi/dsh-gate) — 确定性门禁：gates.json 配置驱动 PASS/FAIL 与失败码，用于发布/对齐检查，随包带 gate 与 grill-me 技能
+- [dsh-capability-index](https://github.com/fubai-fenzhi/dsh-capability-index) — 能力索引：一个工具加一个按需技能，列出已装插件的工具与技能，先查已有能力再决定要不要造 · `dsh plugin --profile web add dsh-capability-index`
 
 <!-- nav:start -->
 ---
