@@ -40,6 +40,8 @@
 - [dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary) — DSH 监测和通知插件。 ⭐152 · `dsh plugin --profile web add dsh-deepcanary@0.2.0-rc.3`
 - [dsh-phone](https://github.com/opentandem/dsh-phone) — 通过手机向 DSH 发送任务。 远程连接与后台 Runner 涉及权限。 ⭐2
 
+- [dsh-line-bot](https://github.com/lxwxy62-design/dsh-line-bot) — 面向 DeepSeek Harness 的微信（iLink）与 QQ 私聊双通道插件，含 Web 设置面板、定时提醒、免打扰通知、SQLite 回执存储、脱敏备份恢复与 Windows 安装器。
+
 <!-- nav:start -->
 ---
 ← [上一类: 🔁 工作流 / 自动化](workflow-automation.md) · [返回目录](../README.md) · [下一类: 🌐 浏览器 / 搜索](browser-search.md) →
