@@ -43,7 +43,7 @@
 - [dsh-science-review](https://github.com/SPYfighting/dsh-science-review) — 独立科研回答审查。 ⭐1 · `dsh plugin --profile web add dsh-science-review@latest`
 - [dsh-expert-panel](https://github.com/veritaswiki/dsh-expert-panel) — 多专家 Agent 分析面板。 · `dsh plugin --profile web add dsh-expert-panel`
 - [dsh-ai-review](https://github.com/lmx494/dsh-ai-review) — 用异源模型审查代码、文档和方案，输出带证据的结构化结论。 ⭐1 · `dsh plugin --profile web add dsh-ai-review`
-- [dsh-simdesk](https://github.com/C-Interst/dsh-simdesk) — 仿真总台：给 Fluent / COMSOL / OpenFOAM 仿真工作区的进度看板 + AI 参谋——阶段门禁/预检、求解器活动、决策台；子代理按 L0–L5 自动研判并引用文件/手册，输出态势图、思维导图与研究路线图 · `dsh plugin add dsh-simdesk`
+- [dsh-simdesk](https://github.com/C-Interst/dsh-simdesk) — 面向 Fluent / COMSOL / OpenFOAM 仿真工作区的 DSH 进度看板与只读 AI 审查助手。展示门禁结果与求解器进度，对照工作区文件和手册核查复现结论（自动核验 [文件:行] 引用是否存在、行号是否越界），并跟踪已采纳建议在后续运行中是否兑现。 · `dsh plugin add dsh-simdesk`
 
 <!-- nav:start -->
 ---

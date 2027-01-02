@@ -669,5 +669,5 @@
  "corsenai/deepseek-harness-connector": "Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs.",
  "caishengshuo/beforewrite": "Save file versions before writes, with diffs and rollback.",
  "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources.",
- "c-interst/dsh-simdesk": "SIM-DESK: simulation progress dashboard and AI advisor for CFD workspaces (Fluent / COMSOL / OpenFOAM). Stage gates and preflight, solver activity, decision ledger, job queue and run log; a subagent-based AI advisor builds a task card and a key-variable watch, performs an L0–L5 review citing workspace files and manuals, red-teams its own advice, and renders charts, a mind map and a research roadmap. Read-only for solvers."
+ "c-interst/dsh-simdesk": "Simulation dashboard for Fluent, COMSOL and OpenFOAM workspaces in DeepSeek Harness, with a read-only AI reviewer. Shows gate results and solver progress, reviews a case against workspace files and manuals (every [file:line] citation checked for existence and line range), and tracks accepted recommendations against later runs."
 }
