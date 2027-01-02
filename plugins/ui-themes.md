@@ -82,6 +82,7 @@
 - [dsh-fluent-korean](https://github.com/mubaid/dsh-fluent-korean) — 可切换的韩语输出风格。
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) — 提示词模板库：分类、收藏、搜索及变量填充。 ⭐1 · `dsh plugin --profile web add dsh-prompt-hub`
 - [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) — 研究会话图谱，支持分支、会话汇合与知识卡片。 ⭐9 · `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5`
+- [Markdown 思维导图 · Inkmap](https://github.com/gifts1912/markdown-mindmap-inkmap) — 在侧栏编辑 Markdown 思维导图、流程图和表格，修改写回原文件。内置示例免费，个人文件可免费打开 2 次，之后需 Pro。 `dsh plugin --profile web add dsh-inkmap`
 
 <!-- nav:start -->
 ---
