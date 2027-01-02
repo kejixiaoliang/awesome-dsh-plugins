@@ -83,6 +83,8 @@
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) — 提示词模板库：分类、收藏、搜索及变量填充。 ⭐1 · `dsh plugin --profile web add dsh-prompt-hub`
 - [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) — 研究会话图谱，支持分支、会话汇合与知识卡片。 ⭐9 · `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5`
 
+- [ds-bot-token-usage](https://github.com/cyhano/ds-bot-token-usage) — DSH Web 的 Token 用量面板：从 Session 日志并叠加实时辅助模型调用重建小时 Token 账本并保存到本地 SQLite，提供今天按小时、7 天、30 天、12 周、12 个月与自定义范围、按模型堆叠走势、缓存命中率、输出 Token、调用次数、模型排行，以及含占比环图、Token 类型拆分、用途列表与年度活跃热力图的下钻；中英文界面。 · `dsh plugin --profile web add ds-bot-token-usage`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🔌 MCP 接入](mcp.md) · [返回目录](../README.md) · [下一类: 🖥️ 桌面端 / TUI / 移动端](desktop-tui-mobile.md) →

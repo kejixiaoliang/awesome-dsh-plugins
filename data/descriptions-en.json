@@ -668,5 +668,6 @@
  "opentandem/dsh-phone": "Send DSH tasks from a phone. Remote connection and background runner involve permissions.",
  "corsenai/deepseek-harness-connector": "Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs.",
  "caishengshuo/beforewrite": "Save file versions before writes, with diffs and rollback.",
- "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources."
+ "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources.",
+ "cyhano/ds-bot-token-usage": "Token usage dashboard for DSH Web: rebuilds an hourly token ledger from Session logs and live auxiliary model calls into local SQLite, with today-hourly, 7-day, 30-day, 12-week, 12-month and custom ranges, model-stacked trends, cache hit rate, output tokens, call counts, model ranking, and model/session drilldowns (share ring, token-kind split, usage purpose, yearly activity heatmap); zh/en UI."
 }
