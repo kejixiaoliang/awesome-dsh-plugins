@@ -493,6 +493,7 @@
  "omdsh-dev/dsh-daily-fortune": "Daily fortune: Guanyin lots, tarot, and a daily quote.",
  "huanlinoto/dsh-plugin-spur": "A braid in the chat stream; tug it to send the agent \"get to work\".",
  "c3ll256/dsh-toy": "Connect small toys to DSH (Toy Control Protocol).",
+ "zyfgg-666/dsh-whale-danmaku": "Danmaku live-stream overlay for DeepSeek Harness: agent activity becomes floating comments in 11 styles, hosted by a blue whale reporting balance and per-round income.",
  "cendaifeng/dsh-learn-everything": "Feynman learning loop: teach, explain back, judge, re-explain, rendered as rich HTML course cards.",
  "pinkllo/dsh-reasoning-translator": "Make the model's chain-of-thought output in your language.",
  "lhmd/dsh-director-toolkit": "Direction pack for 3D/technical artists: Blender, Three.js, Houdini, and C4D guidance.",
