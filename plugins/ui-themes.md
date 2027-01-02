@@ -83,6 +83,8 @@
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) — 提示词模板库：分类、收藏、搜索及变量填充。 ⭐1 · `dsh plugin --profile web add dsh-prompt-hub`
 - [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) — 研究会话图谱，支持分支、会话汇合与知识卡片。 ⭐9 · `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5`
 
+- [dsh-skin-angels-of-delusion](https://github.com/zyfgg-666/dsh-skin-angels-of-delusion) — 绝区零妄想天使皮肤：三套组件样式自选（街头/唱片/漫画）、9 张官方壁纸+3 张动态壁纸、39 张贴纸全窗 DIY、拉绳应援看板显示本轮花费与余额 · `dsh plugin --profile web add github:zyfgg-666/dsh-skin-angels-of-delusion`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🔌 MCP 接入](mcp.md) · [返回目录](../README.md) · [下一类: 🖥️ 桌面端 / TUI / 移动端](desktop-tui-mobile.md) →
