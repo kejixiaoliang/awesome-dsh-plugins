@@ -36,6 +36,7 @@
 - [dsh-dev-actions](https://github.com/skitse/dsh-dev-actions) — Agent 提议的可复用开发命令，转为侧栏动作 ⭐2 · `dsh plugin add dsh-dev-actions`
 - [dsh-tool-policy](https://github.com/Drifter-yh/dsh-tool-policy) — 声明式默认拒绝的工具策略 ⭐3 · `dsh plugin add dsh-tool-policy`
 - [dsh-openai-codex-auth](https://github.com/yoke233/dsh-openai-codex-auth) — OpenAI Codex OAuth 登录与用量卡 ⭐15 · `dsh plugin add dsh-openai-codex-auth`
+- [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) — 把 Windows 桌面端会话放进 WSL 2 发行版运行：POSIX 登录 shell、直读 ext4、GUI 终端在发行版内打开，受限命令在 bubblewrap + systemd 用户 scope 中沙箱运行（缺 bubblewrap 则失败关闭） · `dsh plugin --profile web add dsh-plugin-wsl-env`
 
 ## 分发 / 运维 / 迁移
 
