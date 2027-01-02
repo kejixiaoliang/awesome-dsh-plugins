@@ -43,6 +43,7 @@
 - [dsh-science-review](https://github.com/SPYfighting/dsh-science-review) — 独立科研回答审查。 ⭐1 · `dsh plugin --profile web add dsh-science-review@latest`
 - [dsh-expert-panel](https://github.com/veritaswiki/dsh-expert-panel) — 多专家 Agent 分析面板。 · `dsh plugin --profile web add dsh-expert-panel`
 - [dsh-ai-review](https://github.com/lmx494/dsh-ai-review) — 用异源模型审查代码、文档和方案，输出带证据的结构化结论。 ⭐1 · `dsh plugin --profile web add dsh-ai-review`
+- [dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) — 当主模型连续只思考、调工具而不输出正文时，由独立监工模型生成一句话中文催促并通过 `agent.steer()` 温和注入。 · `dsh plugin --profile web add dsh-whip-supervisor`
 
 <!-- nav:start -->
 ---
