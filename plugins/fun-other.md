@@ -17,7 +17,7 @@
 - [dsh-blue-whale-maid](https://github.com/yuxino/dsh-blue-whale-maid) — 蓝鲸女仆桌面像素宠物 ⭐9 · `dsh plugin add dsh-blue-whale-maid`
 - [deepseek-pet](https://github.com/keleus/deepseek-pet) — 在 DSH 上养一只大蓝鲸（已归档，保留观察） ⭐61
 - [dsh-stickers](https://github.com/william-jin-cmu/dsh-stickers) — 用户与 agent 双向表情贴纸互动 ⭐26 · `dsh plugin add @dsh-external/dsh-stickers`
-- [dsh-emoji](https://github.com/hellodigua/dsh-emoji) — 为 AI 回复自动添加表情 ⭐61 · `dsh plugin add @dsh-external/dsh-emoji`
+- [dsh-emoji](https://github.com/hellodigua/dsh-emoji) — 为 AI 回复自动添加表情 ⭐62 · `dsh plugin add @dsh-external/dsh-emoji`
 
 ## 整活 / 音效 / 趣味
 
@@ -58,7 +58,7 @@
 ## 社区投稿 / Community additions (2026-12)
 
 - [dsh-ambient](https://github.com/weibaohui/dsh-ambient) — 白噪音播放器，支持多场景环境音、播放模式及定时关闭。 · `dsh plugin --profile web add @weibaohui/dsh-ambient`
-- [蓝毛小女仆 (cute-fat-fish-pet)](https://github.com/12we21/cute-fat-fish-pet) — 蓝毛小女仆桌宠：动画、陪聊及可选的屏幕互动。 可选屏幕互动涉及隐私，请核查权限。 ⭐47
+- [蓝毛小女仆 (cute-fat-fish-pet)](https://github.com/12we21/cute-fat-fish-pet) — 蓝毛小女仆桌宠：动画、陪聊及可选的屏幕互动。 可选屏幕互动涉及隐私，请核查权限。 ⭐48
 - [ui-muyu](https://github.com/TongY1n/ui-muyu) — 可拖拽、点击敲击并累计功德的赛博木鱼。 ⭐2 · `dsh plugin --profile web add github:TongY1n/ui-muyu`
 - [dsh-game-market](https://github.com/heswy/dsh-game-market) — DSH 游戏市场与娱乐扩展。 ⭐1 · `dsh plugin add dsh-game-market`
 
