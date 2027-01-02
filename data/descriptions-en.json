@@ -668,5 +668,6 @@
  "opentandem/dsh-phone": "Send DSH tasks from a phone. Remote connection and background runner involve permissions.",
  "corsenai/deepseek-harness-connector": "Browser extension and local companion connecting DSH to user-authorized tabs. Review permissions before granting access to signed-in browser tabs.",
  "caishengshuo/beforewrite": "Save file versions before writes, with diffs and rollback.",
- "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources."
+ "maryasov/dsh-plugins-hub": "Marketplace sidebar with agent search, details and installation tools. MIT declared in package.json; standalone license file not found; review third-party install sources.",
+ "flymysql/habitat": "Interactive 3D studio for DeepSeek Harness Web and multi-agent coding (Codex, Claude Code, Pi, OpenCode) with dual monitors, live Git diffs, 3D bookshelf handoffs, and DIY themes. MIT licensed; install via npm (habitat-dsh)."
 }

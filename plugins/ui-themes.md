@@ -83,6 +83,8 @@
 - [dsh-prompt-hub](https://github.com/encoyang/dsh-prompt-hub) — 提示词模板库：分类、收藏、搜索及变量填充。 ⭐1 · `dsh plugin --profile web add dsh-prompt-hub`
 - [dsh-research-graph](https://github.com/benz-ai-x/dsh-research-graph) — 研究会话图谱，支持分支、会话汇合与知识卡片。 ⭐9 · `dsh plugin --profile web add @benz-ai-x/dsh-research-graph@0.2.2-rc.5`
 
+- [Habitat (habitat-dsh)](https://github.com/flymysql/Habitat) — 面向 DSH Web 与多 Agent 协同编码（Codex / Claude Code / Pi / OpenCode）的可交互 3D 工作室，内置双屏会话与 Git 差异、书架递书与 DIY 装扮 · `dsh plugin --profile web add habitat-dsh`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🔌 MCP 接入](mcp.md) · [返回目录](../README.md) · [下一类: 🖥️ 桌面端 / TUI / 移动端](desktop-tui-mobile.md) →
