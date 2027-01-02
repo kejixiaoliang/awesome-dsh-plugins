@@ -157,6 +157,7 @@
  "omdsh-dev/dsh-tool-encoding": "base64/url/hex encoding, common hashes, and UUID generation.",
  "omdsh-dev/dsh-tool-json": "JSON queries with a JMESPath subset.",
  "omdsh-dev/dsh-tool-markdown": "HTML↔Markdown conversion, GFM table normalization, and TOC generation.",
+ "gifts1912/wechat-markdown-article-format-welayout": "Format Markdown or Word drafts for WeChat and preview the result before copying. Two personal drafts are free. New drafts then require Pro.",
  "omdsh-dev/dsh-tool-regex": "Test/extract/safe-replace/statically explain regexes without executing code.",
  "omdsh-dev/dsh-tool-schema": "JSON Schema validation: validate/paths/explain/normalize.",
  "omdsh-dev/dsh-tool-stat": "Descriptive statistics, percentiles, frequency distributions, and correlation.",

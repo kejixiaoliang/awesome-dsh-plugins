@@ -9,6 +9,7 @@
 - [dsh-tool-encoding](https://github.com/omdsh-dev/dsh-tool-encoding) — base64/url/hex 编解码、常用哈希、UUID 生成 ⭐3 · `dsh plugin add @deepseek-ai/dsh-tool-encoding`
 - [dsh-tool-json](https://github.com/omdsh-dev/dsh-tool-json) — JMESPath 子集 JSON 查询 ⭐2 · `dsh plugin add @deepseek-ai/dsh-tool-json`
 - [dsh-tool-markdown](https://github.com/omdsh-dev/dsh-tool-markdown) — HTML↔Markdown 转换、GFM 表格规范化、目录生成 ⭐3 · `dsh plugin add @deepseek-ai/dsh-tool-markdown`
+- [公众号排版与Markdown转公众号 · WeLayout](https://github.com/gifts1912/wechat-markdown-article-format-welayout) — 把 Markdown 或 Word 稿件排成微信公众号格式，预览后复制。自有稿件可免费排 2 篇，之后新稿需 Pro。 `dsh plugin --profile web add dsh-wechat-markdown-article-format-welayout`
 - [dsh-tool-regex](https://github.com/omdsh-dev/dsh-tool-regex) — 正则测试/提取/安全替换/静态解释（不执行代码） ⭐2 · `dsh plugin add @deepseek-ai/dsh-tool-regex`
 - [dsh-tool-schema](https://github.com/omdsh-dev/dsh-tool-schema) — JSON Schema 验证：validate/paths/explain/normalize ⭐2 · `dsh plugin add @deepseek-ai/dsh-tool-schema`
 - [dsh-tool-stat](https://github.com/omdsh-dev/dsh-tool-stat) — 描述统计/百分位数/频数分布/相关性 ⭐5 · `dsh plugin add @deepseek-ai/dsh-tool-stat`
