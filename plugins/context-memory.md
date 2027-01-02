@@ -62,6 +62,7 @@
 - [dsh-session-continuity](https://github.com/ymck-x/dsh-session-continuity) — 向新会话注入上一会话的简短接续指针。 ⭐4
 - [dsh-sieve](https://github.com/Sev7eEn7/dsh-sieve) — 过滤工具输出、裁剪陈旧上下文并按需披露技能。 ⭐102 · `dsh plugin --profile web add dsh-sieve@0.4.1`
 - [qing-self](https://github.com/malabananclauss-rgb/qing-self) — 跨模型延续的分层记忆、判断卡与会话交接包。
+- [AI笔记·待办·任务交接 · NoteHandoff](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff) — 在侧栏记录待办、整理笔记并查看回答的出处。笔记保存在本机，部分功能需要账号和订阅。 `dsh plugin --profile web add dsh-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall`
 
 <!-- nav:start -->
 ---
