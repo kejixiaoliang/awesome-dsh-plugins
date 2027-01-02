@@ -44,3 +44,4 @@
 ---
 ← [上一类: 🔁 工作流 / 自动化](workflow-automation.md) · [返回目录](../README.md) · [下一类: 🌐 浏览器 / 搜索](browser-search.md) →
 <!-- nav:end -->
+- [dsh-notify](https://github.com/DDNdles/dsh-notify) — 轻量桌面通知插件，在任务完成或需要审批时发送系统提醒 · `dsh plugin add @ddnoodles/dsh-notify`
